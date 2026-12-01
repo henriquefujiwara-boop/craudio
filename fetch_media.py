@@ -33,7 +33,7 @@ def strip(s):
 
 def commons(query, kind, used):
     ft = "video" if kind == "video" else "bitmap"
-    r = requests.get(COMMONS, headers=UA, timeout=25, params={
+    r = get(COMMONS, timeout=25, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{query} filetype:{ft}", "gsrlimit": 15,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
@@ -60,6 +60,21 @@ def commons(query, kind, used):
 BORING = re.compile(r"(live|interview|briefing|conference|episode|webinar|talk|panel|q&a|update|tips|what's up|kennedy|ksc-)", re.I)
 
 
+MOTION = re.compile(r"(animation|visualization|flyover|fly-over|time-?lapse|footage|b-roll|simulation|tour)", re.I)
+
+
+def get(url, **kw):
+    """GET with polite retries: shared CI IPs often hit Wikimedia's 429 rate limit."""
+    import time
+    for attempt in range(5):
+        r = requests.get(url, headers=UA, timeout=kw.pop("timeout", 30), **kw)
+        if r.status_code not in (429, 503):
+            return r
+        wait = float(r.headers.get("Retry-After", 0) or 0) or 5 * (attempt + 1)
+        time.sleep(min(wait, 30))
+    return r
+
+
 def nasa(query, used, media_type):
     r = requests.get("https://images-api.nasa.gov/search", headers=UA, timeout=25,
                      params={"q": query, "media_type": media_type})
@@ -70,6 +85,8 @@ def nasa(query, used, media_type):
         title, nid = data.get("title", "NASA"), data.get("nasa_id")
         if nid in used or BORING.search(title) or BORING.search(nid or ""):
             continue  # skip talk shows, press events, launch-pad photos
+        if media_type == "video" and not MOTION.search(title + " " + data.get("description", "")[:300]):
+            continue  # only real visuals (animations, flyovers), not interviews
         try:
             assets = requests.get(item["href"], headers=UA, timeout=25).json()
         except Exception:
@@ -96,11 +113,10 @@ def openverse(query, used):
 def download(url, dest_base):
     ext = os.path.splitext(url.split("?")[0])[1].lower() or ".jpg"
     dest = dest_base + ext
-    with requests.get(url, headers=UA, timeout=120, stream=True) as r:
-        r.raise_for_status()
-        with open(dest, "wb") as f:
-            for chunk in r.iter_content(1 << 16):
-                f.write(chunk)
+    r = get(url, timeout=120)
+    r.raise_for_status()
+    with open(dest, "wb") as f:
+        f.write(r.content)
     return dest
 
 
