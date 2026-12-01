@@ -98,15 +98,23 @@ async def _edge(text, voice, rate, mp3):
 
 def tts(text, spec, wav_path, engine):
     if engine == "edge":
-        try:
-            mp3 = wav_path[:-4] + ".mp3"
-            words = asyncio.run(_edge(text, spec.get("voice", "en-US-AndrewNeural"),
-                                      spec.get("rate", "+8%"), mp3))
-            run(["ffmpeg", "-y", "-i", mp3, "-ar", "48000", "-ac", "1", wav_path])
-            if words:
-                return wav_duration(wav_path), words
-        except BaseException as ex:  # SystemExit from run() included
-            print(f"  edge-tts failed ({type(ex).__name__}); falling back to Piper")
+        # The free Edge voice service drops connections now and then: retry with backoff.
+        # Never mix voices inside one video: if it keeps failing, the video fails.
+        import time
+        last = None
+        for attempt in range(8):
+            try:
+                mp3 = wav_path[:-4] + ".mp3"
+                words = asyncio.run(_edge(text, spec.get("voice", "en-US-AndrewNeural"),
+                                          spec.get("rate", "+8%"), mp3))
+                if words and os.path.getsize(mp3) > 1000:
+                    run(["ffmpeg", "-y", "-i", mp3, "-ar", "48000", "-ac", "1", wav_path])
+                    return wav_duration(wav_path), words
+                last = "empty audio"
+            except Exception as ex:
+                last = type(ex).__name__
+            time.sleep(2 + attempt * 3)
+        raise SystemExit(f"edge-tts kept failing ({last}); not mixing in another voice")
     model = os.path.join(HERE, "voices", spec.get("piper_voice", "en-us-lessac-medium") + ".onnx")
     raw = wav_path[:-4] + "_raw.wav"
     p = subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", raw, "--length-scale", "0.92"],
@@ -255,7 +263,14 @@ def panel_clip(i, d, sc, accent, tmp):
     enc = ["-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
            "-pix_fmt", "yuv420p", "-an", "-t", f"{d:.3f}", out]
     if media and media.lower().endswith(VIDEO_EXT):
-        start = float(sc.get("media_start", 0))
+        start = sc.get("media_start")
+        if start is None:   # skip intros/title cards: start about a third of the way in
+            try:
+                dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                 "-of", "csv=p=0", media]).decode().strip())
+            except Exception:
+                dur = 0
+            start = max(0.0, min(dur * 0.35, dur - d - 1)) if dur > d + 3 else 0.0
         vf = (f"scale={PW}:{PH}:force_original_aspect_ratio=increase,crop={PW}:{PH},"
               f"fps={FPS},setsar=1,eq=saturation=1.08")
         run(["ffmpeg", "-y", "-ss", str(start), "-stream_loop", "-1", "-i", media, "-vf", vf] + enc)

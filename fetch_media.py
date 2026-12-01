@@ -20,7 +20,7 @@ import sys
 import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = {"User-Agent": "free-shorts-pipeline/0.2 (personal, non-commercial script)"}
+UA = {"User-Agent": "ShortsPipeline/0.3 (open-source educational video script; python-requests)"}
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 OK_LICENSE = re.compile(r"^(public domain|pd\b|cc0|cc[ -]by( |-sa )?[\d.]+|cc by(-sa)?$)", re.I)
 MAX_BYTES = 70 * 1024 * 1024
@@ -36,13 +36,14 @@ def commons(query, kind, used):
     r = requests.get(COMMONS, headers=UA, timeout=25, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{query} filetype:{ft}", "gsrlimit": 15,
-        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata"}).json()
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+        **({"iiurlwidth": 1280} if kind == "image" else {})}).json()
     pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         lic = strip(meta.get("LicenseShortName", {}).get("value"))
-        url = ii.get("url")
+        url = ii.get("thumburl") if kind == "image" and ii.get("thumburl") else ii.get("url")
         if not url or url in used or not OK_LICENSE.match(lic):
             continue
         if ii.get("size", 0) > MAX_BYTES:
@@ -56,26 +57,36 @@ def commons(query, kind, used):
     return None
 
 
-def nasa(query, used):
+BORING = re.compile(r"(live|interview|briefing|conference|episode|webinar|talk|panel|q&a|update|tips|what's up|kennedy|ksc-)", re.I)
+
+
+def nasa(query, used, media_type):
     r = requests.get("https://images-api.nasa.gov/search", headers=UA, timeout=25,
-                     params={"q": query, "media_type": "video"}).json()
-    for item in r.get("collection", {}).get("items", [])[:8]:
+                     params={"q": query, "media_type": media_type})
+    r.raise_for_status()
+    prefs = ("~large.jpg", "~medium.jpg", "~orig.jpg") if media_type == "image" else ("~mobile.mp4", "~small.mp4", "~medium.mp4")
+    for item in r.json().get("collection", {}).get("items", [])[:10]:
+        data = item.get("data", [{}])[0]
+        title, nid = data.get("title", "NASA"), data.get("nasa_id")
+        if nid in used or BORING.search(title) or BORING.search(nid or ""):
+            continue  # skip talk shows, press events, launch-pad photos
         try:
             assets = requests.get(item["href"], headers=UA, timeout=25).json()
         except Exception:
             continue
-        for pref in ("~mobile.mp4", "~small.mp4", "~medium.mp4"):
+        for pref in prefs:
             hit = [a for a in assets if a.endswith(pref)]
-            if hit and hit[0] not in used:
-                title = item.get("data", [{}])[0].get("title", "NASA video")
-                return hit[0].replace("http://", "https://"), f"{title}, courtesy NASA (public domain): https://images.nasa.gov"
+            if hit:
+                used.add(nid)
+                return hit[0].replace("http://", "https://"), f"{title}, courtesy NASA (public domain): https://images.nasa.gov/details/{nid}"
     return None
 
 
 def openverse(query, used):
     r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=25, params={
-        "q": query, "license": "cc0,pdm", "size": "large", "page_size": 15}).json()
-    for res in r.get("results", []):
+        "q": query, "license": "cc0,pdm", "size": "large", "page_size": 15})
+    r.raise_for_status()
+    for res in r.json().get("results", []):
         if res.get("url") in used or min(res.get("width") or 0, res.get("height") or 0) < 700:
             continue
         return res["url"], f"{res.get('title')} by {res.get('creator') or 'unknown'}, {res.get('license', '').upper()}: {res.get('foreign_landing_url')}"
@@ -103,17 +114,21 @@ def main(path, photos_only=False):
         q = sc.get("media_query")
         if sc.get("media") or not q:
             continue
+        space = sc.get("nasa") or SPACEY.search(q)
         tries = []
         if not photos_only:
-            if sc.get("nasa") or SPACEY.search(q):
-                tries.append(lambda: nasa(q, used))
             tries.append(lambda: commons(q, "video", used))
+        if space:   # NASA photos are public domain and on-topic; videos are often talk shows
+            tries.insert(0, lambda: nasa(q, used, "image"))
+            if i % 3 == 1 and not photos_only:   # sprinkle some NASA motion footage in
+                tries.insert(0, lambda: nasa(q, used, "video"))
         tries += [lambda: openverse(q, used), lambda: commons(q, "image", used)]
         for t in tries:
             try:
                 hit = t()
             except Exception as ex:
-                print(f"  scene {i + 1}: source error {type(ex).__name__}")
+                code = getattr(getattr(ex, "response", None), "status_code", "")
+                print(f"  scene {i + 1}: source error {type(ex).__name__} {code}")
                 continue
             if not hit:
                 continue
@@ -121,7 +136,8 @@ def main(path, photos_only=False):
             try:
                 dest = download(url, os.path.join(folder, f"scene{i}"))
             except Exception as ex:
-                print(f"  scene {i + 1}: download failed {type(ex).__name__}")
+                code = getattr(getattr(ex, "response", None), "status_code", "")
+                print(f"  scene {i + 1}: download failed {type(ex).__name__} {code} {url[:90]}")
                 continue
             used.add(url)
             sc["media"] = os.path.relpath(dest, HERE).replace("\\", "/")
