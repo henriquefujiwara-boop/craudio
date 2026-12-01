@@ -1,0 +1,28 @@
+# Free daily YouTube Shorts
+
+The whole pipeline is free and runs in the cloud, so your PC can stay off.
+
+1. **Every morning:** a scheduled Claude task follows `DAILY_TASK.md`. It researches trending topics,
+   writes 3 to 5 scripts into `scripts/queue/` and pushes them.
+2. **The push starts** `.github/workflows/render.yml` on GitHub Actions, which:
+   - finds copyright-safe footage with `fetch_media.py`: Wikimedia Commons videos and photos
+     (public domain, CC0, CC BY and CC BY-SA, all credited), NASA videos (public domain) and
+     Openverse photos (CC0 and public domain only);
+   - renders each video with `make_short.py`: 1080x1920 in a white explainer layout, the
+     Microsoft neural voice (edge-tts, with Piper as an offline fallback), word-synced captions
+     and the original presenter "Pip";
+   - publishes a **GitHub Release** with the .mp4 files and each video's title, description
+     (including footage credits) and tags. Download them from the repo's Releases page.
+   - moves the rendered scripts to `scripts/done/`.
+
+No music is added by default. To add some, pass `--music` with a YouTube Audio Library track.
+Nothing is uploaded to YouTube automatically.
+
+## Run by hand (any machine with Python 3.10+ and ffmpeg)
+
+```
+pip install -r requirements.txt
+python fetch_media.py scripts/queue/X.json
+python make_short.py scripts/queue/X.json     # -> output/X.mp4 + output/X.json
+python topics.py                              # optional: list today's trending candidates
+```

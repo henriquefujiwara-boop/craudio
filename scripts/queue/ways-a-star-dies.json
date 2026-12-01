@@ -1,0 +1,63 @@
+{
+  "id": "ways-a-star-dies",
+  "title": "Every Way a Star Can Die, in Under a Minute #shorts",
+  "banner": "How Stars Die",
+  "description": "From quiet white dwarfs to gold-making kilonovas, here's every way a star can end. #space #stars #astronomy #supernova #shorts",
+  "tags": [
+    "how stars die",
+    "supernova",
+    "white dwarf",
+    "neutron star",
+    "black hole",
+    "astronomy",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#e84a8a",
+  "scenes": [
+    {
+      "text": "Astronomers just photographed the remains of a dead star. So how do stars actually die?",
+      "stat": "STAR DEATHS",
+      "media_query": "planetary nebula Hubble",
+      "nasa": true
+    },
+    {
+      "text": "Number one, the quiet fade. Stars like our Sun swell into red giants, puff off their outer layers, and leave a tiny white dwarf.",
+      "stat": "WHITE DWARF",
+      "media_query": "Ring Nebula",
+      "nasa": true
+    },
+    {
+      "text": "Number two, the supernova. Massive stars run out of fuel, their cores collapse, and they explode.",
+      "stat": "SUPERNOVA",
+      "media_query": "supernova remnant Crab Nebula",
+      "nasa": true
+    },
+    {
+      "text": "Number three, the neutron star. Sometimes the leftover core is so dense that one teaspoon would weigh about a billion tons.",
+      "stat": "1 BILLION TONS",
+      "media_query": "neutron star pulsar",
+      "nasa": true
+    },
+    {
+      "text": "Number four, the black hole. The biggest stars collapse so hard that not even light can escape.",
+      "stat": "BLACK HOLE",
+      "media_query": "black hole visualization",
+      "nasa": true
+    },
+    {
+      "text": "Number five, the kilonova. When two neutron stars crash together, they forge gold and platinum.",
+      "stat": "GOLD",
+      "media_query": "neutron star merger kilonova",
+      "nasa": true
+    },
+    {
+      "text": "So the gold in your jewelry may have come from a star that died long ago. Follow for more.",
+      "media_query": "gold nugget"
+    }
+  ],
+  "sources": [
+    "https://dailygalaxy.com/2026/11/remains-dead-star-6800-light-years-away/",
+    "https://science.nasa.gov/universe/stars/"
+  ]
+}

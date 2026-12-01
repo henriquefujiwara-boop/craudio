@@ -1,0 +1,59 @@
+{
+  "id": "cold-supermoon-2026",
+  "title": "This Month's Full Moon Is the Closest of 2026 #shorts",
+  "banner": "The Cold Supermoon",
+  "description": "December's Cold Moon is a supermoon, and it's the closest full moon of 2026. Here's why it looks bigger and brighter. #space #moon #supermoon #astronomy #shorts",
+  "tags": [
+    "supermoon",
+    "cold moon",
+    "full moon december 2026",
+    "moon facts",
+    "astronomy",
+    "space",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#4c8bf5",
+  "scenes": [
+    {
+      "text": "This month, the Moon comes closer to Earth than at any other full moon this year.",
+      "stat": "CLOSEST 2026",
+      "media_query": "full moon rising",
+      "nasa": true
+    },
+    {
+      "text": "The Moon's orbit isn't a perfect circle. It's an oval, so its distance from us keeps changing.",
+      "stat": "OVAL ORBIT",
+      "media_query": "Moon orbit Earth",
+      "nasa": true
+    },
+    {
+      "text": "When a full moon lands near the closest point, called perigee, we call it a supermoon.",
+      "stat": "PERIGEE",
+      "media_query": "supermoon"
+    },
+    {
+      "text": "It can look up to fourteen percent bigger and about thirty percent brighter than the smallest full moon of the year.",
+      "stat": "+30% BRIGHTER",
+      "media_query": "full moon night sky"
+    },
+    {
+      "text": "December's full moon has an old nickname: the Cold Moon, because it arrives as winter sets in up north.",
+      "stat": "COLD MOON",
+      "media_query": "winter full moon snow"
+    },
+    {
+      "text": "Best tip? Watch it right as it rises. Near the horizon, your brain makes it look even bigger.",
+      "stat": "MOON ILLUSION",
+      "media_query": "moonrise horizon"
+    },
+    {
+      "text": "Follow so you don't miss the next big sky show.",
+      "media_query": "moon craters closeup"
+    }
+  ],
+  "sources": [
+    "https://dailygalaxy.com/2026/11/decembers-supermoon-closest-full-moon-2026/",
+    "https://science.nasa.gov/moon/"
+  ]
+}

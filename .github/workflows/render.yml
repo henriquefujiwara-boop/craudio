@@ -1,0 +1,85 @@
+name: Render shorts
+
+# Runs when new scripts land in scripts/queue/ (the daily Claude task pushes them),
+# or by hand from the Actions tab.
+on:
+  push:
+    paths: ["scripts/queue/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-dejavu-core
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Cache Piper fallback voice
+        uses: actions/cache@v4
+        with:
+          path: voices/en-us-lessac-medium.onnx
+          key: piper-en-us-lessac-medium
+
+      - name: Download Piper fallback voice
+        run: |
+          if [ ! -f voices/en-us-lessac-medium.onnx ]; then
+            curl -sL https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-lessac-medium.tar.gz | tar xz -C voices en-us-lessac-medium.onnx
+          fi
+
+      - name: Fetch footage and render
+        run: |
+          shopt -s nullglob
+          files=(scripts/queue/*.json)
+          if [ ${#files[@]} -eq 0 ]; then echo "Nothing in scripts/queue"; exit 0; fi
+          for f in "${files[@]}"; do
+            echo "::group::$f"
+            python fetch_media.py "$f" || echo "media fetch failed for $f, rendering with cards"
+            python make_short.py "$f" --out output || echo "RENDER FAILED: $f" >> output/failures.txt
+            echo "::endgroup::"
+          done
+          ls -la output
+
+      - name: Publish as a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          vids=(output/*.mp4)
+          if [ ${#vids[@]} -eq 0 ]; then echo "No videos rendered"; exit 1; fi
+          tag="shorts-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
+          {
+            echo "## Shorts for $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+            for j in output/*.json; do
+              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"\n### {m['title']}\n\n**Description:**\n\n{m['description']}\n\n**Tags:** {', '.join(m.get('tags') or [])}\n\n_{m['duration_sec']}s_\")" "$j"
+            done
+            [ -f output/failures.txt ] && { echo; echo "**Failed:**"; cat output/failures.txt; }
+          } > notes.md
+          gh release create "$tag" output/*.mp4 output/*.json --title "$tag" --notes-file notes.md
+
+      - name: Move rendered scripts to scripts/done
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          mkdir -p scripts/done
+          git mv scripts/queue/*.json scripts/done/ 2>/dev/null || true
+          git add -A scripts media 2>/dev/null || true
+          git reset -q media 2>/dev/null || true
+          git commit -m "Rendered shorts [skip ci]" || echo "nothing to commit"
+          git push

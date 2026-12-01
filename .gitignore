@@ -1,0 +1,5 @@
+output/
+media/
+voices/*.onnx
+__pycache__/
+topics/

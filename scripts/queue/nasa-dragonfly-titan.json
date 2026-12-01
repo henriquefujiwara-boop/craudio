@@ -1,0 +1,63 @@
+{
+  "id": "nasa-dragonfly-titan",
+  "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+  "banner": "Dragonfly to Titan",
+  "description": "NASA's Dragonfly is a nuclear-powered rotorcraft that will fly across Titan, Saturn's largest moon, to search for the chemistry of life. #nasa #space #titan #saturn #shorts",
+  "tags": [
+    "nasa dragonfly",
+    "titan",
+    "saturn moon",
+    "space drone",
+    "nasa",
+    "space facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#f5a623",
+  "scenes": [
+    {
+      "text": "NASA is building a drone the size of a car, and it's going to fly on a moon of Saturn.",
+      "stat": "DRAGONFLY",
+      "media_query": "Dragonfly Titan rotorcraft",
+      "nasa": true
+    },
+    {
+      "text": "The moon is Titan, the only place besides Earth known to have lakes and seas on its surface.",
+      "stat": "TITAN",
+      "media_query": "Titan Cassini",
+      "nasa": true
+    },
+    {
+      "text": "But those lakes aren't water. They're liquid methane and ethane, at around minus one hundred eighty degrees Celsius.",
+      "stat": "-180°C",
+      "media_query": "Titan lakes radar",
+      "nasa": true
+    },
+    {
+      "text": "Titan's air is thicker than Earth's, and its gravity is weak, so flying there is actually easier than flying here.",
+      "stat": "EASY FLYING",
+      "media_query": "Titan atmosphere haze",
+      "nasa": true
+    },
+    {
+      "text": "Dragonfly has eight rotors and runs on nuclear power, hopping from site to site across the dunes.",
+      "stat": "8 ROTORS",
+      "media_query": "Dragonfly NASA mission",
+      "nasa": true
+    },
+    {
+      "text": "Its cameras and instruments will search for the chemistry that could come before life.",
+      "stat": "SIGNS OF LIFE?",
+      "media_query": "Saturn Cassini",
+      "nasa": true
+    },
+    {
+      "text": "Follow to see it when it finally lifts off.",
+      "media_query": "Saturn rings"
+    }
+  ],
+  "sources": [
+    "https://dailygalaxy.com/2026/11/nasas-dragonfly-see-saturns-largest-moon/",
+    "https://science.nasa.gov/mission/dragonfly/"
+  ]
+}
