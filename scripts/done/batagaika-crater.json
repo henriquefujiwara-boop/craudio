@@ -1,0 +1,68 @@
+{
+  "id": "batagaika-crater",
+  "title": "Siberia's 'Gateway to Hell' Is Still Growing #shorts",
+  "banner": "Gateway to Hell",
+  "description": "The Batagaika crater in Siberia is a giant thaw slump that keeps getting bigger, exposing permafrost hundreds of thousands of years old. #science #siberia #permafrost #facts #shorts",
+  "tags": [
+    "batagaika crater",
+    "gateway to hell",
+    "siberia",
+    "permafrost",
+    "science facts",
+    "shorts"
+  ],
+  "accent": "#ff6b35",
+  "scenes": [
+    {
+      "text": "There's a hole in Siberia that locals call the Gateway to Hell. And it's still getting bigger.",
+      "stat": "SIBERIA",
+      "media_query": "Batagaika crater"
+    },
+    {
+      "text": "It's the Batagaika crater, and it's about a kilometer long.",
+      "stat": "≈1 KM",
+      "media_query": "Batagaika megaslump"
+    },
+    {
+      "text": "But it was never a meteor impact. It started in the 1960s, after a forest was cleared and the frozen ground beneath it began to thaw.",
+      "stat": "1960s",
+      "media_query": "Siberia taiga forest",
+      "media": "media/batagaika-crater/scene2.jpg"
+    },
+    {
+      "text": "Its walls expose permafrost that may be around 650,000 years old, the oldest known in Eurasia.",
+      "stat": "650,000 YRS",
+      "media_query": "permafrost ice wedge",
+      "media": "media/batagaika-crater/scene3.jpg"
+    },
+    {
+      "text": "As the ice melts, ancient soil, wood, and even Ice Age animal remains slide out of the walls.",
+      "stat": "ICE AGE",
+      "media_query": "mammoth tusk permafrost",
+      "media": "media/batagaika-crater/scene4.jpg"
+    },
+    {
+      "text": "And every year, the cliffs creep back further, as the ground keeps warming.",
+      "stat": "STILL GROWING",
+      "media_query": "thermokarst permafrost thaw",
+      "media": "media/batagaika-crater/scene5.jpg"
+    },
+    {
+      "text": "Follow for more strange places on Earth.",
+      "media_query": "Yakutia landscape",
+      "media": "media/batagaika-crater/scene6.jpg"
+    }
+  ],
+  "sources": [
+    "https://dailygalaxy.com/2026/11/siberias-giant-gateway-to-hell-keeps-expanding-tearing-open-ground-frozen-for-650000-years/",
+    "https://en.wikipedia.org/wiki/Batagaika_crater"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "credits": [
+    "Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia.jpg by Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ergaki,_Siberian_pine_forest,_Spruce_forest,_Taiga_wilderness,_Sayan_Mountains,_Siberia,_Russia.jpg",
+    "AK Permafrost-ice wedge.jpg by John A. Kelley, USDA Natural Resources Conservation Service (Soil Science), CC BY 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:AK_Permafrost-ice_wedge.jpg",
+    "Mammoth tusk in permafrost, Espenberg Beach area - DPLA - cf2b5e82c4c32c33c4e3379355181dc2.jpg by Department of the Interior. National Park Service. Alaska Region. (12/2/1980 - 5, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mammoth_tusk_in_permafrost,_Espenberg_Beach_area_-_DPLA_-_cf2b5e82c4c32c33c4e3379355181dc2.jpg",
+    "Thermokarst failure of permafrost.jpg by Oregon State University/George Kling, CC BY-SA 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Thermokarst_failure_of_permafrost.jpg",
+    "Verkhoyansk Range, Republic of Sakha (Yakutia), Russia - 2019.jpg by Ilya Varlamov, CC BY-SA 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Verkhoyansk_Range,_Republic_of_Sakha_(Yakutia),_Russia_-_2019.jpg"
+  ]
+}
