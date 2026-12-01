@@ -36,7 +36,8 @@
     {
       "text": "As the ice melts, ancient soil, wood, and even Ice Age animal remains slide out of the walls.",
       "stat": "ICE AGE",
-      "media_query": "mammoth fossil permafrost"
+      "media_query": "mammoth fossil permafrost",
+      "media": "media/batagaika-crater/scene4.jpg"
     },
     {
       "text": "And every year, the cliffs creep back further, as the ground keeps warming.",
@@ -52,5 +53,8 @@
     "https://dailygalaxy.com/2026/11/siberias-giant-gateway-to-hell-keeps-expanding-tearing-open-ground-frozen-for-650000-years/",
     "https://en.wikipedia.org/wiki/Batagaika_crater"
   ],
-  "voice": "en-US-AndrewNeural"
+  "voice": "en-US-AndrewNeural",
+  "credits": [
+    "Mammoth tusk in permafrost, Espenberg Beach area - DPLA - cf2b5e82c4c32c33c4e3379355181dc2.jpg by Department of the Interior. National Park Service. Alaska Region. (12/2/1980 - 5, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mammoth_tusk_in_permafrost,_Espenberg_Beach_area_-_DPLA_-_cf2b5e82c4c32c33c4e3379355181dc2.jpg"
+  ]
 }

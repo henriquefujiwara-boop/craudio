@@ -19,45 +19,61 @@
       "text": "NASA is building a drone the size of a car, and it's going to fly on a moon of Saturn.",
       "stat": "DRAGONFLY",
       "media_query": "Dragonfly Titan rotorcraft",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene0.png"
     },
     {
       "text": "The moon is Titan, the only place besides Earth known to have lakes and seas on its surface.",
       "stat": "TITAN",
       "media_query": "Titan Cassini",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene1.mp4"
     },
     {
       "text": "But those lakes aren't water. They're liquid methane and ethane, at around minus one hundred eighty degrees Celsius.",
       "stat": "-180°C",
       "media_query": "Titan lakes radar",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene2.jpg"
     },
     {
       "text": "Titan's air is thicker than Earth's, and its gravity is weak, so flying there is actually easier than flying here.",
       "stat": "EASY FLYING",
       "media_query": "Titan atmosphere haze",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene3.jpg"
     },
     {
       "text": "Dragonfly has eight rotors and runs on nuclear power, hopping from site to site across the dunes.",
       "stat": "8 ROTORS",
       "media_query": "Dragonfly NASA mission",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene4.mp4"
     },
     {
       "text": "Its cameras and instruments will search for the chemistry that could come before life.",
       "stat": "SIGNS OF LIFE?",
       "media_query": "Saturn Cassini",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene5.jpg"
     },
     {
       "text": "Follow to see it when it finally lifts off.",
-      "media_query": "Saturn rings"
+      "media_query": "Saturn rings",
+      "media": "media/nasa-dragonfly-titan/scene6.jpg"
     }
   ],
   "sources": [
     "https://dailygalaxy.com/2026/11/nasas-dragonfly-see-saturns-largest-moon/",
     "https://science.nasa.gov/mission/dragonfly/"
+  ],
+  "credits": [
+    "Dragonfly-landing.png by NASA/JHU-APL, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dragonfly-landing.png",
+    "Propylene on Titan, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20130930_Titan_m11339_Propylene",
+    "Radar Sees Lakes in Titan Southern Hemisphere, courtesy NASA (public domain): https://images.nasa.gov/details/PIA10018",
+    "Details of Dark Senkyo, courtesy NASA (public domain): https://images.nasa.gov/details/PIA11636",
+    "Prelaunch Activities for Our Next Commercial Crew Flight Test on This Week @NASA – April 26, 2024, courtesy NASA (public domain): https://images.nasa.gov/details/Prelaunch Activities for Our Next Commercial Crew Flight Test on This Week @NASA – April 26, 2024",
+    "Cassini orbiting Saturn (Illustration), courtesy NASA (public domain): https://images.nasa.gov/details/PIA22766",
+    "Saturn A-Ring, courtesy NASA (public domain): https://images.nasa.gov/details/PIA01988"
   ]
 }
