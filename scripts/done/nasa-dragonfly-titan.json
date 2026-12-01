@@ -19,13 +19,15 @@
       "text": "NASA is building a drone the size of a car, and it's going to fly on a moon of Saturn.",
       "stat": "DRAGONFLY",
       "media_query": "Dragonfly Titan rotorcraft",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene0.mp4"
     },
     {
       "text": "The moon is Titan, the only place besides Earth known to have lakes and seas on its surface.",
       "stat": "TITAN",
       "media_query": "Titan Cassini",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene1.mp4"
     },
     {
       "text": "But those lakes aren't water. They're liquid methane and ethane, at around minus one hundred eighty degrees Celsius.",
@@ -37,27 +39,38 @@
       "text": "Titan's air is thicker than Earth's, and its gravity is weak, so flying there is actually easier than flying here.",
       "stat": "EASY FLYING",
       "media_query": "Titan atmosphere haze",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene3.mp4"
     },
     {
       "text": "Dragonfly has eight rotors and runs on nuclear power, hopping from site to site across the dunes.",
       "stat": "8 ROTORS",
       "media_query": "Dragonfly NASA mission",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene4.mp4"
     },
     {
       "text": "Its cameras and instruments will search for the chemistry that could come before life.",
       "stat": "SIGNS OF LIFE?",
       "media_query": "Saturn Cassini",
-      "nasa": true
+      "nasa": true,
+      "media": "media/nasa-dragonfly-titan/scene5.mp4"
     },
     {
       "text": "Follow to see it when it finally lifts off.",
-      "media_query": "Saturn rings"
+      "media_query": "Saturn rings",
+      "media": "media/nasa-dragonfly-titan/scene6.mp4"
     }
   ],
   "sources": [
     "https://dailygalaxy.com/2026/11/nasas-dragonfly-see-saturns-largest-moon/",
     "https://science.nasa.gov/mission/dragonfly/"
+  ],
+  "credits": [
+    "NASA Science Live: NASA's Next New Frontiers Mission [Episode 6], courtesy NASA (public domain): https://images.nasa.gov",
+    "Taking on Titan: An Interview With Carrie Anderson, courtesy NASA (public domain): https://images.nasa.gov",
+    "KSC-04-S-00236, courtesy NASA (public domain): https://images.nasa.gov",
+    "Cassini's Infrared Saturn (Directors Cut), courtesy NASA (public domain): https://images.nasa.gov",
+    "Saturn's Rings Are Disappearing, courtesy NASA (public domain): https://images.nasa.gov"
   ]
 }

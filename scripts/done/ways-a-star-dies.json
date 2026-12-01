@@ -19,31 +19,36 @@
       "text": "Astronomers just photographed the remains of a dead star. So how do stars actually die?",
       "stat": "STAR DEATHS",
       "media_query": "planetary nebula Hubble",
-      "nasa": true
+      "nasa": true,
+      "media": "media/ways-a-star-dies/scene0.mp4"
     },
     {
       "text": "Number one, the quiet fade. Stars like our Sun swell into red giants, puff off their outer layers, and leave a tiny white dwarf.",
       "stat": "WHITE DWARF",
       "media_query": "Ring Nebula",
-      "nasa": true
+      "nasa": true,
+      "media": "media/ways-a-star-dies/scene1.mp4"
     },
     {
       "text": "Number two, the supernova. Massive stars run out of fuel, their cores collapse, and they explode.",
       "stat": "SUPERNOVA",
       "media_query": "supernova remnant Crab Nebula",
-      "nasa": true
+      "nasa": true,
+      "media": "media/ways-a-star-dies/scene2.webm"
     },
     {
       "text": "Number three, the neutron star. Sometimes the leftover core is so dense that one teaspoon would weigh about a billion tons.",
       "stat": "1 BILLION TONS",
       "media_query": "neutron star pulsar",
-      "nasa": true
+      "nasa": true,
+      "media": "media/ways-a-star-dies/scene3.mp4"
     },
     {
       "text": "Number four, the black hole. The biggest stars collapse so hard that not even light can escape.",
       "stat": "BLACK HOLE",
       "media_query": "black hole visualization",
-      "nasa": true
+      "nasa": true,
+      "media": "media/ways-a-star-dies/scene4.mp4"
     },
     {
       "text": "Number five, the kilonova. When two neutron stars crash together, they forge gold and platinum.",
@@ -53,11 +58,20 @@
     },
     {
       "text": "So the gold in your jewelry may have come from a star that died long ago. Follow for more.",
-      "media_query": "gold nugget"
+      "media_query": "gold nugget",
+      "media": "media/ways-a-star-dies/scene6.jpg"
     }
   ],
   "sources": [
     "https://dailygalaxy.com/2026/11/remains-dead-star-6800-light-years-away/",
     "https://science.nasa.gov/universe/stars/"
+  ],
+  "credits": [
+    "KSC-04-S-00193, courtesy NASA (public domain): https://images.nasa.gov",
+    "First Images from the James Webb Space Telescope (Official NASA Highlights), courtesy NASA (public domain): https://images.nasa.gov",
+    "Crab Nebula- The Crab Nebula- A Cosmic Icon (2009-crab).webm by X-ray: NASA/CXC/SAO/F.Seward; Optical: NASA/ESA/ASU/J.Hester & A.Loll; Infrared:, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Crab_Nebula-_The_Crab_Nebula-_A_Cosmic_Icon_(2009-crab).webm",
+    "Simulations Create New Insights Into Pulsars, courtesy NASA (public domain): https://images.nasa.gov",
+    "NuSTAR-Hunting Hidden Black Holes, courtesy NASA (public domain): https://images.nasa.gov",
+    "Gold Nugget by unknown, CC0: https://www.rawpixel.com/image/8847818/gold-nugget"
   ]
 }

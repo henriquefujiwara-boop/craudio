@@ -16,7 +16,8 @@
     {
       "text": "There's a hole in Siberia that locals call the Gateway to Hell. And it's still getting bigger.",
       "stat": "SIBERIA",
-      "media_query": "Batagaika crater"
+      "media_query": "Batagaika crater",
+      "media": "media/batagaika-crater/scene0.jpg"
     },
     {
       "text": "It's the Batagaika crater, and it's about a kilometer long.",
@@ -52,5 +53,8 @@
     "https://dailygalaxy.com/2026/11/siberias-giant-gateway-to-hell-keeps-expanding-tearing-open-ground-frozen-for-650000-years/",
     "https://en.wikipedia.org/wiki/Batagaika_crater"
   ],
-  "voice": "en-US-AndrewNeural"
+  "voice": "en-US-AndrewNeural",
+  "credits": [
+    "Batagaika Crater (cropped).jpg by Courtin, J., Perfumo, A., Andreev, A. A., Opel, T., Stoof-Leichsenring, K. R., E, CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Batagaika_Crater_(cropped).jpg"
+  ]
 }

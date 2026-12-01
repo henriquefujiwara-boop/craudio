@@ -19,13 +19,15 @@
       "text": "This month, the Moon comes closer to Earth than at any other full moon this year.",
       "stat": "CLOSEST 2026",
       "media_query": "full moon rising",
-      "nasa": true
+      "nasa": true,
+      "media": "media/cold-supermoon-2026/scene0.mp4"
     },
     {
       "text": "The Moon's orbit isn't a perfect circle. It's an oval, so its distance from us keeps changing.",
       "stat": "OVAL ORBIT",
       "media_query": "Moon orbit Earth",
-      "nasa": true
+      "nasa": true,
+      "media": "media/cold-supermoon-2026/scene1.mp4"
     },
     {
       "text": "When a full moon lands near the closest point, called perigee, we call it a supermoon.",
@@ -35,25 +37,37 @@
     {
       "text": "It can look up to fourteen percent bigger and about thirty percent brighter than the smallest full moon of the year.",
       "stat": "+30% BRIGHTER",
-      "media_query": "full moon night sky"
+      "media_query": "full moon night sky",
+      "media": "media/cold-supermoon-2026/scene3.mp4"
     },
     {
       "text": "December's full moon has an old nickname: the Cold Moon, because it arrives as winter sets in up north.",
       "stat": "COLD MOON",
-      "media_query": "winter full moon snow"
+      "media_query": "winter full moon snow",
+      "media": "media/cold-supermoon-2026/scene4.jpg"
     },
     {
       "text": "Best tip? Watch it right as it rises. Near the horizon, your brain makes it look even bigger.",
       "stat": "MOON ILLUSION",
-      "media_query": "moonrise horizon"
+      "media_query": "moonrise horizon",
+      "media": "media/cold-supermoon-2026/scene5.jpg"
     },
     {
       "text": "Follow so you don't miss the next big sky show.",
-      "media_query": "moon craters closeup"
+      "media_query": "moon craters closeup",
+      "media": "media/cold-supermoon-2026/scene6.jpg"
     }
   ],
   "sources": [
     "https://dailygalaxy.com/2026/11/decembers-supermoon-closest-full-moon-2026/",
     "https://science.nasa.gov/moon/"
+  ],
+  "credits": [
+    "August Full Moon Rises Over City of New Orleans , courtesy NASA (public domain): https://images.nasa.gov",
+    "Moon Sheds Light on Earth's Impact History, courtesy NASA (public domain): https://images.nasa.gov",
+    "What's Up: November 2026 Skywatching Tips from NASA, courtesy NASA (public domain): https://images.nasa.gov",
+    "Snowcap mountains full moon by unknown, CC0: https://www.rawpixel.com/image/6034877/photo-image-moon-public-domain-mountain",
+    "Earth straddling limb Moon, as by unknown, CC0: https://www.rawpixel.com/image/8717993/photo-image-moon-space-shadows",
+    "Moon Closeup by Free Nature Stock, CC0: https://stocksnap.io/photo/moon-closeup-G11EFZCETC"
   ]
 }
