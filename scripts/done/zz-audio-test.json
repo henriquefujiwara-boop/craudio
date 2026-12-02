@@ -19,23 +19,31 @@
       "text": "Number two, the supernova. Massive stars run out of fuel, their cores collapse, and they explode.",
       "stat": "SUPERNOVA",
       "media_query": "supernova remnant Crab Nebula",
-      "nasa": true
+      "nasa": true,
+      "media": "media/zz-audio-test/scene0.jpg"
     },
     {
       "text": "Number three, the neutron star. Sometimes the leftover core is so dense that one teaspoon would weigh about a billion tons.",
       "stat": "1 BILLION TONS",
       "media_query": "neutron star pulsar",
-      "nasa": true
+      "nasa": true,
+      "media": "media/zz-audio-test/scene1.mp4"
     },
     {
       "text": "Number four, the black hole. The biggest stars collapse so hard that not even light can escape.",
       "stat": "BLACK HOLE",
       "media_query": "black hole visualization",
-      "nasa": true
+      "nasa": true,
+      "media": "media/zz-audio-test/scene2.jpg"
     }
   ],
   "sources": [
     "https://dailygalaxy.com/2026/11/remains-dead-star-6800-light-years-away/",
     "https://science.nasa.gov/universe/stars/"
+  ],
+  "credits": [
+    "Crab Nebula, as Seen by Herschel and Hubble, courtesy NASA (public domain): https://images.nasa.gov/details/PIA17563",
+    "Simulations Create New Insights Into Pulsars, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K",
+    "NASA Missions Monitor a Waking Black Hole, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e000698"
   ]
 }
