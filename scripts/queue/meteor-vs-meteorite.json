@@ -1,0 +1,73 @@
+{
+  "id": "meteor-vs-meteorite",
+  "title": "Meteor, Meteorite, Fireball: What's the Difference? #shorts",
+  "banner": "Space Rocks 101",
+  "description": "A huge fireball just lit up Michigan's sky. Here's every kind of space rock explained in under a minute, just before the Geminids peak. #space #meteor #astronomy #geminids #shorts",
+  "tags": [
+    "meteor",
+    "meteorite",
+    "fireball",
+    "meteoroid",
+    "geminids",
+    "meteor shower",
+    "astronomy",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#f77f00",
+  "scenes": [
+    {
+      "text": "Last week, a fireball lit up the sky over Michigan, and more than thirteen hundred people reported it.",
+      "stat": "1,300+ SAW IT",
+      "media_query": "fireball meteor sky",
+      "nasa": true
+    },
+    {
+      "text": "So what's the difference between all these space rocks? Number one, the meteoroid: a rock or grain drifting in space, up to about a meter wide.",
+      "stat": "METEOROID",
+      "media_query": "asteroid space rock",
+      "nasa": true
+    },
+    {
+      "text": "Number two, the meteor: the streak of light when it hits our air at tens of kilometers per second.",
+      "stat": "METEOR",
+      "media_query": "meteor streak night",
+      "nasa": true
+    },
+    {
+      "text": "Number three, the fireball: an extra bright meteor, as bright as the planet Venus, or even brighter.",
+      "stat": "FIREBALL",
+      "media_query": "bolide bright meteor",
+      "nasa": true
+    },
+    {
+      "text": "Number four, the meteorite: any piece that survives the fall and lands on the ground.",
+      "stat": "METEORITE",
+      "media_query": "iron meteorite",
+      "nasa": true
+    },
+    {
+      "text": "Number five, the meteor shower: Earth plowing through a trail of debris. The Geminids come from an asteroid called Phaethon.",
+      "stat": "GEMINIDS",
+      "media_query": "meteor shower long exposure",
+      "nasa": true
+    },
+    {
+      "text": "They peak around December fourteenth, with up to about a hundred twenty meteors an hour under dark skies.",
+      "stat": "120 / HOUR",
+      "media_query": "Geminids meteor shower",
+      "nasa": true
+    },
+    {
+      "text": "Follow so you're ready when they fall.",
+      "media_query": "night sky Milky Way",
+      "nasa": true
+    }
+  ],
+  "sources": [
+    "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/",
+    "https://en.wikipedia.org/wiki/Meteoroid",
+    "https://en.wikipedia.org/wiki/Bolide",
+    "https://en.wikipedia.org/wiki/Geminids"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "zombie-star-1181",
+  "title": "This Star Exploded in 1181… and Survived #shorts",
+  "banner": "The Zombie Star",
+  "description": "In 1181, astronomers saw a new star in Cassiopeia. New Gemini North images show the star behind it partly survived its own supernova. #space #astronomy #supernova #shorts",
+  "tags": ["zombie star", "SN 1181", "Pa 30", "supernova", "white dwarf", "astronomy", "space facts", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#9b5de5",
+  "scenes": [
+    {"text": "In the year 1181, a star exploded. And somehow, it survived.", "stat": "1181", "media_query": "supernova explosion", "nasa": true},
+    {"text": "Astronomers in China and Japan saw a new light in Cassiopeia. It stayed visible for about six months.", "stat": "185 DAYS", "media_query": "Cassiopeia constellation", "nasa": true},
+    {"text": "Its leftovers sit about seven thousand five hundred light years away, in a nebula called Pa 30.", "stat": "7,500 LY", "media_query": "supernova remnant nebula", "nasa": true},
+    {"text": "It was a rare, weak supernova called Type Iax. The blast didn't fully destroy the star.", "stat": "TYPE Iax", "media_query": "white dwarf star", "nasa": true},
+    {"text": "What's left is one of the hottest stars known, near two hundred thousand degrees, blasting a wind at sixteen thousand kilometers per second.", "stat": "200,000 K", "media_query": "hot star stellar wind", "nasa": true},
+    {"text": "Now new images from the Gemini North telescope show glowing knots strung around it, like pearls on a string.", "stat": "PEARLS", "media_query": "Gemini North telescope", "nasa": true},
+    {"text": "Each knot is more than ten times wider than Neptune's orbit.", "stat": "10x NEPTUNE", "media_query": "Neptune orbit solar system", "nasa": true},
+    {"text": "Follow for more stars that refuse to die.", "media_query": "starry night sky", "nasa": true}
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "https://en.wikipedia.org/wiki/SN_1181"
+  ]
+}

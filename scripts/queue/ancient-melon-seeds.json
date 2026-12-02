@@ -1,0 +1,61 @@
+{
+  "id": "ancient-melon-seeds",
+  "title": "1,000-Year-Old Melon Seeds Revealed a Surprise #shorts",
+  "banner": "Ancient Melons",
+  "description": "DNA from 1,000-year-old melon seeds found at a Song dynasty port shows melons back then weren't sweet at all. #archaeology #history #food #science #shorts",
+  "tags": [
+    "ancient melon",
+    "melon seeds",
+    "ancient dna",
+    "song dynasty",
+    "archaeology",
+    "food history",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#6a994e",
+  "scenes": [
+    {
+      "text": "Here is a weird food fact. A thousand years ago, melons weren't the sweet fruit you know.",
+      "stat": "1,000 YEARS",
+      "media_query": "melon seeds"
+    },
+    {
+      "text": "Archaeologists dug up melon seeds at an old harbor in Wenzhou, in southeastern China.",
+      "stat": "WENZHOU",
+      "media_query": "ancient harbor China"
+    },
+    {
+      "text": "In the Song dynasty, this port linked China to ships crossing the Pacific and Indian Oceans.",
+      "stat": "SONG DYNASTY",
+      "media_query": "Chinese junk ship"
+    },
+    {
+      "text": "The dig also turned up shipwrecks, porcelain, grapes, olives, and lychees.",
+      "stat": "SHIPWRECKS",
+      "media_query": "Song dynasty porcelain"
+    },
+    {
+      "text": "Scientists read the seeds' DNA. These melons probably came from ancestors in South Asia.",
+      "stat": "ANCIENT DNA",
+      "media_query": "DNA laboratory"
+    },
+    {
+      "text": "And they weren't sweet. They likely had pale green flesh and yellow skin, and were eaten more like a vegetable.",
+      "stat": "NOT SWEET",
+      "media_query": "green melon sliced"
+    },
+    {
+      "text": "Humans domesticated melons at least three times, in Africa and twice in India.",
+      "stat": "3 TIMES",
+      "media_query": "melon field"
+    },
+    {
+      "text": "Follow for more hidden histories of the food you eat.",
+      "media_query": "cantaloupe fruit"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+  ]
+}

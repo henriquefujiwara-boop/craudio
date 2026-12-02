@@ -1,0 +1,62 @@
+{
+  "id": "super-ice-pykrete",
+  "title": "Scientists Made Ice as Strong as Concrete #shorts",
+  "banner": "Super Ice",
+  "description": "A World War Two plan to build ships from ice inspired a new 'super ice' made with plant crystals and a protein glue. #science #engineering #ice #history #shorts",
+  "tags": [
+    "super ice",
+    "pykrete",
+    "project habakkuk",
+    "materials science",
+    "ww2 history",
+    "science facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#00b4d8",
+  "scenes": [
+    {
+      "text": "Scientists just made ice that can rival concrete. And the idea came from World War Two.",
+      "stat": "SUPER ICE",
+      "media_query": "ice block"
+    },
+    {
+      "text": "In the war, Britain looked at building a giant aircraft carrier out of ice. The plan was called Project Habakkuk.",
+      "stat": "HABAKKUK",
+      "media_query": "aircraft carrier ocean"
+    },
+    {
+      "text": "The secret was pykrete: ice mixed with about fourteen percent sawdust or wood pulp.",
+      "stat": "14% SAWDUST",
+      "media_query": "sawdust wood"
+    },
+    {
+      "text": "The wood fibers made it far tougher than plain ice. One wartime scientist said it was, weight for weight, as strong as concrete.",
+      "stat": "TOUGHER",
+      "media_query": "frozen lake ice"
+    },
+    {
+      "text": "Now a team at the Hebrew University of Jerusalem has upgraded it, with tiny plant crystals and a protein that glues them to the ice.",
+      "stat": "BIOPYKRETE",
+      "media_query": "ice crystals microscope"
+    },
+    {
+      "text": "Their super ice is about ten times stronger than normal ice, and absorbs about seventy times more energy before it breaks.",
+      "stat": "10x STRONGER",
+      "media_query": "concrete block"
+    },
+    {
+      "text": "It's still a lab test, but one day it could help build in the Arctic and Antarctica.",
+      "stat": "POLAR BUILDS",
+      "media_query": "Antarctica research station"
+    },
+    {
+      "text": "Follow for more wild ideas from history.",
+      "media_query": "iceberg sea"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "https://en.wikipedia.org/wiki/Pykrete"
+  ]
+}
