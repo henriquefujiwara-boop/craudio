@@ -50,6 +50,10 @@ MASCOT_POS = ((W - MW) // 2, H - MH - 10)
 CAPTION_Y = 1170
 INK = (29, 29, 31)
 FONT = "Inter Display"
+# Edge voices are 24 kHz MP3: high-quality resample, cut the codec's junk above 11.5 kHz,
+# and fade a few ms at each end so scene joins never click.
+AUDIO_CLEAN = ("aresample=48000:resampler=soxr:precision=28,lowpass=f=11500:poles=2,"
+               "afade=t=in:d=0.012,areverse,afade=t=in:d=0.03,areverse")
 VIDEO_EXT = (".mp4", ".webm", ".mov", ".ogv", ".mkv")
 
 
@@ -106,11 +110,15 @@ def tts(text, spec, wav_path, engine):
             try:
                 mp3 = wav_path[:-4] + ".mp3"
                 words = asyncio.run(_edge(text, spec.get("voice", "en-US-AndrewNeural"),
-                                          spec.get("rate", "+8%"), mp3))
+                                          spec.get("rate", "+5%"), mp3))
                 if words and os.path.getsize(mp3) > 1000:
-                    run(["ffmpeg", "-y", "-i", mp3, "-ar", "48000", "-ac", "1", wav_path])
-                    return wav_duration(wav_path), words
-                last = "empty audio"
+                    run(["ffmpeg", "-y", "-i", mp3, "-af", AUDIO_CLEAN, "-ar", "48000", "-ac", "1", wav_path])
+                    d = wav_duration(wav_path)
+                    if d >= words[-1][1] - 0.05:   # audio covers the last word: not cut off mid-stream
+                        return d, words
+                    last = f"truncated audio ({d:.2f}s < {words[-1][1]:.2f}s)"
+                else:
+                    last = "empty audio"
             except Exception as ex:
                 last = type(ex).__name__
             time.sleep(2 + attempt * 3)
@@ -122,7 +130,7 @@ def tts(text, spec, wav_path, engine):
     if p.returncode != 0:
         sys.stderr.write(p.stderr.decode(errors="ignore")[-2000:])
         raise SystemExit("TTS failed (edge-tts and Piper)")
-    run(["ffmpeg", "-y", "-i", raw, "-ar", "48000", "-ac", "1", wav_path])
+    run(["ffmpeg", "-y", "-i", raw, "-af", AUDIO_CLEAN, "-ar", "48000", "-ac", "1", wav_path])
     d = wav_duration(wav_path)
     toks = text.split()                       # no word timings from Piper: estimate by length
     wts = [len(t) + 2 for t in toks]
@@ -131,6 +139,22 @@ def tts(text, spec, wav_path, engine):
         dd = (d - 0.15) * wt / tot
         words.append([t, t + dd, tok]); t += dd
     return d, words
+
+
+def voice_norm(src, dst):
+    """Two-pass linear loudness normalisation (-14 LUFS, like YouTube): one fixed gain for the
+    whole track, so no pumping or warbling, plus a soft limiter for peaks."""
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af",
+                          "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    try:
+        m = json.loads(out[out.rindex("{"):out.rindex("}") + 1])
+        ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+              f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    except Exception:
+        ln = "volume=0dB"
+    run(["ffmpeg", "-y", "-i", src, "-af", f"{ln},alimiter=limit=0.89:level=false,aresample=48000",
+         "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", dst])
 
 
 def rms_envelope(wav_path, total):
@@ -364,12 +388,13 @@ def main():
     starts = [sum(durations[:i]) for i in range(len(durations))]
     total = sum(durations)
 
+    sil = os.path.join(tmp, "gap.wav")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{GAP}", "-c:a", "pcm_s16le", sil])
     with open(os.path.join(tmp, "a.txt"), "w") as f:
-        for i, wp in enumerate(wavs):
-            run(["ffmpeg", "-y", "-i", wp, "-af", f"apad=pad_dur={GAP}", "-ar", "48000", "-ac", "1",
-                 os.path.join(tmp, f"p{i}.wav")])
-            f.write(f"file 'p{i}.wav'\n")
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "a.txt", "-c", "copy", "voice.wav"], cwd=tmp)
+        for i in range(len(wavs)):
+            f.write(f"file 'v{i}.wav'\nfile 'gap.wav'\n")
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "a.txt", "-c:a", "pcm_s16le", "voice_raw.wav"], cwd=tmp)
+    voice_norm(os.path.join(tmp, "voice_raw.wav"), os.path.join(tmp, "voice.wav"))
 
     with open(os.path.join(tmp, "v.txt"), "w") as f:
         for i, (sc, d) in enumerate(zip(spec["scenes"], durations)):
@@ -392,11 +417,11 @@ def main():
     cmd = ["ffmpeg", "-y", "-i", "panels.mp4", "-loop", "1", "-i", "frame.png", "-i", "pip.mov", "-i", "voice.wav"]
     if a.music:
         cmd += ["-stream_loop", "-1", "-i", os.path.abspath(a.music), "-filter_complex",
-                vchain + ";[3:a]loudnorm=I=-14:TP=-1.5[vo];[4:a]volume=0.08[m];[vo][m]amix=inputs=2:duration=first:normalize=0[a]"]
+                vchain + ";[4:a]volume=0.08[m];[3:a][m]amix=inputs=2:duration=first:normalize=0[a]"]
     else:
-        cmd += ["-filter_complex", vchain + ";[3:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
+        cmd += ["-filter_complex", vchain + ";[3:a]anull[a]"]
     cmd += ["-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
-            "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+            "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
             "-ar", "48000", "-r", str(FPS), "-t", f"{total:.3f}", "-movflags", "+faststart", out]
     run(cmd, cwd=tmp)  # cwd=tmp keeps filter paths relative (Windows-safe)
 
