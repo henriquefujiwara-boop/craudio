@@ -20,37 +20,43 @@
       "text": "Last week, a fireball lit up the sky over Michigan, and more than thirteen hundred people reported it.",
       "stat": "1,300+ SAW IT",
       "media_query": "fireball meteor sky",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene0.webm"
     },
     {
       "text": "So what's the difference between all these space rocks? Number one, the meteoroid: a rock or grain drifting in space, up to about a meter wide.",
       "stat": "METEOROID",
       "media_query": "asteroid space rock",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene1.jpg"
     },
     {
       "text": "Number two, the meteor: the streak of light when it hits our air at tens of kilometers per second.",
       "stat": "METEOR",
       "media_query": "meteor streak night",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene2.jpg"
     },
     {
       "text": "Number three, the fireball: an extra bright meteor, as bright as the planet Venus, or even brighter.",
       "stat": "FIREBALL",
       "media_query": "bolide bright meteor",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene3.jpg"
     },
     {
       "text": "Number four, the meteorite: any piece that survives the fall and lands on the ground.",
       "stat": "METEORITE",
       "media_query": "iron meteorite",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene4.jpg"
     },
     {
       "text": "Number five, the meteor shower: Earth plowing through a trail of debris. The Geminids come from an asteroid called Phaethon.",
       "stat": "GEMINIDS",
       "media_query": "meteor shower long exposure",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene5.jpg"
     },
     {
       "text": "They peak around December fourteenth, with up to about a hundred twenty meteors an hour under dark skies.",
@@ -61,7 +67,8 @@
     {
       "text": "Follow so you're ready when they fall.",
       "media_query": "night sky Milky Way",
-      "nasa": true
+      "nasa": true,
+      "media": "media/meteor-vs-meteorite/scene7.jpg"
     }
   ],
   "sources": [
@@ -69,5 +76,14 @@
     "https://en.wikipedia.org/wiki/Meteoroid",
     "https://en.wikipedia.org/wiki/Bolide",
     "https://en.wikipedia.org/wiki/Geminids"
+  ],
+  "credits": [
+    "Fireball 2023 March 17 at 20h08m49s from Slovenia.webm by Skies of Slovenia, CC BY 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fireball_2023_March_17_at_20h08m49s_from_Slovenia.webm",
+    "Asteroid 2005 YU55 Approaches Close Earth Flyby, courtesy NASA (public domain): https://images.nasa.gov/details/PIA15019",
+    "Night sky near Flagstaff with meteor.jpg by Coconino National Forest, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Night_sky_near_Flagstaff_with_meteor.jpg",
+    "Meteor Bolide.JPG by C m handler, CC BY-SA 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Meteor_Bolide.JPG",
+    "Iron Meteorite on Mars, courtesy NASA (public domain): https://images.nasa.gov/details/PIA07269",
+    "Yearly Perseid meteor shower in Schiermonnikoog Island, Netherlands.jpg by Sorrigati, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Yearly_Perseid_meteor_shower_in_Schiermonnikoog_Island,_Netherlands.jpg",
+    "A bright airglow blankets Earth's horizon as the Milky Way illuminates the night sky, courtesy NASA (public domain): https://images.nasa.gov/details/iss073e0982823"
   ]
 }
