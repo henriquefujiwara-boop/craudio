@@ -18,8 +18,7 @@
     {
       "text": "Ninety nine million years ago, a hairy snail got stuck in tree resin. And it's still there.",
       "stat": "99 MILLION YRS",
-      "media_query": "amber fossil",
-      "media": "media/hairy-snail-amber/scene0.jpg"
+      "media_query": "amber fossil"
     },
     {
       "text": "Scientists just described it from a piece of amber from Myanmar's Hukawng Valley.",
@@ -44,8 +43,7 @@
     {
       "text": "Even the little trapdoor it used to seal its shell is still in place.",
       "stat": "STILL SEALED",
-      "media_query": "snail operculum",
-      "media": "media/hairy-snail-amber/scene5.jpg"
+      "media_query": "snail operculum"
     },
     {
       "text": "Its name is Archaeospirostoma flinti, after a singer famous for his wild spiky hair.",
@@ -59,9 +57,5 @@
   ],
   "sources": [
     "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/archaeospirostoma-flinti-amber"
-  ],
-  "credits": [
-    "Pendant: Head Female Divinity Sphinx by thegetty, CC0: https://www.rawpixel.com/image/14245994/pendant-head-female-divinity-sphinx",
-    "Please note that this image by unknown, CC0: https://www.rawpixel.com/image/7665209/image-plants-art-vintage"
   ]
 }

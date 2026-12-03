@@ -19,15 +19,13 @@
       "text": "The best meteor shower of the year is coming. Here are five facts in under a minute.",
       "stat": "GEMINIDS",
       "media_query": "meteor shower night",
-      "nasa": true,
-      "media": "media/geminids-2026/scene0.jpg"
+      "nasa": true
     },
     {
       "text": "One. It peaks on the night of December thirteenth to fourteenth.",
       "stat": "DEC 13-14",
       "media_query": "Geminid meteor",
-      "nasa": true,
-      "media": "media/geminids-2026/scene1.webm"
+      "nasa": true
     },
     {
       "text": "Two. Under dark skies you might see up to a hundred or more meteors per hour.",
@@ -39,29 +37,25 @@
       "text": "Three. Most showers come from comets. The Geminids come from an asteroid, called Phaethon.",
       "stat": "3200 PHAETHON",
       "media_query": "asteroid Phaethon",
-      "nasa": true,
-      "media": "media/geminids-2026/scene3.jpg"
+      "nasa": true
     },
     {
       "text": "Four. They're often bright and colorful, and they burn up about a hundred kilometers above you.",
       "stat": "100 KM UP",
       "media_query": "bright fireball meteor",
-      "nasa": true,
-      "media": "media/geminids-2026/scene4.jpg"
+      "nasa": true
     },
     {
       "text": "Five. This year the Moon is only a thin crescent, and it sets early, so skies stay dark.",
       "stat": "THIN MOON",
       "media_query": "crescent moon",
-      "nasa": true,
-      "media": "media/geminids-2026/scene5.jpg"
+      "nasa": true
     },
     {
       "text": "Best tip: go out after midnight, find a dark spot, and look up toward the constellation Gemini.",
       "stat": "LOOK UP",
       "media_query": "Gemini constellation",
-      "nasa": true,
-      "media": "media/geminids-2026/scene6.jpg"
+      "nasa": true
     },
     {
       "text": "Follow so you don't miss the next sky show.",
@@ -72,13 +66,5 @@
   "sources": [
     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
     "https://www.farmersalmanac.com/geminid-meteor-shower"
-  ],
-  "credits": [
-    "Astronomy: meteor shower night sky by unknown, CC0: https://www.rawpixel.com/image/14011454/astronomy-meteor-shower-the-night-sky-mezzotint-after-robinson-1783",
-    "Geminids 2021.webm by Paul Balfe, CC BY 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Geminids_2021.webm",
-    "Arecibo Observatory Radar Imagery of Phaethon Asteroid, courtesy NASA (public domain): https://images.nasa.gov/details/PIA22185",
-    "MISR Images Fireball Over Bering Sea, courtesy NASA (public domain): https://images.nasa.gov/details/PIA22825",
-    "A Glowing Crescent Moon, courtesy NASA (public domain): https://images.nasa.gov/details/PIA17416",
-    "Identifier: elementsofastron00lock (find matches)Title: Elements by unknown, CC0: https://www.rawpixel.com/image/9975768/image-cloud-face-person"
   ]
 }

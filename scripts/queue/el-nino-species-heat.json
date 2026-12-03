@@ -20,21 +20,18 @@
       "text": "Scientists can now warn animals about a heat wave nine months before it hits.",
       "stat": "9 MONTHS",
       "media_query": "Earth from space",
-      "nasa": true,
-      "media": "media/el-nino-species-heat/scene0.jpg"
+      "nasa": true
     },
     {
       "text": "A new study mixed NASA climate forecasts with maps of where species live.",
       "stat": "NASA + MAPS",
       "media_query": "El Nino sea surface temperature",
-      "nasa": true,
-      "media": "media/el-nino-species-heat/scene1.mp4"
+      "nasa": true
     },
     {
       "text": "The result: in the coming El Nino, over four thousand species could face heat beyond any record since 1980.",
       "stat": "4,159 SPECIES",
-      "media_query": "tropical rainforest",
-      "media": "media/el-nino-species-heat/scene2.jpg"
+      "media_query": "tropical rainforest"
     },
     {
       "text": "Amphibians are hit hardest. About one in four species studied, more than seventeen hundred kinds of frogs and salamanders.",
@@ -54,8 +51,7 @@
     {
       "text": "The heat usually lasts about two months, and sometimes more than six.",
       "stat": "2-6 MONTHS",
-      "media_query": "dry savanna",
-      "media": "media/el-nino-species-heat/scene6.jpg"
+      "media_query": "dry savanna"
     },
     {
       "text": "An early warning gives conservation teams time to prepare. Follow for more wild science.",
@@ -64,11 +60,5 @@
   ],
   "sources": [
     "https://www.buffalo.edu/news/releases/2026/12/4000-species-could-face-record-breaking-heat.html"
-  ],
-  "credits": [
-    "View of Skylab space station cluster in Earth orbit from CSM, courtesy NASA (public domain): https://images.nasa.gov/details/sl4-143-4707",
-    "A 3D Look at the 2015 El Niño, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20170526_ElNino_m12601_3D",
-    "Dense tropical rainforest with lush green trees, large ferns, and a cloudy mountain in the background. by jreyes18, CC0: https://wordpress.org/photos/photo/2516a68e01/",
-    "Malawi. Original public domain image by Peace Corps, CC0: https://www.rawpixel.com/image/3387966/free-photo-image-nature-africa-soil-land"
   ]
 }

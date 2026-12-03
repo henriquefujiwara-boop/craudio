@@ -19,69 +19,51 @@
       "text": "Just next door in space, astronomers found a star system that shouldn't exist.",
       "stat": "3 STARS",
       "media_query": "triple star system",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene0.jpg"
+      "nasa": true
     },
     {
       "text": "They were hunting for planets around a small red star, less than thirty light years from us.",
       "stat": "< 30 LY",
       "media_query": "red dwarf star",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene1.jpg"
+      "nasa": true
     },
     {
       "text": "Instead, the star was wobbling at nearly sixteen kilometers per second. That's over a thousand times more than expected.",
       "stat": "16 KM/S",
       "media_query": "telescope Mauna Kea night",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene2.jpg"
+      "nasa": true
     },
     {
       "text": "Something unseen was pulling on it, with more than half the mass of our Sun.",
       "stat": "0.5+ SUNS",
       "media_query": "white dwarf star",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene3.jpg"
+      "nasa": true
     },
     {
       "text": "A telescope in Hawaii finally spotted it: a faint white dwarf, the dead core of a star.",
       "stat": "WHITE DWARF",
       "media_query": "Gemini North telescope",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene4.jpg"
+      "nasa": true
     },
     {
       "text": "And there's a second white dwarf, circling the other two. Two dead stars and one living one.",
       "stat": "2 DEAD STARS",
       "media_query": "binary star orbit",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene5.jpg"
+      "nasa": true
     },
     {
       "text": "No system like it is known anywhere within a hundred light years. Its name is Welopoai.",
       "stat": "WELOPOAI",
       "media_query": "Milky Way stars",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene6.jpg"
+      "nasa": true
     },
     {
       "text": "Follow for more strange neighbors in our galaxy.",
       "media_query": "night sky stars",
-      "nasa": true,
-      "media": "media/welopoai-triple-star/scene7.jpg"
+      "nasa": true
     }
   ],
   "sources": [
     "https://www.newsbeep.com/us/937699/"
-  ],
-  "credits": [
-    "Circus Family of Stars Artist Concept, courtesy NASA (public domain): https://images.nasa.gov/details/PIA03521",
-    "Flaring Red Dwarf Star (Illustration), courtesy NASA (public domain): https://images.nasa.gov/details/PIA21473",
-    "Hubble Helps Find Smallest Known Galaxy Containing a Supermassive Black Hole, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e000984",
-    "Kepler Beyond Planets: Finding Exploding Stars (Type Ia Supernova from a White Dwarf Merger), courtesy NASA (public domain): https://images.nasa.gov/details/PIA22353",
-    "Bright Outburst on Io, courtesy NASA (public domain): https://images.nasa.gov/details/PIA18657",
-    "Wobbly Planet Orbital Schematic Illustration, courtesy NASA (public domain): https://images.nasa.gov/details/PIA17836",
-    "Our Sun Came Late to the Milky Way’s Star-Birth Party, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e000749",
-    "Star Formation in the Heart of the Swan, courtesy NASA (public domain): https://images.nasa.gov/details/PIA14102"
   ]
 }

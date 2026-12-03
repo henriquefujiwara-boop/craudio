@@ -120,8 +120,8 @@ def get(url, **kw):
         wait = float(r.headers.get("Retry-After", 0) or 0) or 4 * (attempt + 1)
         time.sleep(min(wait, 10))
     if wiki:
-        _blocked_until = time.time() + 180
-        print("  Wikimedia keeps rate-limiting; skipping it for 3 minutes")
+        _blocked_until = time.time() + 90
+        print("  Wikimedia keeps rate-limiting; pausing it for 90 seconds")
     r.raise_for_status()
     return r
 
@@ -159,8 +159,8 @@ def openverse(query, used):
     for res in r.json().get("results", []):
         if res.get("url") in used or min(res.get("width") or 0, res.get("height") or 0) < 700:
             continue
-        tags = " ".join(t.get("name", "") for t in res.get("tags") or [])
-        if not relevant(query, (res.get("title") or "") + " " + tags):
+        # Title only: Openverse tags are loose (e.g. "amber" as a color on unrelated objects).
+        if not relevant(query, res.get("title") or ""):
             continue
         return res["url"], f"{res.get('title')} by {res.get('creator') or 'unknown'}, {res.get('license', '').upper()}: {res.get('foreign_landing_url')}"
     return None
@@ -184,10 +184,9 @@ def main(path, photos_only=False):
     used = set()
     # Keep one script from eating the whole render job: after the budget, use only fast sources.
     deadline = time.time() + float(os.environ.get("FETCH_BUDGET_SEC", 420))
-    for i, sc in enumerate(spec["scenes"]):
-        q = sc.get("media_query")
-        if sc.get("media") or not q:
-            continue
+
+    def fetch_scene(i, sc):
+        q = sc["media_query"]
         space = sc.get("nasa") or SPACEY.search(q)
         tries = []
         if not photos_only:
@@ -222,9 +221,24 @@ def main(path, photos_only=False):
                 credits.append(credit)
             print(f"scene {i + 1}: {credit[:110]}")
             save(path, spec)  # keep progress if the job's time limit stops us mid-way
-            break
-        else:
-            print(f"scene {i + 1}: nothing safe found for '{q}', will use a generated card")
+            return
+
+    todo = lambda: [(i, sc) for i, sc in enumerate(spec["scenes"]) if sc.get("media_query") and not sc.get("media")]
+    # Up to 3 passes: when Wikimedia rate-limits us, wait out the pause and retry the scenes still
+    # without footage, as long as the time budget allows.
+    for n in range(3):
+        if n:
+            if not todo() or not commons_blocked():
+                break
+            wait = _blocked_until - time.time() + 1
+            if time.time() + wait + 60 > deadline:
+                break
+            print(f"  waiting {wait:.0f}s for Wikimedia, then retrying {len(todo())} scenes")
+            time.sleep(wait)
+        for i, sc in todo():
+            fetch_scene(i, sc)
+    for i, sc in todo():
+        print(f"scene {i + 1}: nothing safe found for '{sc['media_query']}', will use a generated card")
     save(path, spec)
 
 
