@@ -31,7 +31,8 @@ SPACEY = re.compile(r"\b(space|planet|nasa|moon|mars|venus|saturn|titan|star|gal
 # Skip files whose title/categories hint at things we never want on a kids-friendly science channel.
 SENSITIVE = re.compile(r"\b(war|wars|military|army|soldier|weapon|gun|bomb|missile|drug|drugs|fentanyl|heroin|cocaine|"
                        r"overdose|lethal|corpse|dead body|murder|killed|crime|police|protest|riot|nude|naked|blood|"
-                       r"execution|terror|refugee|massacre|genocide|politic|election|president|barnstar|logo|icon|"
+                       r"execution|terror|refugee|massacre|genocide|politic\w*|election|president|minister|ministre|governor|senator|mayor|"
+                       r"barnstar|logo|icon|"
                        r"map highlighting|flag of|coat of arms)\b", re.I)
 STOP = {"with", "from", "into", "over", "under", "the", "and", "for", "night", "long", "exposure", "macro", "close",
         "view", "photo", "image", "space", "from"}
