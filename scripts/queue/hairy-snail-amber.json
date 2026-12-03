@@ -1,0 +1,62 @@
+{
+  "id": "hairy-snail-amber",
+  "title": "A Hairy Snail Was Trapped in Amber 99 Million Years Ago #shorts",
+  "banner": "The Hairy Snail",
+  "description": "A tiny land snail with fringes of hair on its shell has been found in 99-million-year-old Burmese amber, and it's named after a rock singer. #fossils #amber #nature #shorts",
+  "tags": [
+    "archaeospirostoma flinti",
+    "amber fossil",
+    "hairy snail",
+    "burmese amber",
+    "fossils",
+    "science facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#f4a261",
+  "scenes": [
+    {
+      "text": "Ninety nine million years ago, a hairy snail got stuck in tree resin. And it's still there.",
+      "stat": "amber fossil",
+      "media_query": "99 MILLION YRS"
+    },
+    {
+      "text": "Scientists just described it from a piece of amber from Myanmar's Hukawng Valley.",
+      "stat": "Burmese amber",
+      "media_query": "MYANMAR"
+    },
+    {
+      "text": "Yes, hairy. Its shell is covered in tiny hair-like growths, part of the shell's outer skin.",
+      "stat": "land snail shell",
+      "media_query": "HAIRY SHELL"
+    },
+    {
+      "text": "And those hairs are grouped into flat fringes. No other snail found in this amber has that.",
+      "stat": "snail macro",
+      "media_query": "FRINGES"
+    },
+    {
+      "text": "The team scanned it with micro CT, so they never had to break the amber open.",
+      "stat": "CT scanner",
+      "media_query": "MICRO CT"
+    },
+    {
+      "text": "Even the little trapdoor it used to seal its shell is still in place.",
+      "stat": "snail operculum",
+      "media_query": "STILL SEALED"
+    },
+    {
+      "text": "Its name is Archaeospirostoma flinti, after a singer famous for his wild spiky hair.",
+      "stat": "amber insect inclusion",
+      "media_query": "A. FLINTI"
+    },
+    {
+      "text": "Follow for more creatures frozen in time.",
+      "stat": "amber resin tree",
+      "media_query": null
+    }
+  ],
+  "sources": [
+    "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/archaeospirostoma-flinti-amber"
+  ]
+}

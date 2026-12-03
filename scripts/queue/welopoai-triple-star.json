@@ -1,0 +1,70 @@
+{
+  "id": "welopoai-triple-star",
+  "title": "A Star System Next Door That 'Shouldn't Exist' #shorts",
+  "banner": "The Impossible Neighbor",
+  "description": "Astronomers hunting for planets near a small red star found two hidden white dwarfs instead, in a triple system less than 30 light years away. #space #astronomy #stars #shorts",
+  "tags": [
+    "welopoai",
+    "triple star",
+    "white dwarf",
+    "red dwarf",
+    "astronomy",
+    "space facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#4cc9f0",
+  "scenes": [
+    {
+      "text": "Just next door in space, astronomers found a star system that shouldn't exist.",
+      "stat": "triple star system",
+      "media_query": "3 STARS",
+      "nasa": true
+    },
+    {
+      "text": "They were hunting for planets around a small red star, less than thirty light years from us.",
+      "stat": "red dwarf star",
+      "media_query": "< 30 LY",
+      "nasa": true
+    },
+    {
+      "text": "Instead, the star was wobbling at nearly sixteen kilometers per second. That's over a thousand times more than expected.",
+      "stat": "telescope Mauna Kea night",
+      "media_query": "16 KM/S",
+      "nasa": true
+    },
+    {
+      "text": "Something unseen was pulling on it, with more than half the mass of our Sun.",
+      "stat": "white dwarf star",
+      "media_query": "0.5+ SUNS",
+      "nasa": true
+    },
+    {
+      "text": "A telescope in Hawaii finally spotted it: a faint white dwarf, the dead core of a star.",
+      "stat": "Gemini North telescope",
+      "media_query": "WHITE DWARF",
+      "nasa": true
+    },
+    {
+      "text": "And there's a second white dwarf, circling the other two. Two dead stars and one living one.",
+      "stat": "binary star orbit",
+      "media_query": "2 DEAD STARS",
+      "nasa": true
+    },
+    {
+      "text": "No system like it is known anywhere within a hundred light years. Its name is Welopoai.",
+      "stat": "Milky Way stars",
+      "media_query": "WELOPOAI",
+      "nasa": true
+    },
+    {
+      "text": "Follow for more strange neighbors in our galaxy.",
+      "stat": "night sky stars",
+      "media_query": null,
+      "nasa": true
+    }
+  ],
+  "sources": [
+    "https://www.newsbeep.com/us/937699/"
+  ]
+}

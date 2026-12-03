@@ -1,0 +1,65 @@
+{
+  "id": "el-nino-species-heat",
+  "title": "El Niño Could Hit 4,000 Species With Record Heat #shorts",
+  "banner": "Heat Warning for Wildlife",
+  "description": "A new early warning system combines NASA forecasts with species maps and predicts that more than 4,000 species could face record heat in the coming El Niño. #nature #wildlife #climate #science #shorts",
+  "tags": [
+    "el nino",
+    "wildlife",
+    "climate",
+    "amphibians",
+    "heatwave",
+    "science facts",
+    "nature",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#e76f51",
+  "scenes": [
+    {
+      "text": "Scientists can now warn animals about a heat wave nine months before it hits.",
+      "stat": "Earth from space",
+      "media_query": "9 MONTHS",
+      "nasa": true
+    },
+    {
+      "text": "A new study mixed NASA climate forecasts with maps of where species live.",
+      "stat": "El Nino sea surface temperature",
+      "media_query": "NASA + MAPS",
+      "nasa": true
+    },
+    {
+      "text": "The result: in the coming El Nino, over four thousand species could face heat beyond any record since 1980.",
+      "stat": "tropical rainforest",
+      "media_query": "4,159 SPECIES"
+    },
+    {
+      "text": "Amphibians are hit hardest. About one in four species studied, more than seventeen hundred kinds of frogs and salamanders.",
+      "stat": "tree frog",
+      "media_query": "1 IN 4"
+    },
+    {
+      "text": "Reptiles, birds and mammals are on the list too.",
+      "stat": "chameleon lizard",
+      "media_query": "REPTILES"
+    },
+    {
+      "text": "Hot spots include the Amazon, Madagascar, subtropical Africa and parts of Australia.",
+      "stat": "Madagascar forest",
+      "media_query": "AMAZON"
+    },
+    {
+      "text": "The heat usually lasts about two months, and sometimes more than six.",
+      "stat": "dry savanna",
+      "media_query": "2-6 MONTHS"
+    },
+    {
+      "text": "An early warning gives conservation teams time to prepare. Follow for more wild science.",
+      "stat": "wildlife conservation",
+      "media_query": null
+    }
+  ],
+  "sources": [
+    "https://www.buffalo.edu/news/releases/2026/12/4000-species-could-face-record-breaking-heat.html"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "geminids-2026",
+  "title": "5 Facts About December's Best Meteor Shower #shorts",
+  "banner": "Geminids 2026",
+  "description": "The Geminid meteor shower peaks on the night of December 13 to 14. Here are five facts in under a minute. #space #meteorshower #geminids #astronomy #shorts",
+  "tags": [
+    "geminids",
+    "geminid meteor shower",
+    "meteor shower 2026",
+    "3200 phaethon",
+    "astronomy",
+    "night sky",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#ffd166",
+  "scenes": [
+    {
+      "text": "The best meteor shower of the year is coming. Here are five facts in under a minute.",
+      "stat": "meteor shower night",
+      "media_query": "GEMINIDS",
+      "nasa": true
+    },
+    {
+      "text": "One. It peaks on the night of December thirteenth to fourteenth.",
+      "stat": "Geminid meteor",
+      "media_query": "DEC 13-14",
+      "nasa": true
+    },
+    {
+      "text": "Two. Under dark skies you might see up to a hundred or more meteors per hour.",
+      "stat": "meteor shower long exposure",
+      "media_query": "100+ / HOUR",
+      "nasa": true
+    },
+    {
+      "text": "Three. Most showers come from comets. The Geminids come from an asteroid, called Phaethon.",
+      "stat": "asteroid Phaethon",
+      "media_query": "3200 PHAETHON",
+      "nasa": true
+    },
+    {
+      "text": "Four. They're often bright and colorful, and they burn up about a hundred kilometers above you.",
+      "stat": "bright fireball meteor",
+      "media_query": "100 KM UP",
+      "nasa": true
+    },
+    {
+      "text": "Five. This year the Moon is only a thin crescent, and it sets early, so skies stay dark.",
+      "stat": "crescent moon",
+      "media_query": "THIN MOON",
+      "nasa": true
+    },
+    {
+      "text": "Best tip: go out after midnight, find a dark spot, and look up toward the constellation Gemini.",
+      "stat": "Gemini constellation",
+      "media_query": "LOOK UP",
+      "nasa": true
+    },
+    {
+      "text": "Follow so you don't miss the next sky show.",
+      "stat": "stargazing night sky",
+      "media_query": null,
+      "nasa": true
+    }
+  ],
+  "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.farmersalmanac.com/geminid-meteor-shower"
+  ]
+}
