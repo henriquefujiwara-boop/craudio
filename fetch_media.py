@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 
 import requests
 
@@ -27,11 +28,42 @@ MAX_BYTES = 70 * 1024 * 1024
 SPACEY = re.compile(r"\b(space|planet|nasa|moon|mars|venus|saturn|titan|star|galaxy|comet|rocket|orbit|astronaut|sun|asteroid|nebula)\b", re.I)
 
 
+# Skip files whose title/categories hint at things we never want on a kids-friendly science channel.
+SENSITIVE = re.compile(r"\b(war|wars|military|army|soldier|weapon|gun|bomb|missile|drug|drugs|fentanyl|heroin|cocaine|"
+                       r"overdose|lethal|corpse|dead body|murder|killed|crime|police|protest|riot|nude|naked|blood|"
+                       r"execution|terror|refugee|massacre|genocide|politic|election|president|barnstar|logo|icon|"
+                       r"map highlighting|flag of|coat of arms)\b", re.I)
+STOP = {"with", "from", "into", "over", "under", "the", "and", "for", "night", "long", "exposure", "macro", "close",
+        "view", "photo", "image", "space", "from"}
+
+
+def words(q):
+    out = []
+    for w in re.findall(r"[a-z0-9]+", q.lower()):
+        if len(w) < 4 or w in STOP:
+            continue
+        out.append(w[:-1] if w.endswith("s") and len(w) > 4 else w)
+    return out
+
+
+def relevant(query, text):
+    """True when the file looks on-topic: at least one key query word appears in its title or
+    categories, and nothing in them is on the sensitive list. Free-text search on Commons and
+    Openverse often returns files that only mention the word deep in a description."""
+    text = (text or "").lower()
+    if SENSITIVE.search(text):
+        return False
+    keys = words(query)
+    return not keys or any(k in text for k in keys)
+
+
 def strip(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
 def commons(query, kind, used):
+    if commons_blocked():
+        return None
     ft = "video" if kind == "video" else "bitmap"
     r = get(COMMONS, timeout=25, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
@@ -45,6 +77,9 @@ def commons(query, kind, used):
         lic = strip(meta.get("LicenseShortName", {}).get("value"))
         url = ii.get("thumburl") if kind == "image" and ii.get("thumburl") else ii.get("url")
         if not url or url in used or not OK_LICENSE.match(lic):
+            continue
+        cats = strip(meta.get("Categories", {}).get("value"))
+        if not relevant(query, p["title"].replace("File:", "") + " " + cats):
             continue
         if ii.get("size", 0) > MAX_BYTES:
             continue
@@ -63,15 +98,31 @@ BORING = re.compile(r"(live|interview|briefing|conference|episode|webinar|talk|p
 MOTION = re.compile(r"(animation|visualization|flyover|fly-over|time-?lapse|footage|b-roll|simulation|tour)", re.I)
 
 
+_blocked_until = 0.0
+
+
+def commons_blocked():
+    return time.time() < _blocked_until
+
+
 def get(url, **kw):
-    """GET with polite retries: shared CI IPs often hit Wikimedia's 429 rate limit."""
-    import time
-    for attempt in range(5):
-        r = requests.get(url, headers=UA, timeout=kw.pop("timeout", 30), **kw)
+    """GET with a few short retries. Shared CI IPs often hit Wikimedia's 429 rate limit; when the
+    retries run out, Wikimedia is skipped for a few minutes instead of stalling every scene."""
+    global _blocked_until
+    timeout = kw.pop("timeout", 30)
+    wiki = "wikimedia.org" in url
+    if wiki and commons_blocked():
+        raise requests.HTTPError("Wikimedia rate-limited, skipping for now")
+    for attempt in range(3):
+        r = requests.get(url, headers=UA, timeout=timeout, **kw)
         if r.status_code not in (429, 503):
             return r
-        wait = float(r.headers.get("Retry-After", 0) or 0) or 5 * (attempt + 1)
-        time.sleep(min(wait, 30))
+        wait = float(r.headers.get("Retry-After", 0) or 0) or 4 * (attempt + 1)
+        time.sleep(min(wait, 10))
+    if wiki:
+        _blocked_until = time.time() + 180
+        print("  Wikimedia keeps rate-limiting; skipping it for 3 minutes")
+    r.raise_for_status()
     return r
 
 
@@ -85,6 +136,8 @@ def nasa(query, used, media_type):
         title, nid = data.get("title", "NASA"), data.get("nasa_id")
         if nid in used or BORING.search(title) or BORING.search(nid or ""):
             continue  # skip talk shows, press events, launch-pad photos
+        if not relevant(query, title + " " + " ".join(data.get("keywords") or [])):
+            continue
         if media_type == "video" and not MOTION.search(title + " " + data.get("description", "")[:300]):
             continue  # only real visuals (animations, flyovers), not interviews
         try:
@@ -106,6 +159,9 @@ def openverse(query, used):
     for res in r.json().get("results", []):
         if res.get("url") in used or min(res.get("width") or 0, res.get("height") or 0) < 700:
             continue
+        tags = " ".join(t.get("name", "") for t in res.get("tags") or [])
+        if not relevant(query, (res.get("title") or "") + " " + tags):
+            continue
         return res["url"], f"{res.get('title')} by {res.get('creator') or 'unknown'}, {res.get('license', '').upper()}: {res.get('foreign_landing_url')}"
     return None
 
@@ -126,6 +182,8 @@ def main(path, photos_only=False):
     os.makedirs(folder, exist_ok=True)
     credits = spec.setdefault("credits", [])
     used = set()
+    # Keep one script from eating the whole render job: after the budget, use only fast sources.
+    deadline = time.time() + float(os.environ.get("FETCH_BUDGET_SEC", 420))
     for i, sc in enumerate(spec["scenes"]):
         q = sc.get("media_query")
         if sc.get("media") or not q:
@@ -139,6 +197,9 @@ def main(path, photos_only=False):
             if i % 3 == 1 and not photos_only:   # sprinkle some NASA motion footage in
                 tries.insert(0, lambda: nasa(q, used, "video"))
         tries += [lambda: openverse(q, used), lambda: commons(q, "image", used)]
+        if time.time() > deadline:
+            print(f"  scene {i + 1}: time budget used up, skipping slow sources")
+            tries = ([lambda: nasa(q, used, "image")] if space else []) + [lambda: openverse(q, used)]
         for t in tries:
             try:
                 hit = t()
@@ -160,10 +221,16 @@ def main(path, photos_only=False):
             if credit not in credits:
                 credits.append(credit)
             print(f"scene {i + 1}: {credit[:110]}")
+            save(path, spec)  # keep progress if the job's time limit stops us mid-way
             break
         else:
             print(f"scene {i + 1}: nothing safe found for '{q}', will use a generated card")
-    json.dump(spec, open(path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    save(path, spec)
+
+
+def save(path, spec):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(spec, f, indent=2, ensure_ascii=False)
 
 
 if __name__ == "__main__":

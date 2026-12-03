@@ -18,45 +18,44 @@
   "scenes": [
     {
       "text": "Scientists can now warn animals about a heat wave nine months before it hits.",
-      "stat": "Earth from space",
-      "media_query": "9 MONTHS",
+      "stat": "9 MONTHS",
+      "media_query": "Earth from space",
       "nasa": true
     },
     {
       "text": "A new study mixed NASA climate forecasts with maps of where species live.",
-      "stat": "El Nino sea surface temperature",
-      "media_query": "NASA + MAPS",
+      "stat": "NASA + MAPS",
+      "media_query": "El Nino sea surface temperature",
       "nasa": true
     },
     {
       "text": "The result: in the coming El Nino, over four thousand species could face heat beyond any record since 1980.",
-      "stat": "tropical rainforest",
-      "media_query": "4,159 SPECIES"
+      "stat": "4,159 SPECIES",
+      "media_query": "tropical rainforest"
     },
     {
       "text": "Amphibians are hit hardest. About one in four species studied, more than seventeen hundred kinds of frogs and salamanders.",
-      "stat": "tree frog",
-      "media_query": "1 IN 4"
+      "stat": "1 IN 4",
+      "media_query": "tree frog"
     },
     {
       "text": "Reptiles, birds and mammals are on the list too.",
-      "stat": "chameleon lizard",
-      "media_query": "REPTILES"
+      "stat": "REPTILES",
+      "media_query": "chameleon lizard"
     },
     {
       "text": "Hot spots include the Amazon, Madagascar, subtropical Africa and parts of Australia.",
-      "stat": "Madagascar forest",
-      "media_query": "AMAZON"
+      "stat": "AMAZON",
+      "media_query": "Madagascar forest"
     },
     {
       "text": "The heat usually lasts about two months, and sometimes more than six.",
-      "stat": "dry savanna",
-      "media_query": "2-6 MONTHS"
+      "stat": "2-6 MONTHS",
+      "media_query": "dry savanna"
     },
     {
       "text": "An early warning gives conservation teams time to prepare. Follow for more wild science.",
-      "stat": "wildlife conservation",
-      "media_query": null
+      "media_query": "wildlife conservation"
     }
   ],
   "sources": [
