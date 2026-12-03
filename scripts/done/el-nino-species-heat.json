@@ -20,38 +20,45 @@
       "text": "Scientists can now warn animals about a heat wave nine months before it hits.",
       "stat": "9 MONTHS",
       "media_query": "Earth from space",
-      "nasa": true
+      "nasa": true,
+      "media": "media/el-nino-species-heat/scene0.jpg"
     },
     {
       "text": "A new study mixed NASA climate forecasts with maps of where species live.",
       "stat": "NASA + MAPS",
       "media_query": "El Nino sea surface temperature",
-      "nasa": true
+      "nasa": true,
+      "media": "media/el-nino-species-heat/scene1.mp4"
     },
     {
       "text": "The result: in the coming El Nino, over four thousand species could face heat beyond any record since 1980.",
       "stat": "4,159 SPECIES",
-      "media_query": "tropical rainforest"
+      "media_query": "tropical rainforest",
+      "media": "media/el-nino-species-heat/scene2.jpg"
     },
     {
       "text": "Amphibians are hit hardest. About one in four species studied, more than seventeen hundred kinds of frogs and salamanders.",
       "stat": "1 IN 4",
-      "media_query": "tree frog"
+      "media_query": "tree frog",
+      "media": "media/el-nino-species-heat/scene3.webm"
     },
     {
       "text": "Reptiles, birds and mammals are on the list too.",
       "stat": "REPTILES",
-      "media_query": "chameleon lizard"
+      "media_query": "chameleon lizard",
+      "media": "media/el-nino-species-heat/scene4.ogv"
     },
     {
       "text": "Hot spots include the Amazon, Madagascar, subtropical Africa and parts of Australia.",
       "stat": "AMAZON",
-      "media_query": "Madagascar forest"
+      "media_query": "Madagascar forest",
+      "media": "media/el-nino-species-heat/scene5.jpg"
     },
     {
       "text": "The heat usually lasts about two months, and sometimes more than six.",
       "stat": "2-6 MONTHS",
-      "media_query": "dry savanna"
+      "media_query": "dry savanna",
+      "media": "media/el-nino-species-heat/scene6.jpg"
     },
     {
       "text": "An early warning gives conservation teams time to prepare. Follow for more wild science.",
@@ -60,5 +67,14 @@
   ],
   "sources": [
     "https://www.buffalo.edu/news/releases/2026/12/4000-species-could-face-record-breaking-heat.html"
+  ],
+  "credits": [
+    "View of Skylab space station cluster in Earth orbit from CSM, courtesy NASA (public domain): https://images.nasa.gov/details/sl4-143-4707",
+    "A 3D Look at the 2015 El Niño, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20170526_ElNino_m12601_3D",
+    "Dense tropical rainforest with lush green trees, large ferns, and a cloudy mountain in the background. by jreyes18, CC0: https://wordpress.org/photos/photo/2516a68e01/",
+    "A single horned impala antelope walking across a scorched dry savannah field dotted with scattered acacia trees. by Mohammed Kateregga, CC0: https://wordpress.org/photos/photo/3246acf7b5/",
+    "Tree frog in Costa Rica.webm by Leonora Enking, CC BY-SA 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tree_frog_in_Costa_Rica.webm",
+    "Camaleón - Calidad- 10.ogv by Emilio J. Rodríguez Posada, CC BY-SA 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Camale%C3%B3n_-_Calidad-_10.ogv",
+    "File:Ralava Beboarimisa, ministre de l'Environnement, de l'Ecologie, de la Mer et des Forêts de Madagascar.jpg by COP PARIS, CC0: https://commons.wikimedia.org/w/index.php?curid=48960522"
   ]
 }

@@ -18,7 +18,8 @@
     {
       "text": "Ninety nine million years ago, a hairy snail got stuck in tree resin. And it's still there.",
       "stat": "99 MILLION YRS",
-      "media_query": "amber fossil"
+      "media_query": "amber fossil",
+      "media": "media/hairy-snail-amber/scene0.jpg"
     },
     {
       "text": "Scientists just described it from a piece of amber from Myanmar's Hukawng Valley.",
@@ -57,5 +58,8 @@
   ],
   "sources": [
     "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/archaeospirostoma-flinti-amber"
+  ],
+  "credits": [
+    "Fossilized ancient seed pod by thegetty, CC0: https://www.rawpixel.com/image/14280936/bead"
   ]
 }
