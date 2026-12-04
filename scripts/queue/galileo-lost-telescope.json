@@ -1,0 +1,22 @@
+{
+  "id": "galileo-lost-telescope",
+  "title": "Galileo May Have Built a Telescope History Forgot #shorts",
+  "banner": "Galileo's Lost Telescope",
+  "description": "A forgotten 1666 book describes a four-lens telescope 'made by Galileo', which could push this design back to at least 1630. #history #science #telescope #galileo #shorts",
+  "tags": ["galileo", "telescope history", "history facts", "astronomy history", "science history", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#c9a227",
+  "scenes": [
+    {"text": "A forgotten book says Galileo built a telescope that nobody knew about.", "stat": "FORGOTTEN", "media_query": "antique telescope"},
+    {"text": "It was written in 1666 by a Spanish friar named Ignacio Muñoz.", "stat": "1666", "media_query": "old manuscript book"},
+    {"text": "He described a telescope with four lenses, and wrote that it was made by Galileo.", "stat": "4 LENSES", "media_query": "telescope lens optics"},
+    {"text": "It was handed to him by the viceroy of New Spain, and Muñoz drew it in detail.", "stat": "NEW SPAIN", "media_query": "historic telescope drawing"},
+    {"text": "Until now, the earliest known four-lens telescopes dated to the mid 1640s.", "stat": "1640s", "media_query": "17th century telescope"},
+    {"text": "If this is right, that history moves back to 1630 at the latest.", "stat": "1630", "media_query": "Galileo telescope museum"},
+    {"text": "A historian at the University of Limerick found it. The claim isn't confirmed yet, and only eight telescopes from that era survive.", "stat": "ONLY 8", "media_query": "Florence museum"},
+    {"text": "Follow for more history hiding in plain sight.", "media_query": "starry night sky", "nasa": true}
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+  ]
+}

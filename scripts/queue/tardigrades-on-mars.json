@@ -1,0 +1,22 @@
+{
+  "id": "tardigrades-on-mars",
+  "title": "Could Water Bears Survive 1,000 Years on Mars? #shorts",
+  "banner": "Water Bears on Mars",
+  "description": "Scientists blasted 6,000 dried-out tardigrades with Mars-like conditions. A model says the toughest could last over a thousand years, if shielded from UV. #space #mars #tardigrades #science #shorts",
+  "tags": ["tardigrades", "water bears", "mars", "astrobiology", "space facts", "science", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#e4572e",
+  "scenes": [
+    {"text": "A tiny animal might survive on Mars for more than a thousand years.", "stat": "1,000+ YEARS", "media_query": "Mars surface", "nasa": true},
+    {"text": "Meet the tardigrade, or water bear. When it dries out, it curls into a dormant ball called a tun.", "stat": "WATER BEAR", "media_query": "tardigrade microscope"},
+    {"text": "Scientists at Penn State Altoona dried out six thousand of them and put them in boxes that copied Mars.", "stat": "6,000", "media_query": "laboratory microscope"},
+    {"text": "For twenty eight days, they faced Martian air, Martian soil and huge doses of radiation.", "stat": "28 DAYS", "media_query": "Mars atmosphere", "nasa": true},
+    {"text": "The top dose was about double the radiation the Martian surface would collect in thirty nine thousand years.", "stat": "2x", "media_query": "Mars dust storm", "nasa": true},
+    {"text": "The fake Mars air was fine. But fake Martian soil plus radiation hit them hard.", "stat": "SOIL", "media_query": "Mars regolith rover", "nasa": true},
+    {"text": "Still, a model says the toughest could last over a millennium, if they're shielded from ultraviolet light.", "stat": "UV SHIELD", "media_query": "Mars planet", "nasa": true},
+    {"text": "Follow for more creatures that refuse to die.", "media_query": "tardigrade"}
+  ],
+  "sources": [
+    "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+  ]
+}
