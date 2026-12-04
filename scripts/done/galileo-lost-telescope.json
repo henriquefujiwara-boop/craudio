@@ -1,0 +1,77 @@
+{
+  "id": "galileo-lost-telescope",
+  "title": "Galileo May Have Built a Telescope History Forgot #shorts",
+  "banner": "Galileo's Lost Telescope",
+  "description": "A forgotten 1666 book describes a four-lens telescope 'made by Galileo', which could push this design back to at least 1630. #history #science #telescope #galileo #shorts",
+  "tags": [
+    "galileo",
+    "telescope history",
+    "history facts",
+    "astronomy history",
+    "science history",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#c9a227",
+  "scenes": [
+    {
+      "text": "A forgotten book says Galileo built a telescope that nobody knew about.",
+      "stat": "FORGOTTEN",
+      "media_query": "antique telescope",
+      "media": "media/galileo-lost-telescope/scene0.jpg"
+    },
+    {
+      "text": "It was written in 1666 by a Spanish friar named Ignacio Muñoz.",
+      "stat": "1666",
+      "media_query": "old manuscript book",
+      "media": "media/galileo-lost-telescope/scene1.jpg"
+    },
+    {
+      "text": "He described a telescope with four lenses, and wrote that it was made by Galileo.",
+      "stat": "4 LENSES",
+      "media_query": "telescope lens optics",
+      "media": "media/galileo-lost-telescope/scene2.jpg"
+    },
+    {
+      "text": "It was handed to him by the viceroy of New Spain, and Muñoz drew it in detail.",
+      "stat": "NEW SPAIN",
+      "media_query": "historic telescope drawing",
+      "media": "media/galileo-lost-telescope/scene3.jpg"
+    },
+    {
+      "text": "Until now, the earliest known four-lens telescopes dated to the mid 1640s.",
+      "stat": "1640s",
+      "media_query": "17th century telescope",
+      "media": "media/galileo-lost-telescope/scene4.jpg"
+    },
+    {
+      "text": "If this is right, that history moves back to 1630 at the latest.",
+      "stat": "1630",
+      "media_query": "Galileo telescope museum"
+    },
+    {
+      "text": "A historian at the University of Limerick found it. The claim isn't confirmed yet, and only eight telescopes from that era survive.",
+      "stat": "ONLY 8",
+      "media_query": "Florence museum",
+      "media": "media/galileo-lost-telescope/scene6.jpg"
+    },
+    {
+      "text": "Follow for more history hiding in plain sight.",
+      "media_query": "starry night sky",
+      "nasa": true,
+      "media": "media/galileo-lost-telescope/scene7.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+  ],
+  "credits": [
+    "Free antique binoculars image by unknown, CC0: https://www.rawpixel.com/image/5902665/photo-image-public-domain-vintage-glass",
+    "Illuminated Manuscript, Bible (part), Naomi and Ruth, Walters Manuscript W.805, fol. 155v - 7351796512 by Walters Art Museum Illuminated Manuscripts, CC0: https://commons.wikimedia.org/w/index.php?curid=98491111",
+    "optical experiment using giant lens by unknown, CC0: https://www.rawpixel.com/image/13998202/image-cartoon-person-art",
+    "Historic American Buildings Survey W. N. Manning, Photographer, April 7, 1934. TELESCOPE IN OBSERVATORY. - University of Alabama, Observatory, Stadium Drive and Fifth Street, HABS ALA,63-TUSLO,3C-3.tif by Unknown author, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_W._N._Manning,_Photographer,_April_7,_1934._TELESCOPE_IN_OBSERVATORY._-_University_of_Alabama,_Observatory,_Stadium_Drive_and_Fifth_Street,_HABS_ALA,63-TUSLO,3C-3.tif",
+    "Huygens Aerial telescope, 1684.jpg by Christiaan Huygens, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Huygens_Aerial_telescope,_1684.jpg",
+    "Florence Museum Samuel Hurst Seager by museumofnewzealand, CC0: https://www.rawpixel.com/image/9865509/florence-museum-samuel-hurst-seager",
+    "The city lights of New Delhi, India, underneath a starry night sky, courtesy NASA (public domain): https://images.nasa.gov/details/iss073e0685684"
+  ]
+}

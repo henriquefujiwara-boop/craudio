@@ -1,0 +1,88 @@
+{
+  "id": "europa-clipper-earth-flyby",
+  "title": "NASA Just Used Earth as a Slingshot to Jupiter #shorts",
+  "banner": "Earth Slingshot",
+  "description": "NASA's Europa Clipper swung past Earth on December 3 to pick up speed for Jupiter, where it will study an icy moon with a hidden ocean. #space #nasa #jupiter #europa #shorts",
+  "tags": [
+    "europa clipper",
+    "gravity assist",
+    "jupiter",
+    "europa",
+    "nasa",
+    "space facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#3a86ff",
+  "scenes": [
+    {
+      "text": "This week, NASA's biggest deep space probe used Earth as a slingshot.",
+      "stat": "SLINGSHOT",
+      "media_query": "Europa Clipper spacecraft",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene0.jpg"
+    },
+    {
+      "text": "Europa Clipper weighs about six thousand kilograms, and it's heading for Jupiter.",
+      "stat": "6,000 KG",
+      "media_query": "Europa Clipper",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene1.mp4"
+    },
+    {
+      "text": "On December third, it passed only about three thousand kilometers above Earth, west of Africa.",
+      "stat": "~3,000 KM",
+      "media_query": "Earth from space Africa",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene2.jpg"
+    },
+    {
+      "text": "Earth's gravity bent its path and sped it up, saving fuel. That's called a gravity assist.",
+      "stat": "FREE SPEED",
+      "media_query": "gravity assist trajectory",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene3.webm"
+    },
+    {
+      "text": "It already did this at Mars in March 2025, flying just eight hundred eighty four kilometers above it.",
+      "stat": "884 KM",
+      "media_query": "Mars planet",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene4.jpg"
+    },
+    {
+      "text": "All nine of its science instruments were switched on for the pass, as a test run.",
+      "stat": "9 INSTRUMENTS",
+      "media_query": "spacecraft instruments",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene5.jpg"
+    },
+    {
+      "text": "It reaches Jupiter in April 2030. The target is Europa, a moon hiding an ocean under its ice.",
+      "stat": "2030",
+      "media_query": "Jupiter moon Europa",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene6.jpg"
+    },
+    {
+      "text": "Follow to ride along to Jupiter.",
+      "media_query": "Jupiter",
+      "nasa": true,
+      "media": "media/europa-clipper-earth-flyby/scene7.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+    "https://en.wikipedia.org/wiki/Europa_Clipper"
+  ],
+  "credits": [
+    "NASA Begins Assembly of Europa Clipper Spacecraft, courtesy NASA (public domain): https://images.nasa.gov/details/PIA25125",
+    "NASA’s Europa Clipper Mission Animations, courtesy NASA (public domain): https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+    "'EPIC' View of Africa and Europe from a Million Miles Away, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e000676",
+    "Composite image of the planet Mars taken by Hubble Space Telescope (HST), courtesy NASA (public domain): https://images.nasa.gov/details/S91-32389",
+    "Voyager 2 Spacecraft Instruments, courtesy NASA (public domain): https://images.nasa.gov/details/PIA22915",
+    "Looking for Eruptions at Jupiter's Moon Europa, courtesy NASA (public domain): https://images.nasa.gov/details/PIA25694",
+    "Jupiter Plume, courtesy NASA (public domain): https://images.nasa.gov/details/PIA01518",
+    "Lucy Earth Gravity Assist Trajectory Visualizations (SVS5044 - lucy ega1 australia 2160p60).webm by NASA's Scientific Visualization Studio - USRA/Kel Elkins, KBR Wyle Services, LLC, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lucy_Earth_Gravity_Assist_Trajectory_Visualizations_(SVS5044_-_lucy_ega1_australia_2160p60).webm"
+  ]
+}

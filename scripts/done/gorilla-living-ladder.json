@@ -1,0 +1,72 @@
+{
+  "id": "gorilla-living-ladder",
+  "title": "Two Gorillas Built a Living Ladder to Beat a Fence #shorts",
+  "banner": "The Gorilla Ladder",
+  "description": "Security cameras at an Israeli zoo caught two gorilla sisters teaming up to get past an electric fence. #animals #gorilla #wildlife #science #shorts",
+  "tags": [
+    "gorillas",
+    "animal intelligence",
+    "western lowland gorilla",
+    "primates",
+    "animal facts",
+    "science",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#2a9d8f",
+  "scenes": [
+    {
+      "text": "Two gorillas worked together to outsmart an electric fence. And a camera caught it.",
+      "stat": "CAUGHT",
+      "media_query": "western lowland gorilla"
+    },
+    {
+      "text": "They're half-sisters, Amelia and Lisha, living at the Ramat Gan Safari in Israel.",
+      "stat": "SISTERS",
+      "media_query": "gorilla zoo"
+    },
+    {
+      "text": "The tree they wanted had an electric barrier around its trunk, so climbing straight up was off the table.",
+      "stat": "ZAP",
+      "media_query": "electric fence",
+      "media": "media/gorilla-living-ladder/scene2.jpg"
+    },
+    {
+      "text": "So Lisha stood on all fours on a rock. Amelia climbed onto her back.",
+      "stat": "TEAMWORK",
+      "media_query": "gorilla climbing"
+    },
+    {
+      "text": "From there, she reached a branch about four and a half meters off the ground.",
+      "stat": "4.5 M",
+      "media_query": "tree branches leaves",
+      "media": "media/gorilla-living-ladder/scene4.jpg"
+    },
+    {
+      "text": "Researchers at Tel Aviv University found three of these ladder moments, in 2021, 2024 and 2025.",
+      "stat": "3 TIMES",
+      "media_query": "gorilla eating"
+    },
+    {
+      "text": "The weird part? The sisters rarely groom each other, and they sleep apart.",
+      "stat": "NOT CLOSE",
+      "media_query": "gorilla resting",
+      "media": "media/gorilla-living-ladder/scene6.jpeg"
+    },
+    {
+      "text": "Follow for more animals smarter than we think.",
+      "media_query": "gorilla face",
+      "media": "media/gorilla-living-ladder/scene7.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+    "https://scitechdaily.com/security-footage-catches-two-zoo-gorillas-forming-a-living-ladder-to-outsmart-an-electric-fence/"
+  ],
+  "credits": [
+    "Electric fence sign by unknown, CC0: https://www.rawpixel.com/image/6032761/photo-image-sticker-public-domain-free",
+    "Free tree branch leaves closeup by unknown, CC0: https://www.rawpixel.com/image/5910175/image-public-domain-leaves-tree",
+    "A western lowland gorilla rests quietly against a rocky wall inside its enclosure. Its calm pose and thoughtful expression create a peaceful yet powerful wildlife scene at the Frankfurt Zoo in Germany. by Bigul Malayi, CC0: https://wordpress.org/photos/photo/4006a023cb/",
+    "Gorilla's face closeup, wildlife background by U.S. Agency for International Development, CC0: https://www.rawpixel.com/image/6201684/photo-image-background-face-tree"
+  ]
+}
