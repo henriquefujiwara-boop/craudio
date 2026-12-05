@@ -19,12 +19,14 @@
     {
       "text": "An eagle can kill a full grown male baboon, and that could change the story of human evolution.",
       "stat": "EAGLE ATTACK",
-      "media_query": "eagle flying"
+      "media_query": "eagle flying",
+      "media": "media/eagles-hunt-baboons/scene0.jpg"
     },
     {
       "text": "Scientists thought birds of prey never killed primates heavier than thirteen kilograms.",
       "stat": "13 KG LIMIT",
-      "media_query": "baboon portrait"
+      "media_query": "baboon portrait",
+      "media": "media/eagles-hunt-baboons/scene1.jpg"
     },
     {
       "text": "Then researchers studied baboons living in the Ennedi Plateau, in the Sahara in northern Chad.",
@@ -39,12 +41,14 @@
     {
       "text": "These were big males, far heavier than that old thirteen kilogram limit.",
       "stat": "2X HEAVIER",
-      "media_query": "male baboon"
+      "media_query": "male baboon",
+      "media": "media/eagles-hunt-baboons/scene4.jpg"
     },
     {
       "text": "The baboons even sound the alarm and run for cover when a pair of Verreaux's eagles flies over.",
       "stat": "ALARM CALLS",
-      "media_query": "Verreaux's eagle"
+      "media_query": "Verreaux's eagle",
+      "media": "media/eagles-hunt-baboons/scene5.jpg"
     },
     {
       "text": "If eagles can take prey this big, our early ancestors may have feared the sky too, not just big cats and crocodiles.",
@@ -59,5 +63,11 @@
   "sources": [
     "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
     "https://doi.org/10.1002/ajpa.70377"
+  ],
+  "credits": [
+    "Free eagle flying sky image by unknown, CC0: https://www.rawpixel.com/image/5913799/image-public-domain-green-nature",
+    "Free baboon monkey closeup image by unknown, CC0: https://www.rawpixel.com/image/5909816/image-background-face-public-domain",
+    "hedgehog, beaver male baboon by unknown, CC0: https://www.rawpixel.com/image/8920471/hedgehog-beaver-and-male-baboon",
+    "Aquila verreauxii: Verreaux's eagle (1777–1786) by rijksmuseum, CC0: https://www.rawpixel.com/image/3089343/free-illustration-image-eagle-vintage-art-painted-bird"
   ]
 }

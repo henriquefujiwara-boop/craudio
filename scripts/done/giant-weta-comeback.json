@@ -19,17 +19,20 @@
     {
       "text": "One of the heaviest insects on Earth almost vanished, and now it's making a comeback.",
       "stat": "COMEBACK",
-      "media_query": "giant weta"
+      "media_query": "giant weta",
+      "media": "media/giant-weta-comeback/scene0.jpeg"
     },
     {
       "text": "Meet the wētāpunga, the biggest of New Zealand's giant wētā, a huge relative of crickets.",
       "stat": "WĒTĀPUNGA",
-      "media_query": "Deinacrida heteracantha"
+      "media_query": "Deinacrida heteracantha",
+      "media": "media/giant-weta-comeback/scene1.svg"
     },
     {
       "text": "Rats, stoats and cleared forests wiped it out everywhere except one island, Little Barrier Island.",
       "stat": "1 ISLAND",
-      "media_query": "Little Barrier Island"
+      "media_query": "Little Barrier Island",
+      "media": "media/giant-weta-comeback/scene2.jpg"
     },
     {
       "text": "So conservationists started breeding them, at Butterfly Creek and later at Auckland Zoo.",
@@ -49,7 +52,8 @@
     {
       "text": "At least four generations have been born in the wild on two of those islands.",
       "stat": "4 GENERATIONS",
-      "media_query": "New Zealand forest"
+      "media_query": "New Zealand forest",
+      "media": "media/giant-weta-comeback/scene6.jpg"
     },
     {
       "text": "Its status went from nationally endangered to nationally increasing. Follow for more wildlife wins.",
@@ -60,5 +64,11 @@
   "sources": [
     "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
     "https://doi.org/10.1002/njz2.70061"
+  ],
+  "credits": [
+    "cook strait giant weta, stephens island weta by Mark Fraser, CC0: https://www.inaturalist.org/photos/386827330",
+    "Deinacrida heteracantha by Matthew Speight, CC0: https://www.phylopic.org/images/50eb0080-39a6-4a7d-8ca4-736244301c7d?build=564",
+    "House lighthousekeeper Little Barrier Island by museumofnewzealand, CC0: https://www.rawpixel.com/image/9959570/image-house-building-hut",
+    "Scene New Zealand forest Porirua by museumofnewzealand, CC0: https://www.rawpixel.com/image/9963063/image-jungle-palm-tree-leaf"
   ]
 }

@@ -19,27 +19,32 @@
     {
       "text": "Some fish swimming in a Montana river hatched in the eighteen hundreds.",
       "stat": "1800s",
-      "media_query": "Missouri River Montana"
+      "media_query": "Missouri River Montana",
+      "media": "media/blue-sucker-130-years/scene0.webm"
     },
     {
       "text": "They're called blue suckers, and they live in the upper Missouri River.",
       "stat": "BLUE SUCKER",
-      "media_query": "blue sucker fish"
+      "media_query": "blue sucker fish",
+      "media": "media/blue-sucker-130-years/scene1.jpg"
     },
     {
       "text": "Scientists thought they lived about forty years. The oldest one turned out to be about a hundred and thirty.",
       "stat": "130 YEARS",
-      "media_query": "freshwater fish river"
+      "media_query": "freshwater fish river",
+      "media": "media/blue-sucker-130-years/scene2.webm"
     },
     {
       "text": "How do you age a fish? You read its ear stones. They grow one layer every year, like tree rings.",
       "stat": "EAR STONES",
-      "media_query": "fish otolith"
+      "media_query": "fish otolith",
+      "media": "media/blue-sucker-130-years/scene3.webm"
     },
     {
       "text": "To double check, the team used carbon left in the air by nuclear tests in the fifties and sixties.",
       "stat": "BOMB CARBON",
-      "media_query": "atomic test cloud"
+      "media_query": "atomic test cloud",
+      "media": "media/blue-sucker-130-years/scene4.jpg"
     },
     {
       "text": "The oldest fish hatched about two years after Montana became a state, twenty years before the Titanic sank.",
@@ -59,5 +64,12 @@
   "sources": [
     "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
     "https://doi.org/10.1038/s42003-026-11219-3"
+  ],
+  "credits": [
+    "Missouri-River-Morning-Drone-Shot.webm by Cpinto23, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Missouri-River-Morning-Drone-Shot.webm",
+    "Blue Sucker.jpg by USFWS Mountain-Prairie, Spencer Neuharth / USFWS, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Blue_Sucker.jpg",
+    "Common minnow (Phoxinus phoxinus) searching for food at the confluence of the Tara and Piva rivers.webm by Liquid Art, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Common_minnow_(Phoxinus_phoxinus)_searching_for_food_at_the_confluence_of_the_Tara_and_Piva_rivers.webm",
+    "Otolith removal of swordfish (Xiphias gladius) (Ifremer 00759-87123).webm by Natacha Nikolic (Ifremer, France), Hugues Evano (Ifremer, France), CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Otolith_removal_of_swordfish_(Xiphias_gladius)_(Ifremer_00759-87123).webm",
+    "View of the Able atomic test mushroom cloud from USS Avery Island (AG-76), 1 July 1946 (81060).jpg by Screenshot from U.S. Navy film 428-NPC-18492, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:View_of_the_Able_atomic_test_mushroom_cloud_from_USS_Avery_Island_(AG-76),_1_July_1946_(81060).jpg"
   ]
 }

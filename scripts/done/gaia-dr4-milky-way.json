@@ -20,7 +20,8 @@
       "text": "Astronomers just got the biggest map of our galaxy ever. Here are five facts in under a minute.",
       "stat": "GAIA DR4",
       "media_query": "Milky Way galaxy",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene0.jpg"
     },
     {
       "text": "One. It comes from Gaia, a European space telescope launched in December twenty thirteen.",
@@ -32,41 +33,56 @@
       "text": "Two. Gaia watched the sky from a point about one and a half million kilometers from Earth, called L2.",
       "stat": "L2",
       "media_query": "Earth from space",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene2.jpg"
     },
     {
       "text": "Three. This release covers sixty six months of observations, about five and a half years.",
       "stat": "66 MONTHS",
       "media_query": "star field",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene3.jpg"
     },
     {
       "text": "Four. It holds about one point five trillion observations.",
       "stat": "1.5 TRILLION",
       "media_query": "star cluster",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene4.mp4"
     },
     {
       "text": "Five. Those observations track around two billion stars and other objects.",
       "stat": "2 BILLION",
       "media_query": "Milky Way center",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene5.jpg"
     },
     {
       "text": "Gaia stopped observing in January twenty twenty five, and a final release with all its data is planned for no earlier than 2030.",
       "stat": "FINAL: 2030+",
       "media_query": "spiral galaxy",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene6.jpg"
     },
     {
       "text": "Follow for more space maps and mysteries.",
       "media_query": "night sky stars",
-      "nasa": true
+      "nasa": true,
+      "media": "media/gaia-dr4-milky-way/scene7.jpg"
     }
   ],
   "sources": [
     "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet",
     "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
     "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-2-2026.html"
+  ],
+  "credits": [
+    "Tracing the growth of Milky Way-like galaxies, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e001326",
+    "Star Field in the Constellation Cepheus, courtesy NASA (public domain): https://images.nasa.gov/details/PIA12066",
+    "NASA Minute:  Nov. 28, 2025, courtesy NASA (public domain): https://images.nasa.gov/details/NASA Minute Nov. 28, 2025",
+    "Hustle and Bustle at Center of Milky Way, courtesy NASA (public domain): https://images.nasa.gov/details/PIA17009",
+    "Gargantuan Super Spiral Galaxies Loom Large in the Cosmos, courtesy NASA (public domain): https://images.nasa.gov/details/PIA20064",
+    "Star Formation in the Heart of the Swan, courtesy NASA (public domain): https://images.nasa.gov/details/PIA14102",
+    "View of Skylab space station cluster in Earth orbit from CSM, courtesy NASA (public domain): https://images.nasa.gov/details/sl4-143-4707"
   ]
 }
