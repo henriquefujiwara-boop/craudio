@@ -1,0 +1,63 @@
+{
+  "id": "eagles-hunt-baboons",
+  "title": "Eagles Are Hunting Baboons Bigger Than Anyone Thought #shorts",
+  "banner": "Eagle vs Baboon",
+  "description": "Skulls from Chad show eagles killing adult male baboons far heavier than the supposed limit, which could change how we think about early humans. #eagles #evolution #wildlife #science #shorts",
+  "tags": [
+    "verreaux's eagle",
+    "baboon",
+    "eagle predation",
+    "human evolution",
+    "chad",
+    "wildlife",
+    "science news",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#e76f51",
+  "scenes": [
+    {
+      "text": "An eagle can kill a full grown male baboon, and that could change the story of human evolution.",
+      "stat": "EAGLE ATTACK",
+      "media_query": "eagle flying"
+    },
+    {
+      "text": "Scientists thought birds of prey never killed primates heavier than thirteen kilograms.",
+      "stat": "13 KG LIMIT",
+      "media_query": "baboon portrait"
+    },
+    {
+      "text": "Then researchers studied baboons living in the Ennedi Plateau, in the Sahara in northern Chad.",
+      "stat": "CHAD",
+      "media_query": "Ennedi Plateau"
+    },
+    {
+      "text": "They found adult male skulls with talon punctures, and rake marks on the shoulder bones.",
+      "stat": "TALON MARKS",
+      "media_query": "baboon skull"
+    },
+    {
+      "text": "These were big males, far heavier than that old thirteen kilogram limit.",
+      "stat": "2X HEAVIER",
+      "media_query": "male baboon"
+    },
+    {
+      "text": "The baboons even sound the alarm and run for cover when a pair of Verreaux's eagles flies over.",
+      "stat": "ALARM CALLS",
+      "media_query": "Verreaux's eagle"
+    },
+    {
+      "text": "If eagles can take prey this big, our early ancestors may have feared the sky too, not just big cats and crocodiles.",
+      "stat": "LOOK UP",
+      "media_query": "eagle sky"
+    },
+    {
+      "text": "Follow for more wild science.",
+      "media_query": "golden eagle flight"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+    "https://doi.org/10.1002/ajpa.70377"
+  ]
+}

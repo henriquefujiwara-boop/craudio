@@ -1,0 +1,64 @@
+{
+  "id": "giant-weta-comeback",
+  "title": "The Giant Insect That Came Back From the Brink #shorts",
+  "banner": "Giant Wētā",
+  "description": "New Zealand's wētāpunga, one of the heaviest insects on Earth, was down to one island. Now more than 11,000 live in new homes. #insects #newzealand #conservation #nature #shorts",
+  "tags": [
+    "giant weta",
+    "wetapunga",
+    "new zealand",
+    "insects",
+    "conservation",
+    "wildlife comeback",
+    "nature facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#2a9d8f",
+  "scenes": [
+    {
+      "text": "One of the heaviest insects on Earth almost vanished, and now it's making a comeback.",
+      "stat": "COMEBACK",
+      "media_query": "giant weta"
+    },
+    {
+      "text": "Meet the wētāpunga, the biggest of New Zealand's giant wētā, a huge relative of crickets.",
+      "stat": "WĒTĀPUNGA",
+      "media_query": "Deinacrida heteracantha"
+    },
+    {
+      "text": "Rats, stoats and cleared forests wiped it out everywhere except one island, Little Barrier Island.",
+      "stat": "1 ISLAND",
+      "media_query": "Little Barrier Island"
+    },
+    {
+      "text": "So conservationists started breeding them, at Butterfly Creek and later at Auckland Zoo.",
+      "stat": "BRED",
+      "media_query": "Auckland Zoo"
+    },
+    {
+      "text": "Over fifteen years, more than eleven thousand were released into the wild.",
+      "stat": "11,000+",
+      "media_query": "weta insect New Zealand"
+    },
+    {
+      "text": "They now live on eight predator free islands and in two fenced sanctuaries on the mainland.",
+      "stat": "10 NEW HOMES",
+      "media_query": "Tiritiri Matangi Island"
+    },
+    {
+      "text": "At least four generations have been born in the wild on two of those islands.",
+      "stat": "4 GENERATIONS",
+      "media_query": "New Zealand forest"
+    },
+    {
+      "text": "Its status went from nationally endangered to nationally increasing. Follow for more wildlife wins.",
+      "stat": "INCREASING",
+      "media_query": "Hauraki Gulf island"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+    "https://doi.org/10.1002/njz2.70061"
+  ]
+}

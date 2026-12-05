@@ -1,0 +1,63 @@
+{
+  "id": "blue-sucker-130-years",
+  "title": "This River Fish Hatched Before Cars Were Common #shorts",
+  "banner": "130-Year-Old Fish",
+  "description": "Scientists found blue suckers in Montana's Missouri River that are about 130 years old, three times older than anyone thought. #nature #fish #science #facts #shorts",
+  "tags": [
+    "blue sucker",
+    "oldest fish",
+    "missouri river",
+    "montana",
+    "otolith",
+    "nature facts",
+    "science news",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#3a86ff",
+  "scenes": [
+    {
+      "text": "Some fish swimming in a Montana river hatched in the eighteen hundreds.",
+      "stat": "1800s",
+      "media_query": "Missouri River Montana"
+    },
+    {
+      "text": "They're called blue suckers, and they live in the upper Missouri River.",
+      "stat": "BLUE SUCKER",
+      "media_query": "blue sucker fish"
+    },
+    {
+      "text": "Scientists thought they lived about forty years. The oldest one turned out to be about a hundred and thirty.",
+      "stat": "130 YEARS",
+      "media_query": "freshwater fish river"
+    },
+    {
+      "text": "How do you age a fish? You read its ear stones. They grow one layer every year, like tree rings.",
+      "stat": "EAR STONES",
+      "media_query": "fish otolith"
+    },
+    {
+      "text": "To double check, the team used carbon left in the air by nuclear tests in the fifties and sixties.",
+      "stat": "BOMB CARBON",
+      "media_query": "atomic test cloud"
+    },
+    {
+      "text": "The oldest fish hatched about two years after Montana became a state, twenty years before the Titanic sank.",
+      "stat": "1891",
+      "media_query": "Titanic ship"
+    },
+    {
+      "text": "But there's a catch. Over sixty percent of the fish were older than ninety, and young fish are almost missing.",
+      "stat": "60% OVER 90",
+      "media_query": "river dam Montana"
+    },
+    {
+      "text": "Researchers think big dams make it harder for new fish to survive. Follow for more record breaking animals.",
+      "media_query": "Missouri River dam"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+    "https://doi.org/10.1038/s42003-026-11219-3"
+  ]
+}
