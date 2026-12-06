@@ -1,0 +1,23 @@
+{
+  "id": "ohio-fireball-dec-2026",
+  "title": "300 People Saw a Space Rock Explode Over Ohio #shorts",
+  "banner": "Ohio Fireball",
+  "description": "On December 1, a fireball streaked over Ohio at 44,000 miles per hour before breaking apart. #space #fireball #meteor #astronomy #shorts",
+  "tags": ["ohio fireball", "meteor", "fireball", "space rock", "american meteor society", "astronomy", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#ff6b35",
+  "scenes": [
+    {"text": "On December first, a space rock lit up the sky over Ohio, and about three hundred people saw it.", "stat": "300 WITNESSES", "media_query": "fireball meteor sky", "nasa": true},
+    {"text": "It appeared at eight forty four in the evening, about fifty one miles above the town of Vinton.", "stat": "51 MILES UP", "media_query": "bolide night", "nasa": true},
+    {"text": "It was moving at more than twelve miles per second. That's about forty four thousand miles per hour.", "stat": "44,000 MPH", "media_query": "meteor streak", "nasa": true},
+    {"text": "It traveled about thirty one miles through the atmosphere in a few seconds.", "stat": "31 MILES", "media_query": "Earth atmosphere limb", "nasa": true},
+    {"text": "Then it broke apart about thirty two miles above Stockdale, Ohio.", "stat": "BREAKUP", "media_query": "meteor breakup fireball", "nasa": true},
+    {"text": "NASA says it wasn't part of any active meteor shower. Just a lone rock that happened to hit us.", "stat": "LONE ROCK", "media_query": "asteroid space", "nasa": true},
+    {"text": "Scientists tracked it using regional cameras and reports sent to the American Meteor Society.", "stat": "TRACKED", "media_query": "all sky camera", "nasa": true},
+    {"text": "Follow so you're looking up next time.", "media_query": "night sky stars", "nasa": true}
+  ],
+  "sources": [
+    "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/",
+    "https://x.com/NASASpaceAlerts/status/2128544696158879918"
+  ]
+}
