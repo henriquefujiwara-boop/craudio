@@ -1,0 +1,72 @@
+{
+  "id": "ice-age-ivory-birds",
+  "title": "40,000-Year-Old Birds Smaller Than a Fingertip #shorts",
+  "banner": "Ice Age Birds",
+  "description": "Two tiny bird figurines carved from mammoth ivory 40,000 years ago were just named find of the year in Germany. #archaeology #iceage #history #science #shorts",
+  "tags": [
+    "hohle fels",
+    "ice age art",
+    "mammoth ivory",
+    "archaeology",
+    "paleolithic",
+    "history facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#c9a227",
+  "scenes": [
+    {
+      "text": "Forty thousand years ago, someone carved a bird smaller than your fingertip.",
+      "stat": "40,000 YEARS",
+      "media_query": "mammoth ivory carving",
+      "media": "media/ice-age-ivory-birds/scene0.jpg"
+    },
+    {
+      "text": "Archaeologists found two of these tiny birds in Hohle Fels, a cave in southwestern Germany.",
+      "stat": "HOHLE FELS",
+      "media_query": "Hohle Fels cave",
+      "media": "media/ice-age-ivory-birds/scene1.jpg"
+    },
+    {
+      "text": "Each one is about two centimeters long. One weighs just seven tenths of a gram.",
+      "stat": "0.7 GRAMS",
+      "media_query": "Swabian Jura cave"
+    },
+    {
+      "text": "They were carved from mammoth ivory, around the time modern humans first reached the upper Danube.",
+      "stat": "MAMMOTH IVORY",
+      "media_query": "woolly mammoth"
+    },
+    {
+      "text": "One bird rests on the ground, maybe sitting on eggs. The other spreads its wings.",
+      "stat": "WINGS OPEN",
+      "media_query": "ptarmigan bird",
+      "media": "media/ice-age-ivory-birds/scene4.jpg"
+    },
+    {
+      "text": "Researchers think they may show ptarmigans, a kind of grouse, and that one artist could have made both.",
+      "stat": "ONE ARTIST?",
+      "media_query": "rock ptarmigan snow"
+    },
+    {
+      "text": "They were found just a meter and a half apart, and now they've been named find of the year.",
+      "stat": "FIND OF THE YEAR",
+      "media_query": "Upper Paleolithic figurine"
+    },
+    {
+      "text": "Follow for more secrets from the Ice Age.",
+      "media_query": "Ice Age art",
+      "media": "media/ice-age-ivory-birds/scene7.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+    "https://uni-tuebingen.de/en/university/news-and-publications/press-release/two-bird-figurines-found-in-world-heritage-site-of-hohle-fels-are-declared-find-of-the-year/"
+  ],
+  "credits": [
+    "Mammoth stalker.jpg by Greenman forge, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mammoth_stalker.jpg",
+    "Over 35,000-years-old perforated baton made from mammoth ivory from Hohle Fels Cave, Germany.jpg by Photo: H. Jensen, University of Tübingen; Authors of the study: Nicholas J. Cona, CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Over_35,000-years-old_perforated_baton_made_from_mammoth_ivory_from_Hohle_Fels_Cave,_Germany.jpg",
+    "Willow Grouse, Large Ptarmigan Birds by unknown, CC0: https://www.rawpixel.com/image/277382/free-illustration-image-audubon-bird-birds-america-public-domain",
+    "Mammoth clipart, extinct animal illustration by unknown, CC0: https://www.rawpixel.com/image/6538162/vector-sticker-public-domain-illustrations"
+  ]
+}

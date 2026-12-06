@@ -1,0 +1,80 @@
+{
+  "id": "east-africa-940-species",
+  "title": "940 New Species Found in East Africa in 10 Years #shorts",
+  "banner": "940 New Species",
+  "description": "A new WWF report counts 940 species new to science in East Africa since 2015. Here are four of the strangest. #nature #animals #newspecies #wildlife #shorts",
+  "tags": [
+    "new species",
+    "east africa",
+    "wwf report",
+    "fairy wrasse",
+    "killifish",
+    "wildlife facts",
+    "nature",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#2ec4b6",
+  "scenes": [
+    {
+      "text": "In just ten years, scientists found nine hundred and forty new species in East Africa.",
+      "stat": "940",
+      "media_query": "Tanzania rainforest",
+      "media": "media/east-africa-940-species/scene0.jpg"
+    },
+    {
+      "text": "That's from a new WWF report covering Tanzania, Kenya, Uganda, Ethiopia, Rwanda and Burundi.",
+      "stat": "6 COUNTRIES",
+      "media_query": "Kenya landscape",
+      "media": "media/east-africa-940-species/scene1.jpg"
+    },
+    {
+      "text": "Most were invertebrates, six hundred and seven of them. Plus sixty one fish and thirty two amphibians.",
+      "stat": "607 BUGS",
+      "media_query": "bush cricket",
+      "media": "media/east-africa-940-species/scene2.ogv"
+    },
+    {
+      "text": "One. A purple and pink reef fish off Zanzibar, named the Vibranium fairy wrasse.",
+      "stat": "FAIRY WRASSE",
+      "media_query": "fairy wrasse fish",
+      "media": "media/east-africa-940-species/scene3.jpg"
+    },
+    {
+      "text": "Two. A killifish named after David Attenborough. The adults die when their pools dry up, but the eggs wait in the mud for rain.",
+      "stat": "KILLIFISH",
+      "media_query": "Nothobranchius killifish",
+      "media": "media/east-africa-940-species/scene4.jpg"
+    },
+    {
+      "text": "Three. A ghost frog in Rwanda that folds leaves around its eggs.",
+      "stat": "GHOST FROG",
+      "media_query": "reed frog leaf",
+      "media": "media/east-africa-940-species/scene5.jpg"
+    },
+    {
+      "text": "Four. A bush cricket whose wings work like speakers, making an unusually pure call.",
+      "stat": "SINGING WINGS",
+      "media_query": "katydid insect",
+      "media": "media/east-africa-940-species/scene6.jpg"
+    },
+    {
+      "text": "Follow, because the planet still has surprises left.",
+      "media_query": "African forest",
+      "media": "media/east-africa-940-species/scene7.jpg"
+    }
+  ],
+  "sources": [
+    "https://mg.co.za/the-green-guardian/2026-12-05-meet-the-fish-called-wakanda-one-of-940-new-species-discovered-in-east-africa"
+  ],
+  "credits": [
+    "Mazumbai rainforest lushoto tanzania.jpg by Erasmus Kamugisha, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mazumbai_rainforest_lushoto_tanzania.jpg",
+    "A hot air balloon floats over the Masai Mara Kenya landscape during sunset, silhouetted against a glowing orange sky. The warm evening light, distant horizon, and dramatic clouds create a peaceful safari atmosphere. by vgnavada, CC0: https://wordpress.org/photos/photo/5236a284de/",
+    "lesser meadow katydids by Jasper Shide, CC0: https://www.inaturalist.org/photos/309645540",
+    "african forest elephant by Jean-Paul Boerekamps, CC0: https://www.inaturalist.org/photos/110278644",
+    "Stridulating Green Bush-Crickets.ogv by Marc-Manuel, CC BY-SA 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Stridulating_Green_Bush-Crickets.ogv",
+    "Rosy-scales fairy-wrasse.jpg by GavinMorley, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rosy-scales_fairy-wrasse.jpg",
+    "Killifish and brine shrimp.jpg by Andrew Bogott, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Killifish_and_brine_shrimp.jpg",
+    "Afrixalus reed frog.jpg by Ton Rulkens, CC BY-SA 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Afrixalus_reed_frog.jpg"
+  ]
+}
