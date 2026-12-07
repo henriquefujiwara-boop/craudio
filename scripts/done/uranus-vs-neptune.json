@@ -1,0 +1,98 @@
+{
+  "id": "uranus-vs-neptune",
+  "title": "Uranus and Neptune Aren't Twins After All #shorts",
+  "banner": "Not Twins",
+  "description": "They look alike, but Uranus and Neptune may have formed in different places. Five differences in under a minute. #space #uranus #neptune #astronomy #shorts",
+  "tags": [
+    "uranus",
+    "neptune",
+    "ice giants",
+    "planets",
+    "solar system",
+    "astronomy",
+    "space facts",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#4cc9f0",
+  "scenes": [
+    {
+      "text": "Uranus and Neptune are called twins. They're not. Here are five differences in under a minute.",
+      "stat": "NOT TWINS",
+      "media_query": "Uranus Neptune Voyager",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene0.jpg"
+    },
+    {
+      "text": "One. Uranus is tipped on its side, tilted about ninety-eight degrees. It basically rolls around the Sun.",
+      "stat": "98° TILT",
+      "media_query": "Uranus rings",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene1.jpg"
+    },
+    {
+      "text": "Two. Neptune is a little smaller, but heavier. It's denser than Uranus.",
+      "stat": "DENSER",
+      "media_query": "Neptune Voyager 2",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene2.jpg"
+    },
+    {
+      "text": "Three. Neptune has the fastest winds measured on any planet, over two thousand kilometers per hour.",
+      "stat": "2,000 KM/H",
+      "media_query": "Neptune Great Dark Spot",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene3.jpg"
+    },
+    {
+      "text": "Four. Neptune gives off much more heat from inside than Uranus does.",
+      "stat": "INNER HEAT",
+      "media_query": "Neptune infrared Webb",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene4.jpg"
+    },
+    {
+      "text": "Five, the brand new one. A new study finds Neptune's deep atmosphere is much richer in oxygen than Uranus's.",
+      "stat": "MORE OXYGEN",
+      "media_query": "Neptune atmosphere",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene5.jpg"
+    },
+    {
+      "text": "That suggests Neptune's building blocks formed closer to the young Sun, then drifted outward.",
+      "stat": "4.5 BILLION YRS",
+      "media_query": "protoplanetary disk",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene6.jpg"
+    },
+    {
+      "text": "Only one spacecraft has ever visited them: Voyager 2, in the 1980s.",
+      "stat": "VOYAGER 2",
+      "media_query": "Voyager spacecraft",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene7.mp4"
+    },
+    {
+      "text": "Follow for more strange facts from the edge of the solar system.",
+      "media_query": "outer solar system",
+      "nasa": true,
+      "media": "media/uranus-vs-neptune/scene8.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+    "https://science.nasa.gov/uranus/facts/",
+    "https://science.nasa.gov/neptune/facts/"
+  ],
+  "credits": [
+    "ARC-1986-AC86-7042, courtesy NASA (public domain): https://images.nasa.gov/details/ARC-1986-AC86-7042",
+    "Uranus Rings, courtesy NASA (public domain): https://images.nasa.gov/details/PIA01984",
+    "PIA01492, courtesy NASA (public domain): https://images.nasa.gov/details/PIA01492",
+    "Neptune - Great Dark Spot, Scooter, Dark Spot 2, courtesy NASA (public domain): https://images.nasa.gov/details/PIA00049",
+    "Neptune Wide Field (NIRCam).jpg by IMAGE: NASA, ESA, CSA, STScI\n\nIMAGE PROCESSING: Joseph DePasquale (STScI), Naomi, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Neptune_Wide_Field_(NIRCam).jpg",
+    "Neptune Blue-green Atmosphere, courtesy NASA (public domain): https://images.nasa.gov/details/PIA02245",
+    "Protoplanetary Disk Artist Concept, courtesy NASA (public domain): https://images.nasa.gov/details/PIA20645",
+    "Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft, courtesy NASA (public domain): https://images.nasa.gov/details/JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft",
+    "A Distant Solar System Artist Concept, courtesy NASA (public domain): https://images.nasa.gov/details/PIA07096"
+  ]
+}

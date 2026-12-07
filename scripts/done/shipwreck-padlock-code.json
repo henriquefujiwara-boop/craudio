@@ -1,0 +1,76 @@
+{
+  "id": "shipwreck-padlock-code",
+  "title": "Scientists Cracked a 440-Year-Old Padlock Code #shorts",
+  "banner": "Shipwreck Padlock",
+  "description": "A brass combination padlock from a ship wrecked off Wales in 1583 just gave up its secret code, without anyone opening it. #history #archaeology #shipwreck #science #shorts",
+  "tags": [
+    "shipwreck padlock",
+    "ann francis",
+    "combination lock",
+    "ct scan",
+    "welsh history",
+    "archaeology",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#c9a227",
+  "scenes": [
+    {
+      "text": "Scientists just cracked the code of a padlock that sank more than four hundred years ago.",
+      "stat": "1583",
+      "media_query": "antique brass padlock",
+      "media": "media/shipwreck-padlock-code/scene0.jpg"
+    },
+    {
+      "text": "In December 1583, a ship called the Ann Francis was wrecked off the coast of Wales, on its way back from Spain.",
+      "stat": "ANN FRANCIS",
+      "media_query": "Elizabethan sailing ship",
+      "media": "media/shipwreck-padlock-code/scene1.jpg"
+    },
+    {
+      "text": "For decades, a metal detectorist pulled its treasure from the sand at Margam Beach, near Port Talbot.",
+      "stat": "MARGAM BEACH",
+      "media_query": "Margam beach Wales"
+    },
+    {
+      "text": "Spanish silver coins, rare gold coins, and a boatswain's whistle. And a small brass combination lock.",
+      "stat": "TREASURE",
+      "media_query": "Spanish silver coins",
+      "media": "media/shipwreck-padlock-code/scene3.jpg"
+    },
+    {
+      "text": "Opening it could have destroyed it. So researchers at Cardiff University put it in a micro CT scanner.",
+      "stat": "MICRO CT",
+      "media_query": "CT scanner"
+    },
+    {
+      "text": "The X-rays revealed the hidden mechanism inside, letter by letter.",
+      "stat": "X-RAY",
+      "media_query": "x-ray metal object"
+    },
+    {
+      "text": "The secret four-letter code? A, N, C, E.",
+      "stat": "A N C E",
+      "media_query": "old brass combination lock"
+    },
+    {
+      "text": "You can see it at the National Waterfront Museum in Swansea until September 2027.",
+      "stat": "SWANSEA",
+      "media_query": "Swansea Wales museum"
+    },
+    {
+      "text": "Follow for more secrets the past left behind.",
+      "media_query": "shipwreck underwater",
+      "media": "media/shipwreck-padlock-code/scene8.jpg"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+  ],
+  "credits": [
+    "Lever pouch padlock, gold brass by unknown, CC0: https://www.rawpixel.com/image/10103506/photo-image-vintage-gold-illustrations",
+    "Atlantic- July. The Elizabethan sea kings by John Fiske.jpg by Boston Public Library, CC BY 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Atlantic-_July._The_Elizabethan_sea_kings_by_John_Fiske.jpg",
+    "Luis, Cardinal de Portocarrero, Spanish by themet, CC0: https://www.rawpixel.com/image/8202369/luis-cardinal-portocarrero-spanish-statesman",
+    "An underwater scene showing a sea turtle and several tropical fish swimming around a moss-covered cannon near a shipwreck reef. by Faisal Ahammad, CC0: https://wordpress.org/photos/photo/7769699636/"
+  ]
+}
