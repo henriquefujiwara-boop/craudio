@@ -99,7 +99,7 @@ jobs:
       - name: Install Blender (bpy)
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0
-          pip install -q bpy
+          pip install -q bpy pillow
 
       - name: Render frames ${{ matrix.chunk }} of ${{ matrix.id }}
         run: BPY_PYTHON=python python make_short_3d.py --stage frames --work "work/${{ matrix.id }}" --chunk "${{ matrix.chunk }}"
