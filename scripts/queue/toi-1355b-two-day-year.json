@@ -1,0 +1,21 @@
+{
+  "id": "toi-1355b-two-day-year",
+  "title": "This Giant Planet's Year Lasts Just Two Days #shorts",
+  "banner": "Two-Day Year",
+  "description": "Astronomers found a super-Jupiter racing around a scorching star every two days, and it's about to vanish from our view. #space #exoplanet #astronomy #tess #shorts",
+  "tags": ["toi-1355 b", "exoplanet", "hot jupiter", "tess", "astronomy", "space facts", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#f77f00",
+  "scenes": [
+    {"text": "Astronomers found a giant planet whose entire year lasts about two days.", "stat": "2-DAY YEAR", "media_query": "hot Jupiter exoplanet", "nasa": true},
+    {"text": "It's called TOI 1355 b, a super-Jupiter, a gas giant even heavier than Jupiter.", "stat": "TOI-1355 b", "media_query": "Jupiter", "nasa": true},
+    {"text": "It orbits a very hot star, much hotter than our Sun.", "stat": "HOT STAR", "media_query": "bright blue white star", "nasa": true},
+    {"text": "NASA's TESS satellite spotted it by catching tiny dips in the star's light as the planet passed in front.", "stat": "TESS", "media_query": "TESS satellite", "nasa": true},
+    {"text": "But something was off. The planet's eclipse behind the star came earlier than expected.", "stat": "TOO EARLY", "media_query": "exoplanet transit", "nasa": true},
+    {"text": "That means its orbit isn't a circle. It's stretched out, which is strange for a planet this close.", "stat": "STRETCHED ORBIT", "media_query": "planet orbit star", "nasa": true},
+    {"text": "And here's the clock. Around 2033, it should stop passing in front of its star from our point of view.", "stat": "2033", "media_query": "exoplanet star illustration", "nasa": true},
+    {"text": "So astronomers want the James Webb telescope on it before the window closes.", "stat": "WEBB", "media_query": "James Webb Space Telescope", "nasa": true},
+    {"text": "Follow so you catch it before it disappears.", "media_query": "starfield galaxy", "nasa": true}
+  ],
+  "sources": ["https://www.sciencedaily.com/releases/2026/11/261130075021.htm", "https://doi.org/10.1093/pasj/psag103"]
+}

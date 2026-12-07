@@ -1,0 +1,25 @@
+{
+  "id": "uranus-vs-neptune",
+  "title": "Uranus and Neptune Aren't Twins After All #shorts",
+  "banner": "Not Twins",
+  "description": "They look alike, but Uranus and Neptune may have formed in different places. Five differences in under a minute. #space #uranus #neptune #astronomy #shorts",
+  "tags": ["uranus", "neptune", "ice giants", "planets", "solar system", "astronomy", "space facts", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#4cc9f0",
+  "scenes": [
+    {"text": "Uranus and Neptune are called twins. They're not. Here are five differences in under a minute.", "stat": "NOT TWINS", "media_query": "Uranus Neptune Voyager", "nasa": true},
+    {"text": "One. Uranus is tipped on its side, tilted about ninety-eight degrees. It basically rolls around the Sun.", "stat": "98° TILT", "media_query": "Uranus rings", "nasa": true},
+    {"text": "Two. Neptune is a little smaller, but heavier. It's denser than Uranus.", "stat": "DENSER", "media_query": "Neptune Voyager 2", "nasa": true},
+    {"text": "Three. Neptune has the fastest winds measured on any planet, over two thousand kilometers per hour.", "stat": "2,000 KM/H", "media_query": "Neptune Great Dark Spot", "nasa": true},
+    {"text": "Four. Neptune gives off much more heat from inside than Uranus does.", "stat": "INNER HEAT", "media_query": "Neptune infrared Webb", "nasa": true},
+    {"text": "Five, the brand new one. A new study finds Neptune's deep atmosphere is much richer in oxygen than Uranus's.", "stat": "MORE OXYGEN", "media_query": "Neptune atmosphere", "nasa": true},
+    {"text": "That suggests Neptune's building blocks formed closer to the young Sun, then drifted outward.", "stat": "4.5 BILLION YRS", "media_query": "protoplanetary disk", "nasa": true},
+    {"text": "Only one spacecraft has ever visited them: Voyager 2, in the 1980s.", "stat": "VOYAGER 2", "media_query": "Voyager spacecraft", "nasa": true},
+    {"text": "Follow for more strange facts from the edge of the solar system.", "media_query": "outer solar system", "nasa": true}
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+    "https://science.nasa.gov/uranus/facts/",
+    "https://science.nasa.gov/neptune/facts/"
+  ]
+}
