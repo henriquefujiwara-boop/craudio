@@ -56,7 +56,8 @@ jobs:
           for f in "${files[@]}"; do
             echo "::group::$f"
             timeout 720 python fetch_media.py "$f" || echo "media fetch failed or too slow for $f, rendering with cards"
-            python make_short.py "$f" --out output || echo "RENDER FAILED: $f" >> output/failures.txt
+            renderer=make_short.py; grep -q "\"style\": *\"pip\"" "$f" && renderer=make_short_pip.py
+            python "$renderer" "$f" --out output || echo "RENDER FAILED: $f" >> output/failures.txt
             echo "::endgroup::"
           done
           ls -la output
