@@ -1,0 +1,185 @@
+name: Render 3D shorts
+
+# 3D "blocks" scripts (scripts/queue/*.json with "style": "blocks").
+# Blender on a GitHub runner takes ~14 s a frame, so each video is split into chunks
+# that render on parallel runners, then stitched together and published.
+on:
+  push:
+    paths: ["scripts/queue/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render3d
+  cancel-in-progress: false
+
+env:
+  CHUNKS: "12"
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find 3D scripts
+        id: find
+        run: |
+          shopt -s nullglob
+          ids=""
+          for f in scripts/queue/*.json; do
+            grep -q '"style": *"blocks"' "$f" && ids="$ids $(basename "$f" .json)"
+          done
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "3D scripts:$ids"
+
+      - name: Install ffmpeg
+        if: steps.find.outputs.ids != ''
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+
+      - uses: actions/setup-python@v5
+        if: steps.find.outputs.ids != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Voice, timings and plan
+        if: steps.find.outputs.ids != ''
+        run: |
+          pip install -r requirements.txt
+          mkdir -p work
+          for id in ${{ steps.find.outputs.ids }}; do
+            python make_short_3d.py "scripts/queue/$id.json" --stage prep --work "work/$id" || { echo "PREP FAILED: $id"; rm -rf "work/$id"; }
+          done
+
+      - name: Build the render matrix
+        id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os
+          n = int(os.environ["CHUNKS"])
+          ids = sorted(d for d in os.listdir("work") if os.path.isfile(f"work/{d}/job.json")) if os.path.isdir("work") else []
+          print("matrix=" + json.dumps([{"id": i, "k": k, "chunk": f"{k}/{n}"} for i in ids for k in range(1, n + 1)]))
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        if: steps.m.outputs.matrix != '[]'
+        with:
+          name: prep
+          path: work
+          retention-days: 2
+
+  frames:
+    needs: prep
+    if: needs.prep.outputs.matrix != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: prep
+          path: work
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install Blender (bpy)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0
+          pip install -q bpy
+
+      - name: Render frames ${{ matrix.chunk }} of ${{ matrix.id }}
+        run: BPY_PYTHON=python python make_short_3d.py --stage frames --work "work/${{ matrix.id }}" --chunk "${{ matrix.chunk }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.id }}-${{ matrix.k }}
+          path: work/${{ matrix.id }}/frames
+          retention-days: 2
+
+  publish:
+    needs: [prep, frames]
+    if: always() && needs.prep.outputs.matrix != '[]' && needs.prep.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-dejavu-core
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: prep
+          path: work
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: dl
+
+      - name: Stitch videos
+        run: |
+          shopt -s nullglob
+          mkdir -p output
+          for d in dl/frames-*; do
+            n=$(basename "$d"); id=${n#frames-}; id=${id%-*}
+            mkdir -p "work/$id/frames" && cp "$d"/* "work/$id/frames/"
+          done
+          for w in work/*/; do
+            id=$(basename "$w")
+            python make_short_3d.py --stage assemble --work "$w" --out output || echo "RENDER FAILED: $id" >> output/failures.txt
+          done
+          ls -la output
+
+      - name: Publish as a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          vids=(output/*.mp4)
+          if [ ${#vids[@]} -eq 0 ]; then echo "No videos rendered"; exit 1; fi
+          tag="shorts3d-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
+          {
+            echo "## 3D shorts for $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+            for j in output/*.json; do
+              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"\n### {m['title']}\n\n**Description:**\n\n{m['description']}\n\n**Tags:** {', '.join(m.get('tags') or [])}\n\n**Pinned comment:** {m.get('pin_comment') or '-'}\n\n_{m['duration_sec']}s_\")" "$j"
+            done
+            [ -f output/failures.txt ] && { echo; echo "**Failed:**"; cat output/failures.txt; }
+            echo
+            echo "---"
+            echo "**Posting checklist:** schedule each short a few hours apart. Use the first frame as the cover. Post the pinned comment right after publishing and pin it. AI disclosure: the voice is synthetic and the video is clearly animated, so 'Altered or synthetic content' can usually be 'No'."
+          } > notes.md
+          gh release create "$tag" output/*.mp4 output/*.json --title "$tag" --notes-file notes.md
+
+      - name: Move rendered scripts to scripts/done
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          mkdir -p scripts/done
+          for v in output/*.mp4; do
+            id=$(basename "$v" .mp4)
+            [ -f "scripts/queue/$id.json" ] && git mv "scripts/queue/$id.json" scripts/done/
+          done
+          git commit -m "Rendered 3D shorts [skip ci]" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push && break; sleep 5; done

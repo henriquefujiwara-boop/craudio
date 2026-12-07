@@ -24,25 +24,6 @@ jobs:
       - name: Install ffmpeg and fonts
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-dejavu-core
 
-      - name: Check for 3D (blocks) scripts
-        id: blocks
-        run: |
-          if grep -lq '"style": *"blocks"' scripts/queue/*.json 2>/dev/null; then echo "any=1" >> "$GITHUB_OUTPUT"; fi
-
-      - uses: actions/setup-python@v5
-        id: py313
-        if: steps.blocks.outputs.any == '1'
-        with:
-          python-version: "3.13"
-
-      - name: Install Blender (bpy) for 3D scripts
-        if: steps.blocks.outputs.any == '1'
-        run: |
-          sudo apt-get install -y -q libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0
-          "${{ steps.py313.outputs.python-path }}" -m venv /tmp/bpyenv
-          /tmp/bpyenv/bin/pip install -q bpy
-          /tmp/bpyenv/bin/python -c "import bpy; print('Blender', bpy.app.version_string)"
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -76,8 +57,7 @@ jobs:
           for f in "${files[@]}"; do
             echo "::group::$f"
             if grep -q '"style": *"blocks"' "$f"; then
-              BPY_PYTHON=/tmp/bpyenv/bin/python python make_short_3d.py "$f" --out output || echo "RENDER FAILED: $f" >> output/failures.txt
-              echo "::endgroup::"; continue
+              echo "3D script: rendered by render-3d.yml"; echo "::endgroup::"; continue
             fi
             timeout 720 python fetch_media.py "$f" || echo "media fetch failed or too slow for $f, rendering with cards"
             renderer=make_short.py; grep -q "\"style\": *\"pip\"" "$f" && renderer=make_short_pip.py
@@ -92,7 +72,10 @@ jobs:
         run: |
           shopt -s nullglob
           vids=(output/*.mp4)
-          if [ ${#vids[@]} -eq 0 ]; then echo "No videos rendered"; exit 1; fi
+          if [ ${#vids[@]} -eq 0 ]; then
+            if grep -L '"style": *"blocks"' scripts/queue/*.json | grep -q .; then echo "No videos rendered"; exit 1; fi
+            echo "Only 3D scripts queued (render-3d.yml handles them)"; exit 0
+          fi
           tag="shorts-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
           {
             echo "## Shorts for $(TZ=America/Sao_Paulo date +%Y-%m-%d)"

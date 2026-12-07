@@ -429,7 +429,7 @@ def main():
     scenes = PLAN["scenes"]
     total = scenes[-1]["end"]
     sc.render.fps = FPS
-    sc.frame_start, sc.frame_end = 0, total - 1
+    sc.frame_start, sc.frame_end = PLAN.get("frames", [0, total])[0], PLAN.get("frames", [0, total])[1] - 1
     build_world(PLAN.get("setting", "town"))
     chars = {k: Char(k, v) for k, v in PLAN["characters"].items()}
     animate(chars, scenes, PLAN.get("env", []), total)
