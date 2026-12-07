@@ -332,6 +332,7 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{FONT},92,&H001F1D1D,&H001F1D1D,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,9,0,5,40,40,0,1
 Style: Head,{FONT},42,&H00666666,&H00666666,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,6,0,1,0,0,8,60,60,135,1
+Style: Cover,{FONT},120,&H00FFFFFF,&H00FFFFFF,&H001F1D1D,&H00000000,-1,0,0,0,100,100,1,0,3,22,0,5,60,60,0,1
 Style: Stat,{FONT},64,&H001F1D1D,&H001F1D1D,{acc},&H00000000,-1,0,0,0,100,100,1,0,3,16,0,7,0,0,0,1
 
 [Events]
@@ -339,6 +340,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     total = starts[-1] + durations[-1]
     ev = [f"Dialogue: 0,{ass_time(0)},{ass_time(total)},Head,,0,0,0,,{spec.get('banner', spec['title']).upper()}"]
+    # First frame = the Short's cover in the feed: big hook text over the panel for the first 1.2s
+    cover = (spec.get("cover") or spec.get("banner") or "").upper().replace("{", "").replace("}", "")
+    if cover:
+        cy = (PANEL[1] + PANEL[3]) // 2
+        ev.append(f"Dialogue: 5,{ass_time(0)},{ass_time(1.2)},Cover,,0,0,0,,"
+                  + r"{\pos(540," + str(cy) + r")\fad(0,200)}" + cover)
     for sc, words, st, d in zip(spec["scenes"], scene_words, starts, durations):
         if sc.get("stat") and sc.get("media"):   # without media the card already shows the stat
             pop = r"{\pos(" + f"{PANEL[0] + 36},{PANEL[3] - 120}" + r")\fad(150,150)\t(0,160,\fscx108\fscy108)\t(160,300,\fscx100\fscy100)}"
@@ -429,6 +436,7 @@ def main():
     if spec.get("credits"):
         desc += "\n\nFootage & images:\n" + "\n".join(spec["credits"])
     meta = {"title": spec.get("title"), "description": desc, "tags": spec.get("tags"),
+            "pin_comment": spec.get("pin_comment"),
             "sources": spec.get("sources"), "duration_sec": round(total, 1)}
     json.dump(meta, open(os.path.join(a.out, f"{spec['id']}.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print(f"done: {out} ({total:.1f}s)")

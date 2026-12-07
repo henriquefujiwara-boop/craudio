@@ -72,9 +72,12 @@ jobs:
           {
             echo "## Shorts for $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
             for j in output/*.json; do
-              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"\n### {m['title']}\n\n**Description:**\n\n{m['description']}\n\n**Tags:** {', '.join(m.get('tags') or [])}\n\n_{m['duration_sec']}s_\")" "$j"
+              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"\n### {m['title']}\n\n**Description:**\n\n{m['description']}\n\n**Tags:** {', '.join(m.get('tags') or [])}\n\n**Pinned comment:** {m.get('pin_comment') or '-'}\n\n_{m['duration_sec']}s_\")" "$j"
             done
             [ -f output/failures.txt ] && { echo; echo "**Failed:**"; cat output/failures.txt; }
+            echo
+            echo "---"
+            echo "**Posting checklist:** schedule 1 short every few hours (e.g. 12:00, 15:00, 18:00, 21:00 BRT) instead of all at once. Use the Short's first frame as the cover. Post the pinned comment right after publishing and pin it. AI disclosure: the voice is synthetic, but nothing shows realistic people or events, so 'Altered or synthetic content' can usually be 'No'. Choose 'Yes' if unsure. 48h later: check 'swiped away' in Studio; topics under ~60% 'stayed to watch' should be dropped."
           } > notes.md
           gh release create "$tag" output/*.mp4 output/*.json --title "$tag" --notes-file notes.md
 

@@ -20,6 +20,8 @@ GitHub Actions (`.github/workflows/render.yml`) renders them and publishes a Rel
      or NASA (for example "Saturn Cassini", "octopus underwater", "Roman mosaic").
      Don't use brand names or people's names.
    - Final scene: a short call to follow, varied each time.
+   - `cover`: 2 to 4 punchy words shown huge on the first frame (the feed cover), e.g. "IT'S STILL GROWING".
+   - `pin_comment`: one word or emoji question that invites replies, e.g. "Scary? 😳" or "Would you go?".
    - Title: under 70 characters, curiosity-driven, ending with #shorts. Description: 1 to 2 sentences
      plus 3 to 5 hashtags. Tags: 5 to 8.
 4. Commit only the new files in `scripts/queue/` with the message "Daily scripts YYYY-MM-DD" and push
@@ -32,6 +34,8 @@ Never upload to YouTube, change the workflow, or touch secrets.
   "id": "batagaika-crater",
   "title": "Siberia's 'Gateway to Hell' Is Still Growing #shorts",
   "banner": "Gateway to Hell",
+  "cover": "IT'S STILL GROWING",
+  "pin_comment": "Would you go in? 😳",
   "description": "One or two sentences. #science #facts #shorts",
   "tags": ["batagaika crater", "siberia", "permafrost", "science facts", "shorts"],
   "voice": "en-US-AndrewNeural",
