@@ -1,0 +1,235 @@
+{
+  "id": "town-that-never-waved",
+  "style": "blocks",
+  "setting": "town",
+  "title": "The Town Where Nobody Said Hi #shorts",
+  "cover": "NOBODY HERE SAYS HI",
+  "description": "One kid, one wave, one very grumpy neighbor. A tiny animated story. #animation #story #shorts",
+  "tags": [
+    "animation",
+    "short story",
+    "3d animation",
+    "wholesome",
+    "blender",
+    "shorts"
+  ],
+  "pin_comment": "Who's the Leo on your street? 👋",
+  "accent": "#ffd60a",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "mia": {
+      "skin": "#f1c27d",
+      "shirt": "#ff4d6d",
+      "pants": "#3a0ca3",
+      "hair": "#5a3825",
+      "pos": [
+        -3,
+        0
+      ],
+      "hair_style": "long"
+    },
+    "leo": {
+      "skin": "#c68642",
+      "shirt": "#4361ee",
+      "pants": "#22223b",
+      "hair": "#111111",
+      "pos": [
+        3,
+        0.3
+      ]
+    },
+    "sam": {
+      "skin": "#8d5524",
+      "shirt": "#06d6a0",
+      "pants": "#264653",
+      "hair": "#1b1b1b",
+      "pos": [
+        -7,
+        0.6
+      ]
+    },
+    "zoe": {
+      "skin": "#ffdbac",
+      "shirt": "#ffb703",
+      "pants": "#6a4c93",
+      "hair": "#e85d04",
+      "pos": [
+        7,
+        0.6
+      ],
+      "hair_style": "long"
+    }
+  },
+  "scenes": [
+    {
+      "text": "In this town, nobody ever said hi.",
+      "shot": "wide:mia,leo",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -1,
+            0
+          ]
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            1.5,
+            0.2
+          ]
+        },
+        {
+          "who": "sam",
+          "do": "sad"
+        },
+        {
+          "who": "zoe",
+          "do": "sad"
+        }
+      ]
+    },
+    {
+      "text": "Until a kid named Mia started waving at everyone.",
+      "shot": "close:mia",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "wave"
+        },
+        {
+          "who": "mia",
+          "do": "happy"
+        }
+      ]
+    },
+    {
+      "text": "Leo, the grumpiest guy on the street, just stared.",
+      "shot": "close:leo",
+      "actions": [
+        {
+          "who": "leo",
+          "do": "angry"
+        },
+        {
+          "who": "leo",
+          "do": "look:mia"
+        }
+      ]
+    },
+    {
+      "text": "She waved anyway. Every single morning.",
+      "shot": "two:mia,leo",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "wave"
+        },
+        {
+          "who": "leo",
+          "do": "angry"
+        }
+      ]
+    },
+    {
+      "text": "Then one day, Mia didn't show up.",
+      "shot": "follow:leo",
+      "actions": [
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -2,
+            0.2
+          ]
+        },
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -12,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The street felt... way too quiet.",
+      "shot": "close:leo",
+      "actions": [
+        {
+          "who": "leo",
+          "do": "think"
+        }
+      ]
+    },
+    {
+      "text": "So the next morning, Leo did something nobody expected.",
+      "shot": "high",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -4.5,
+            0
+          ]
+        },
+        {
+          "who": "leo",
+          "do": "look:mia"
+        }
+      ]
+    },
+    {
+      "text": "He waved first.",
+      "shot": "two:mia,leo",
+      "actions": [
+        {
+          "who": "leo",
+          "do": "wave"
+        },
+        {
+          "who": "mia",
+          "do": "shocked"
+        }
+      ]
+    },
+    {
+      "text": "You waved!",
+      "voice": "en-US-AnaNeural",
+      "talker": "mia",
+      "shot": "close:mia",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "jump"
+        }
+      ]
+    },
+    {
+      "text": "Now the whole town waves back. Follow for more tiny stories.",
+      "shot": "wide",
+      "actions": [
+        {
+          "who": "mia",
+          "do": "dance"
+        },
+        {
+          "who": "leo",
+          "do": "wave"
+        },
+        {
+          "who": "sam",
+          "do": "wave"
+        },
+        {
+          "who": "zoe",
+          "do": "happy"
+        }
+      ]
+    }
+  ]
+}
