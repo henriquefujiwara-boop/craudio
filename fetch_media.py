@@ -240,6 +240,19 @@ def main(path, photos_only=False):
             fetch_scene(i, sc)
     for i, sc in todo():
         print(f"scene {i + 1}: nothing safe found for '{sc['media_query']}', will use a generated card")
+    # Extra shots: scenes may list more "media_queries" for fast cuts (Pip style). Fetched last,
+    # only while the time budget lasts, into "media_extra".
+    for i, sc in enumerate(spec["scenes"]):
+        for k, q in enumerate(sc.get("media_queries", [])[:3]):
+            if q == sc.get("media_query") or len(sc.get("media_extra", [])) > k:
+                continue
+            if time.time() > deadline:
+                break
+            tmp = {"media_query": q, "nasa": sc.get("nasa")}
+            fetch_scene(100 + i * 10 + k, tmp)
+            if tmp.get("media"):
+                sc.setdefault("media_extra", []).append(tmp["media"])
+                save(path, spec)
     save(path, spec)
 
 
