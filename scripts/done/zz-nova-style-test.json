@@ -1,0 +1,132 @@
+{
+  "id": "zz-nova-style-test",
+  "style": "pip",
+  "title": "NOVA STYLE TEST (ignore) One Spoon of This Weighs a Billion Tons #shorts",
+  "banner": "Neutron Stars",
+  "cover": "1 SPOON = 1 BILLION TONS",
+  "pin_comment": "Would you hold it? 😳",
+  "description": "A teaspoon of neutron star would weigh about a billion tons. #space #science #shorts",
+  "tags": [
+    "neutron star",
+    "space facts",
+    "astronomy",
+    "shorts"
+  ],
+  "accent": "#ffb020",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "text": "One teaspoon of this star would weigh about a billion tons.",
+      "visual": {
+        "type": "words",
+        "text": "ONE SPOON. ONE BILLION TONS."
+      },
+      "mood": "shock",
+      "nasa": true,
+      "media_query": "neutron star illustration",
+      "media_queries": [
+        "pulsar"
+      ],
+      "media": "media/zz-nova-style-test/scene0.jpg",
+      "media_extra": [
+        "media/zz-nova-style-test/scene100.mp4"
+      ]
+    },
+    {
+      "text": "It's a neutron star, the crushed core left behind after a giant star explodes.",
+      "visual": {
+        "type": "list",
+        "n": 1,
+        "label": "Neutron star"
+      },
+      "nasa": true,
+      "media_query": "supernova remnant",
+      "media_queries": [
+        "Crab Nebula",
+        "Cassiopeia A"
+      ],
+      "media": "media/zz-nova-style-test/scene1.jpg",
+      "media_extra": [
+        "media/zz-nova-style-test/scene110.jpg",
+        "media/zz-nova-style-test/scene111.jpg"
+      ]
+    },
+    {
+      "text": "It packs more mass than our Sun into a ball only about twenty kilometers wide.",
+      "visual": {
+        "type": "count",
+        "value": 20,
+        "suffix": " KM",
+        "label": "wide"
+      },
+      "nasa": true,
+      "media_query": "Sun solar dynamics observatory",
+      "media_queries": [
+        "magnetar"
+      ],
+      "media": "media/zz-nova-style-test/scene2.jpg",
+      "media_extra": [
+        "media/zz-nova-style-test/scene120.jpg"
+      ]
+    },
+    {
+      "text": "Compare that to Earth, which is more than twelve thousand kilometers across.",
+      "visual": {
+        "type": "compare",
+        "a": {
+          "label": "Earth",
+          "value": 12742
+        },
+        "b": {
+          "label": "Neutron star",
+          "value": 20
+        },
+        "unit": "km"
+      },
+      "nasa": true,
+      "media_query": "Earth from space Blue Marble",
+      "media": "media/zz-nova-style-test/scene3.jpg"
+    },
+    {
+      "text": "And some of them spin hundreds of times every second.",
+      "visual": {
+        "type": "count",
+        "value": 716,
+        "suffix": "/SEC",
+        "label": "spins"
+      },
+      "mood": "wow",
+      "nasa": true,
+      "media_query": "pulsar animation",
+      "media_queries": [
+        "pulsar beam"
+      ],
+      "media": "media/zz-nova-style-test/scene4.jpg"
+    },
+    {
+      "text": "Follow Nova for more strange space facts.",
+      "visual": {
+        "type": "none"
+      },
+      "nasa": true,
+      "media_query": "Hubble galaxy",
+      "media": "media/zz-nova-style-test/scene5.jpg"
+    }
+  ],
+  "sources": [
+    "https://science.nasa.gov/universe/stars/",
+    "https://www.nasa.gov/universe/neutron-stars"
+  ],
+  "credits": [
+    "Different Types of Neutron Stars (Illustration), courtesy NASA (public domain): https://images.nasa.gov/details/PIA23863",
+    "Supernova Remnant W49B, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e002134",
+    " Image of Sun From NASA's Solar Dynamics Observatory, courtesy NASA (public domain): https://images.nasa.gov/details/PIA26681",
+    "Most Amazing High Definition Image of Earth - Blue Marble 2012, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+    "NuSTAR Captures the Beat of a Dead Star Animation, courtesy NASA (public domain): https://images.nasa.gov/details/PIA18843",
+    "Hubble Views a Dwarf Galaxy, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20171208_Archive_e001569",
+    "Simulations Create New Insights Into Pulsars, courtesy NASA (public domain): https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K",
+    "Most Detailed Image of the Crab Nebula, courtesy NASA (public domain): https://images.nasa.gov/details/PIA03606",
+    "Cassiopeia A: Death Becomes Her, courtesy NASA (public domain): https://images.nasa.gov/details/PIA03519",
+    "A Magnetar Loses Mass (Artist's Concept), courtesy NASA (public domain): https://images.nasa.gov/details/PIA26274"
+  ]
+}
