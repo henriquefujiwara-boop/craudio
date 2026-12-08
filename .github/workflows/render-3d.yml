@@ -179,7 +179,10 @@ jobs:
           mkdir -p scripts/done
           for v in output/*.mp4; do
             id=$(basename "$v" .mp4)
-            [ -f "scripts/queue/$id.json" ] && git mv "scripts/queue/$id.json" scripts/done/
+            # match by the "id" inside the script, not just the file name
+            for f in scripts/queue/*.json; do
+              python3 -c "import json,sys; sys.exit(json.load(open(sys.argv[1])).get('id')!=sys.argv[2])" "$f" "$id" && git mv "$f" scripts/done/
+            done
           done
           git commit -m "Rendered 3D shorts [skip ci]" || { echo "nothing to commit"; exit 0; }
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push && break; sleep 5; done
