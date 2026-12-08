@@ -1,0 +1,71 @@
+{
+  "id": "forever-chemicals-broken",
+  "title": "Scientists Just Broke the Strongest Bond in Chemistry #shorts",
+  "banner": "Forever Chemicals",
+  "cover": "NOT SO FOREVER",
+  "pin_comment": "Game changer? 💧",
+  "description": "A new membrane coated with palladium removed more than 90 percent of six forever chemicals from water in a 58-day test. #science #chemistry #pfas #water #shorts",
+  "tags": [
+    "forever chemicals",
+    "pfas",
+    "water treatment",
+    "palladium",
+    "chemistry",
+    "science news",
+    "shorts"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#3ddc97",
+  "scenes": [
+    {
+      "text": "They're called forever chemicals, because they almost never break down. Scientists just found a way.",
+      "stat": "FOREVER?",
+      "media_query": "water droplet macro",
+      "media": "media/forever-chemicals-broken/scene0.jpg"
+    },
+    {
+      "text": "These chemicals, called PFAS, are held together by carbon and fluorine.",
+      "stat": "PFAS",
+      "media_query": "molecule model"
+    },
+    {
+      "text": "That link is called the strongest bond in organic chemistry.",
+      "stat": "STRONGEST BOND",
+      "media_query": "chemistry laboratory",
+      "media": "media/forever-chemicals-broken/scene2.jpg"
+    },
+    {
+      "text": "A team led by Arizona State University built tiny fibers coated with specks of palladium metal.",
+      "stat": "PALLADIUM",
+      "media_query": "palladium metal",
+      "media": "media/forever-chemicals-broken/scene3.jpg"
+    },
+    {
+      "text": "They push hydrogen gas through the fibers. The palladium turns it into a super reactive form that rips the fluorine off.",
+      "stat": "H2",
+      "media_query": "laboratory glassware"
+    },
+    {
+      "text": "In a fifty eight day test, it removed more than ninety percent of six different forever chemicals from water.",
+      "stat": "90%+",
+      "media_query": "water treatment plant"
+    },
+    {
+      "text": "The catch? Palladium costs around fifty thousand dollars a kilo, so it still needs work before real use.",
+      "stat": "$50K / KG",
+      "media_query": "tap water glass"
+    },
+    {
+      "text": "Follow for more science that could change your life.",
+      "media_query": "clean river water"
+    }
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+  ],
+  "credits": [
+    "Water Dolphin.jpg by JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 3.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Water_Dolphin.jpg",
+    "Royal College Chemistry: laboratories. Lithograph by unknown, CC0: https://www.rawpixel.com/image/13960132/image-art-public-domain-painting",
+    "Diomedes and the Palladium by themet, CC0: https://www.rawpixel.com/image/8295791/diomedes-and-the-palladium"
+  ]
+}
