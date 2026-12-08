@@ -1,0 +1,24 @@
+{
+  "id": "hera-dart-crater",
+  "title": "We Punched an Asteroid. Now We Can See the Scar #shorts",
+  "banner": "Hera meets Dimorphos",
+  "cover": "WE LEFT A SCAR",
+  "pin_comment": "Planet defense: worth it? ☄️",
+  "description": "ESA's Hera spacecraft has photographed the asteroid Dimorphos, which NASA's DART probe slammed into in 2022. #space #asteroid #esa #nasa #shorts",
+  "tags": ["hera mission", "dimorphos", "dart mission", "asteroid", "planetary defense", "esa", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#ff8c42",
+  "scenes": [
+    {"text": "In 2022, humans crashed a spacecraft into an asteroid on purpose. Now we can see the damage.", "stat": "ON PURPOSE", "media_query": "DART asteroid impact", "nasa": true},
+    {"text": "NASA's DART probe slammed into a small asteroid called Dimorphos.", "stat": "DART", "media_query": "Dimorphos asteroid", "nasa": true},
+    {"text": "The hit was so hard it made Dimorphos orbit its bigger partner about thirty three minutes faster.", "stat": "-33 MINUTES", "media_query": "Didymos Dimorphos", "nasa": true},
+    {"text": "The goal was to test if we could push a dangerous asteroid off course.", "stat": "PLANET DEFENSE", "media_query": "near Earth asteroid", "nasa": true},
+    {"text": "Europe's Hera spacecraft launched in 2024, and after a two year trip, it has reached the pair.", "stat": "2 YEAR TRIP", "media_query": "spacecraft deep space", "nasa": true},
+    {"text": "Its first images show a huge crater where DART struck.", "stat": "THE SCAR", "media_query": "asteroid crater surface", "nasa": true},
+    {"text": "Hera will study it for about nine months, and in January a tiny satellite will fly off to explore on its own.", "stat": "9 MONTHS", "media_query": "cubesat space", "nasa": true},
+    {"text": "Follow to see what Hera finds next.", "media_query": "asteroid belt illustration", "nasa": true}
+  ],
+  "sources": [
+    "https://universemagazine.com/en/scar-from-humanity-hera-spacecraft-spots-the-damaged-asteroid-dimorphos/"
+  ]
+}

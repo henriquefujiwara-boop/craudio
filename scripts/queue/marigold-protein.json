@@ -1,0 +1,24 @@
+{
+  "id": "marigold-protein",
+  "title": "The Flower We Throw Away Could Become Food #shorts",
+  "banner": "Marigold Protein",
+  "cover": "EAT THE FLOWERS?",
+  "pin_comment": "Would you try it? 🌼",
+  "description": "Scientists extracted protein from pot marigold flowers and found it holds up to heat and makes great emulsions. #science #food #flowers #sustainability #shorts",
+  "tags": ["marigold", "calendula", "plant protein", "food science", "sustainability", "science facts", "shorts"],
+  "voice": "en-US-AndrewNeural",
+  "accent": "#ffb627",
+  "scenes": [
+    {"text": "Tons of these flowers end up in the trash. Scientists think we should eat them instead.", "stat": "WASTED", "media_query": "marigold flowers field"},
+    {"text": "The flower is the pot marigold, also called calendula.", "stat": "CALENDULA", "media_query": "Calendula officinalis"},
+    {"text": "About forty percent of the harvest is discarded, mostly after being used as decoration.", "stat": "40% WASTED", "media_query": "flower garland"},
+    {"text": "Researchers dried the flowers, ground them into powder, and pulled out the proteins.", "stat": "POWDER", "media_query": "dried calendula petals"},
+    {"text": "Some of those proteins are packed with the building blocks that give food a savory, umami taste.", "stat": "UMAMI", "media_query": "soup bowl"},
+    {"text": "They stayed stable up to one hundred and five degrees Celsius, better than peas or chickpeas.", "stat": "105°C", "media_query": "chickpeas"},
+    {"text": "And two extracts were great at mixing oil and water, perfect for mayo, dressings or dairy free milk.", "stat": "MAYO?", "media_query": "salad dressing"},
+    {"text": "Next up: taste tests. Follow to see how it turns out.", "media_query": "orange flower petals"}
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200740.htm"
+  ]
+}
