@@ -1,0 +1,42 @@
+{
+  "id": "one-sock-gift-swap",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Worst Gift in the Swap Was Just One Sock... Or Was It? #shorts",
+  "cover": "WHO GIFTS ONE SOCK?",
+  "description": "The street's secret gift swap had one terrible present. Then the twist. #animation #story #giftswap #holidays #shorts",
+  "tags": ["animation", "short story", "3d animation", "secret santa", "gift swap", "funny", "shorts"],
+  "pin_comment": "What's the weirdest gift you've ever gotten? 🧦",
+  "accent": "#ef476f",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "omar": {"skin": "#c68642", "shirt": "#2a9d8f", "pants": "#3d405b", "hair": "#1b1b1b", "pos": [-4, 0]},
+    "nina": {"skin": "#ffdbac", "shirt": "#9b5de5", "pants": "#22223b", "hair": "#d4a017", "hair_style": "long", "pos": [4, 0.3]},
+    "theo": {"skin": "#f1c27d", "shirt": "#f77f00", "pants": "#264653", "hair": "#7f4f24", "pos": [0, 0.6]},
+    "rosa": {"skin": "#a0522d", "shirt": "#06d6a0", "pants": "#3a0ca3", "hair": "#2b1b0e", "hair_style": "long", "pos": [7, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, every December the whole street did a secret gift swap.", "shot": "wide",
+     "actions": [{"who": "omar", "do": "happy"}, {"who": "nina", "do": "wave"}, {"who": "theo", "do": "dance"}, {"who": "rosa", "do": "laugh"}]},
+    {"text": "Theo got a robot. Rosa got a giant teddy bear.", "shot": "two:theo,rosa",
+     "actions": [{"who": "theo", "do": "jump"}, {"who": "rosa", "do": "happy"}]},
+    {"text": "Then Omar opened his box.", "shot": "close:omar",
+     "actions": [{"who": "omar", "do": "think"}, {"who": "theo", "do": "look:omar"}]},
+    {"text": "One sock. Just one.", "shot": "close:omar",
+     "actions": [{"who": "omar", "do": "shocked"}]},
+    {"text": "Who gifts ONE sock?", "voice": "en-US-AnaNeural", "talker": "omar", "shot": "two:omar,theo",
+     "actions": [{"who": "omar", "do": "angry"}, {"who": "theo", "do": "laugh"}]},
+    {"text": "Everyone laughed. Omar wanted to disappear.", "shot": "high",
+     "actions": [{"who": "theo", "do": "laugh"}, {"who": "rosa", "do": "laugh"}, {"who": "omar", "do": "sad"}, {"who": "nina", "do": "think"}]},
+    {"text": "But across the street, the new girl Nina was staring at her gift too.", "shot": "close:nina",
+     "actions": [{"who": "nina", "do": "look:omar"}, {"who": "omar", "do": "sad"}]},
+    {"text": "She walked over and held up... the other sock.", "shot": "follow:nina",
+     "actions": [{"who": "nina", "do": "walk", "to": [-2, 0.2]}, {"who": "omar", "do": "look:nina"}, {"who": "theo", "do": "shocked"}]},
+    {"text": "The note said: find your match.", "shot": "two:omar,nina",
+     "actions": [{"who": "nina", "do": "point:omar"}, {"who": "omar", "do": "shocked"}]},
+    {"text": "That was three years ago. They're still best friends.", "shot": "two:omar,nina",
+     "actions": [{"who": "omar", "do": "laugh"}, {"who": "nina", "do": "happy"}]},
+    {"text": "Tag your sock match and follow for more tiny stories.", "shot": "wide",
+     "actions": [{"who": "omar", "do": "dance"}, {"who": "nina", "do": "dance"}, {"who": "theo", "do": "wave"}, {"who": "rosa", "do": "wave"}]}
+  ]
+}

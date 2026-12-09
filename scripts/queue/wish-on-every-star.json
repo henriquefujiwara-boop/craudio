@@ -1,0 +1,39 @@
+{
+  "id": "wish-on-every-star",
+  "style": "blocks",
+  "setting": "night",
+  "title": "He Saved His Shooting Star Wish for the Grumpy Neighbor #shorts",
+  "cover": "100 WISHES, 1 NIGHT",
+  "description": "The meteor shower is coming, and one kid has a plan for every single wish. A tiny animated story. #animation #story #meteorshower #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "meteor shower", "shooting star", "wholesome", "shorts"],
+  "pin_comment": "If you got one shooting star wish tonight, what would it be? 🌠",
+  "accent": "#8ecae6",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "kai": {"skin": "#e0ac69", "shirt": "#ffb703", "pants": "#023047", "hair": "#2b1b0e", "pos": [-3, 0]},
+    "bruno": {"skin": "#f1c27d", "shirt": "#6c757d", "pants": "#343a40", "hair": "#bdbdbd", "pos": [3.5, 0.4]},
+    "ivy": {"skin": "#8d5524", "shirt": "#e63946", "pants": "#1d3557", "hair": "#111111", "hair_style": "long", "pos": [-7, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, one kid tried to catch every shooting star.", "shot": "wide:kai,bruno",
+     "actions": [{"who": "kai", "do": "point:bruno"}, {"who": "bruno", "do": "sit"}, {"who": "ivy", "do": "look:kai"}]},
+    {"text": "The meteor shower was this weekend, and Kai had a hundred wishes ready.", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "jump"}, {"who": "ivy", "do": "laugh"}, {"who": "bruno", "do": "sit"}]},
+    {"text": "His neighbor Bruno sat alone on his porch every night.", "shot": "close:bruno",
+     "actions": [{"who": "bruno", "do": "sad"}, {"who": "kai", "do": "look:bruno"}]},
+    {"text": "It's just space dust, kid.", "voice": "en-US-GuyNeural", "talker": "bruno", "shot": "two:kai,bruno",
+     "actions": [{"who": "bruno", "do": "talk"}, {"who": "kai", "do": "think"}]},
+    {"text": "Then the first star zoomed across the sky.", "shot": "high",
+     "actions": [{"who": "kai", "do": "shocked"}, {"who": "ivy", "do": "point:kai"}, {"who": "bruno", "do": "look:kai"}]},
+    {"text": "Kai's sister Ivy was sure he'd wish for a new bike.", "shot": "two:ivy,kai",
+     "actions": [{"who": "ivy", "do": "talk"}, {"who": "kai", "do": "think"}]},
+    {"text": "Instead, he ran straight to Bruno's porch.", "shot": "follow:kai",
+     "actions": [{"who": "kai", "do": "run", "to": [1.5, 0.3]}, {"who": "ivy", "do": "shocked"}, {"who": "bruno", "do": "look:kai"}]},
+    {"text": "I wished you'd watch them with us!", "voice": "en-US-AnaNeural", "talker": "kai", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "happy"}, {"who": "bruno", "do": "shocked"}]},
+    {"text": "Bruno didn't say a word. He just pulled out two more chairs.", "shot": "close:bruno",
+     "actions": [{"who": "bruno", "do": "happy"}, {"who": "kai", "do": "jump"}]},
+    {"text": "Best wish ever. Follow for more tiny stories.", "shot": "wide",
+     "actions": [{"who": "kai", "do": "dance"}, {"who": "bruno", "do": "laugh"}, {"who": "ivy", "do": "wave"}]}
+  ]
+}
