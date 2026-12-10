@@ -1,0 +1,41 @@
+{
+  "id": "town-still-waiting-for-snow",
+  "style": "blocks",
+  "setting": "town",
+  "title": "This Town Never Got Snow... Until One Kid Had an Idea #shorts",
+  "cover": "WHERE IS THE SNOW?",
+  "description": "Every other town got snow. This one got nothing, until Ivy made a plan. #animation #story #firstsnow #winter #shorts",
+  "tags": ["animation", "short story", "3d animation", "first snow", "winter", "wholesome", "shorts"],
+  "pin_comment": "Has it snowed where you live yet? ❄️",
+  "accent": "#8ecae6",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "ivy": {"skin": "#f1c27d", "shirt": "#e63946", "pants": "#1d3557", "hair": "#3b2414", "hair_style": "long", "pos": [-5, 0]},
+    "bruno": {"skin": "#8d5524", "shirt": "#2ec4b6", "pants": "#3d348b", "hair": "#0b0b0b", "pos": [-1, 0.3]},
+    "mr_hale": {"skin": "#ffe0bd", "shirt": "#6c757d", "pants": "#343a40", "hair": "#e9ecef", "pos": [5, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, every other place had snow already. Here? Nothing.", "shot": "wide",
+     "actions": [{"who": "ivy", "do": "sad"}, {"who": "bruno", "do": "look:ivy"}, {"who": "mr_hale", "do": "sit"}]},
+    {"text": "Ivy checked the sky every single morning.", "shot": "close:ivy",
+     "actions": [{"who": "ivy", "do": "think"}, {"who": "bruno", "do": "talk"}]},
+    {"text": "I'm making it snow myself!", "voice": "en-US-AnaNeural", "talker": "ivy", "shot": "two:ivy,bruno",
+     "actions": [{"who": "ivy", "do": "jump"}, {"who": "bruno", "do": "shocked"}]},
+    {"text": "She grabbed Bruno and ran to grumpy Mr. Hale's house.", "shot": "follow:ivy",
+     "actions": [{"who": "ivy", "do": "run", "to": [2, 0.3]}, {"who": "bruno", "do": "run", "to": [0, 0]}, {"who": "mr_hale", "do": "look:ivy"}]},
+    {"text": "Can we borrow your leaf blower?", "voice": "en-US-AnaNeural", "talker": "ivy", "shot": "two:ivy,mr_hale",
+     "actions": [{"who": "ivy", "do": "talk"}, {"who": "mr_hale", "do": "angry"}]},
+    {"text": "Absolutely not.", "voice": "en-US-GuyNeural", "talker": "mr_hale", "shot": "close:mr_hale",
+     "actions": [{"who": "mr_hale", "do": "angry"}, {"who": "ivy", "do": "sad"}]},
+    {"text": "So they tore up paper and threw it in the air. It looked terrible.", "shot": "high",
+     "actions": [{"who": "ivy", "do": "jump"}, {"who": "bruno", "do": "laugh"}, {"who": "mr_hale", "do": "think"}]},
+    {"text": "Mr. Hale watched them for a long time.", "shot": "close:mr_hale",
+     "actions": [{"who": "mr_hale", "do": "look:ivy"}, {"who": "ivy", "do": "dance"}]},
+    {"text": "Then he walked out with an old snow machine from his attic.", "shot": "follow:mr_hale",
+     "actions": [{"who": "mr_hale", "do": "walk", "to": [4, 0.6]}, {"who": "ivy", "do": "shocked"}, {"who": "bruno", "do": "shocked"}]},
+    {"text": "The whole street got its first snow. Even Mr. Hale laughed.", "shot": "wide:ivy,mr_hale",
+     "actions": [{"who": "mr_hale", "do": "laugh"}, {"who": "ivy", "do": "happy"}, {"who": "bruno", "do": "dance"}]},
+    {"text": "Follow if you're still waiting for your first snowflake.", "shot": "wide",
+     "actions": [{"who": "ivy", "do": "wave"}, {"who": "bruno", "do": "wave"}, {"who": "mr_hale", "do": "wave"}]}
+  ]
+}

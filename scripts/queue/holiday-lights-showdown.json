@@ -1,0 +1,41 @@
+{
+  "id": "holiday-lights-showdown",
+  "style": "blocks",
+  "setting": "night",
+  "title": "Neighbors Had a Holiday Lights War. Then the Power Died #shorts",
+  "cover": "LIGHTS WAR",
+  "description": "Every year these neighbors tried to out-shine each other. This year the whole street went dark. #animation #story #holidaylights #christmas #shorts",
+  "tags": ["animation", "short story", "3d animation", "holiday lights", "neighbors", "funny", "shorts"],
+  "pin_comment": "Who has the brightest house on your street? 💡",
+  "accent": "#ffb703",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "dana": {"skin": "#e0ac69", "shirt": "#9d0208", "pants": "#212529", "hair": "#6f1d1b", "hair_style": "long", "pos": [-4, 0]},
+    "felix": {"skin": "#ffdbac", "shirt": "#38b000", "pants": "#003049", "hair": "#f4a261", "pos": [4, 0.3]},
+    "kai": {"skin": "#a0522d", "shirt": "#ffd166", "pants": "#5a189a", "hair": "#111111", "pos": [0, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, two neighbors had a war. A holiday lights war.", "shot": "wide:dana,felix",
+     "actions": [{"who": "dana", "do": "angry"}, {"who": "felix", "do": "angry"}, {"who": "kai", "do": "look:dana"}]},
+    {"text": "Dana put up a thousand lights.", "shot": "close:dana",
+     "actions": [{"who": "dana", "do": "happy"}, {"who": "felix", "do": "shocked"}]},
+    {"text": "So Felix put up five thousand.", "shot": "close:felix",
+     "actions": [{"who": "felix", "do": "dance"}, {"who": "dana", "do": "angry"}]},
+    {"text": "Beat that!", "voice": "en-US-GuyNeural", "talker": "felix", "shot": "two:dana,felix",
+     "actions": [{"who": "felix", "do": "point:dana"}, {"who": "dana", "do": "angry"}]},
+    {"text": "Little Kai just wanted them to stop.", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "sad"}, {"who": "dana", "do": "talk"}, {"who": "felix", "do": "talk"}]},
+    {"text": "Then Dana plugged in one more string, and the whole street went dark.", "shot": "high",
+     "actions": [{"who": "dana", "do": "shocked"}, {"who": "felix", "do": "shocked"}, {"who": "kai", "do": "jump"}]},
+    {"text": "Your fault!", "voice": "en-US-JennyNeural", "talker": "dana", "shot": "two:dana,felix",
+     "actions": [{"who": "dana", "do": "point:felix"}, {"who": "felix", "do": "point:dana"}]},
+    {"text": "But Kai walked between them holding one tiny flashlight.", "shot": "follow:kai",
+     "actions": [{"who": "kai", "do": "walk", "to": [0, 0.2]}, {"who": "dana", "do": "look:kai"}, {"who": "felix", "do": "look:kai"}]},
+    {"text": "Can we just look at the stars instead?", "voice": "en-US-AnaNeural", "talker": "kai", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "talk"}, {"who": "dana", "do": "think"}, {"who": "felix", "do": "think"}]},
+    {"text": "For the first time in years, Dana and Felix sat side by side.", "shot": "wide:dana,felix",
+     "actions": [{"who": "dana", "do": "sit"}, {"who": "felix", "do": "sit"}, {"who": "kai", "do": "happy"}]},
+    {"text": "Follow for more tiny stories, and maybe unplug a few lights.", "shot": "wide",
+     "actions": [{"who": "dana", "do": "wave"}, {"who": "felix", "do": "laugh"}, {"who": "kai", "do": "wave"}]}
+  ]
+}
