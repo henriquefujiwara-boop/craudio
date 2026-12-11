@@ -1,0 +1,41 @@
+{
+  "id": "town-of-no-spoilers",
+  "style": "blocks",
+  "setting": "town",
+  "title": "She Hid From Movie Spoilers All Day. Then Grandma Spoke #shorts",
+  "cover": "DON'T SPOIL IT",
+  "description": "A giant trailer dropped and Nina was the last one who hadn't seen it. Then Mrs. Pell knew the ending. #animation #story #spoilers #shorts",
+  "tags": ["animation", "short story", "3d animation", "spoilers", "funny", "shorts"],
+  "pin_comment": "What's the worst spoiler anyone ever told you? 🙉",
+  "accent": "#ff9f1c",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "nina": {"skin": "#e0ac69", "shirt": "#7209b7", "pants": "#14213d", "hair": "#1a1a1a", "hair_style": "long", "pos": [-3, 0]},
+    "otto": {"skin": "#ffdbac", "shirt": "#80ed99", "pants": "#5c4033", "hair": "#d4a017", "pos": [-6, 0.3]},
+    "mrs_pell": {"skin": "#c68642", "shirt": "#f4acb7", "pants": "#4a4e69", "hair": "#dcdcdc", "hair_style": "long", "pos": [6, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, a giant movie trailer dropped, and everyone had seen it. Except Nina.", "shot": "wide:nina,otto",
+     "actions": [{"who": "nina", "do": "sad"}, {"who": "otto", "do": "laugh"}, {"who": "mrs_pell", "do": "sit"}]},
+    {"text": "Nobody spoil it! I'm watching it tonight!", "voice": "en-US-AnaNeural", "talker": "nina", "shot": "close:nina",
+     "actions": [{"who": "nina", "do": "angry"}, {"who": "otto", "do": "look:nina"}, {"who": "mrs_pell", "do": "look:nina"}]},
+    {"text": "So she walked to school with both ears covered.", "shot": "follow:nina",
+     "actions": [{"who": "nina", "do": "walk", "to": [1, 0]}, {"who": "otto", "do": "talk"}, {"who": "mrs_pell", "do": "look:nina"}]},
+    {"text": "Otto ran up, bursting to tell her everything.", "shot": "follow:otto",
+     "actions": [{"who": "otto", "do": "run", "to": [-1, 0.3]}, {"who": "nina", "do": "shocked"}, {"who": "mrs_pell", "do": "think"}]},
+    {"text": "Okay, so at the very end, the hero...", "voice": "en-US-GuyNeural", "talker": "otto", "shot": "close:otto",
+     "actions": [{"who": "otto", "do": "talk"}, {"who": "nina", "do": "shocked"}]},
+    {"text": "La la la, I can't hear you!", "voice": "en-US-AnaNeural", "talker": "nina", "shot": "two:nina,otto",
+     "actions": [{"who": "nina", "do": "dance"}, {"who": "otto", "do": "angry"}, {"who": "mrs_pell", "do": "laugh"}]},
+    {"text": "Then old Mrs. Pell waved them both over.", "shot": "wide",
+     "actions": [{"who": "mrs_pell", "do": "wave"}, {"who": "nina", "do": "look:mrs_pell"}, {"who": "otto", "do": "look:mrs_pell"}]},
+    {"text": "Kids, I saw it at midnight. Want to know the ending?", "voice": "en-US-AriaNeural", "talker": "mrs_pell", "shot": "close:mrs_pell",
+     "actions": [{"who": "mrs_pell", "do": "talk"}, {"who": "nina", "do": "think"}, {"who": "otto", "do": "think"}]},
+    {"text": "Both of them screamed and ran the other way.", "shot": "high",
+     "actions": [{"who": "nina", "do": "run", "to": [-6, 0]}, {"who": "otto", "do": "run", "to": [-4, 0.3]}, {"who": "mrs_pell", "do": "laugh"}]},
+    {"text": "Turns out Otto never watched it either. He only read the comments.", "shot": "two:nina,otto",
+     "actions": [{"who": "nina", "do": "shocked"}, {"who": "otto", "do": "laugh"}, {"who": "mrs_pell", "do": "happy"}]},
+    {"text": "Follow before somebody spoils the next one.", "shot": "wide",
+     "actions": [{"who": "nina", "do": "wave"}, {"who": "otto", "do": "wave"}, {"who": "mrs_pell", "do": "happy"}]}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "grandpa-nailed-the-dance",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Every Kid Failed the New Dance. Then Grandpa Tried It #shorts",
+  "cover": "GRANDPA CAN DANCE?!",
+  "description": "The whole street was stuck on the new dance trend, until Grandpa Rui stepped off his porch. #animation #story #dancetrend #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "dance trend", "grandpa", "wholesome", "shorts"],
+  "pin_comment": "Who in your family has the secret best dance moves? 🕺",
+  "accent": "#06d6a0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "zoe": {"skin": "#8d5524", "shirt": "#ffbe0b", "pants": "#3a86ff", "hair": "#2b1a0e", "hair_style": "long", "pos": [-4, 0]},
+    "kai": {"skin": "#f1c27d", "shirt": "#fb5607", "pants": "#2d3142", "hair": "#6f4e37", "pos": [-1, 0.3]},
+    "grandpa_rui": {"skin": "#ffe0bd", "shirt": "#588157", "pants": "#3d405b", "hair": "#f8f9fa", "pos": [5, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, every kid was trying the same new dance, and every kid was failing.", "shot": "wide:zoe,kai",
+     "actions": [{"who": "zoe", "do": "dance"}, {"who": "kai", "do": "dance"}, {"who": "grandpa_rui", "do": "sit"}]},
+    {"text": "Zoe tripped over her own feet. Kai got so dizzy he sat down.", "shot": "two:zoe,kai",
+     "actions": [{"who": "zoe", "do": "shocked"}, {"who": "kai", "do": "sit"}]},
+    {"text": "This dance is literally impossible!", "voice": "en-US-AnaNeural", "talker": "zoe", "shot": "close:zoe",
+     "actions": [{"who": "zoe", "do": "angry"}, {"who": "kai", "do": "sad"}]},
+    {"text": "Grandpa Rui watched from his porch, very quietly.", "shot": "close:grandpa_rui",
+     "actions": [{"who": "grandpa_rui", "do": "think"}, {"who": "zoe", "do": "look:grandpa_rui"}, {"who": "kai", "do": "look:grandpa_rui"}]},
+    {"text": "Move over, kids.", "voice": "en-US-GuyNeural", "talker": "grandpa_rui", "shot": "follow:grandpa_rui",
+     "actions": [{"who": "grandpa_rui", "do": "walk", "to": [2, 0.3]}, {"who": "zoe", "do": "look:grandpa_rui"}, {"who": "kai", "do": "think"}]},
+    {"text": "And he did it. Perfectly. On the first try.", "shot": "wide",
+     "actions": [{"who": "grandpa_rui", "do": "dance"}, {"who": "zoe", "do": "shocked"}, {"who": "kai", "do": "shocked"}]},
+    {"text": "Grandpa, how?!", "voice": "en-US-AnaNeural", "talker": "zoe", "shot": "close:zoe",
+     "actions": [{"who": "zoe", "do": "jump"}, {"who": "kai", "do": "point:grandpa_rui"}, {"who": "grandpa_rui", "do": "happy"}]},
+    {"text": "Kid, I was doing this move back in nineteen seventy nine.", "voice": "en-US-GuyNeural", "talker": "grandpa_rui", "shot": "two:grandpa_rui,zoe",
+     "actions": [{"who": "grandpa_rui", "do": "laugh"}, {"who": "zoe", "do": "shocked"}, {"who": "kai", "do": "laugh"}]},
+    {"text": "Now the whole street takes dance lessons on his porch every Saturday.", "shot": "high",
+     "actions": [{"who": "grandpa_rui", "do": "dance"}, {"who": "zoe", "do": "dance"}, {"who": "kai", "do": "dance"}]},
+    {"text": "Follow, and tag the best dancer you know.", "shot": "wide",
+     "actions": [{"who": "zoe", "do": "wave"}, {"who": "kai", "do": "happy"}, {"who": "grandpa_rui", "do": "wave"}]}
+  ]
+}
