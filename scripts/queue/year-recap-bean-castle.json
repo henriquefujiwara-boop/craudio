@@ -1,0 +1,41 @@
+{
+  "id": "year-recap-bean-castle",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Her Year Recap Exposed Her Biggest Secret #shorts",
+  "cover": "YEAR RECAP: BUSTED",
+  "description": "Every December this town gets its year in numbers, and Tess's numbers were very suspicious. #animation #story #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "funny", "year recap", "twist ending", "shorts"],
+  "pin_comment": "What would YOUR year recap expose? 👀",
+  "accent": "#3a86ff",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "tess": {"skin": "#ffdbac", "shirt": "#ffbe0b", "pants": "#1d3557", "hair": "#14213d", "hair_style": "long", "pos": [-2, 0]},
+    "bram": {"skin": "#e0ac69", "shirt": "#8338ec", "pants": "#495057", "hair": "#6f4518", "pos": [-5, 0.2]},
+    "mom_ada": {"skin": "#a1665e", "shirt": "#2a9d8f", "pants": "#264653", "hair": "#1b1b1b", "hair_style": "long", "pos": [3, 0.4]}
+  },
+  "scenes": [
+    {"text": "In this town, every December your phone shows your whole year in numbers.", "shot": "wide:bram,tess,mom_ada",
+     "actions": [{"who": "tess", "do": "happy"}, {"who": "bram", "do": "wave"}, {"who": "mom_ada", "do": "talk"}]},
+    {"text": "Bram's recap said he jumped on the trampoline nine thousand times.", "shot": "close:bram",
+     "actions": [{"who": "bram", "do": "jump"}, {"who": "tess", "do": "laugh"}, {"who": "mom_ada", "do": "laugh"}]},
+    {"text": "Mom's said she yelled go to bed four thousand times.", "shot": "close:mom_ada",
+     "actions": [{"who": "mom_ada", "do": "angry"}, {"who": "tess", "do": "laugh"}, {"who": "bram", "do": "laugh"}]},
+    {"text": "Then it was Tess's turn.", "shot": "follow:tess",
+     "actions": [{"who": "tess", "do": "walk", "to": [0, 0]}, {"who": "bram", "do": "look:tess"}, {"who": "mom_ada", "do": "look:tess"}]},
+    {"text": "Top hiding spot: under the couch.", "shot": "high",
+     "actions": [{"who": "tess", "do": "shocked"}, {"who": "mom_ada", "do": "think"}, {"who": "bram", "do": "point:tess"}]},
+    {"text": "Things hidden: one hundred and twelve green beans.", "shot": "two:tess,mom_ada",
+     "actions": [{"who": "tess", "do": "shocked"}, {"who": "mom_ada", "do": "shocked"}, {"who": "bram", "do": "laugh"}]},
+    {"text": "Tess! My green beans!", "voice": "en-US-JennyNeural", "talker": "mom_ada", "shot": "close:mom_ada",
+     "actions": [{"who": "mom_ada", "do": "angry"}, {"who": "tess", "do": "sad"}, {"who": "bram", "do": "shocked"}]},
+    {"text": "Mom lifted the cushion and found a perfect little bean castle.", "shot": "wide:tess,mom_ada",
+     "actions": [{"who": "mom_ada", "do": "shocked"}, {"who": "tess", "do": "think"}, {"who": "bram", "do": "look:mom_ada"}]},
+    {"text": "It's art, Mom. It took me all year!", "voice": "en-US-AnaNeural", "talker": "tess", "shot": "close:tess",
+     "actions": [{"who": "tess", "do": "happy"}, {"who": "mom_ada", "do": "think"}, {"who": "bram", "do": "laugh"}]},
+    {"text": "Mom framed it. Bram still has to eat his beans.", "shot": "wide:bram,tess,mom_ada",
+     "actions": [{"who": "mom_ada", "do": "laugh"}, {"who": "tess", "do": "dance"}, {"who": "bram", "do": "sad"}]},
+    {"text": "What would your recap say? Follow for more.", "shot": "two:tess,bram",
+     "actions": [{"who": "tess", "do": "wave"}, {"who": "bram", "do": "wave"}, {"who": "mom_ada", "do": "wave"}]}
+  ]
+}

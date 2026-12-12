@@ -1,0 +1,40 @@
+{
+  "id": "wish-list-last-line",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Her Wish List Was a Mile Long. Then Dad Read the Last Line #shorts",
+  "cover": "THE LAST LINE",
+  "description": "A giant holiday wish list, a sweating dad, and one line at the very bottom. #animation #story #wholesome #holidays #shorts",
+  "tags": ["animation", "short story", "3d animation", "wholesome", "holiday wish list", "christmas", "shorts"],
+  "pin_comment": "What was the best gift you ever got that cost nothing? 🎁",
+  "accent": "#ff6b35",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "lena": {"skin": "#f1c27d", "shirt": "#06d6a0", "pants": "#7b2cbf", "hair": "#e85d04", "hair_style": "long", "pos": [-3, 0]},
+    "dad_joe": {"skin": "#8d5524", "shirt": "#ef476f", "pants": "#2b2d42", "hair": "#2f1b0c", "pos": [3, 0.3]}
+  },
+  "scenes": [
+    {"text": "In this town, kids write holiday wish lists a mile long.", "shot": "wide:lena,dad_joe",
+     "actions": [{"who": "lena", "do": "think"}, {"who": "dad_joe", "do": "wave"}]},
+    {"text": "Lena's list was so long, it rolled right out the door.", "shot": "high",
+     "actions": [{"who": "lena", "do": "run", "to": [-1, 0]}, {"who": "dad_joe", "do": "shocked"}]},
+    {"text": "Dad started reading, and started sweating.", "shot": "close:dad_joe",
+     "actions": [{"who": "dad_joe", "do": "shocked"}, {"who": "lena", "do": "happy"}]},
+    {"text": "A pony, a rocket, a robot, and a real volcano?", "voice": "en-US-GuyNeural", "talker": "dad_joe", "shot": "close:dad_joe",
+     "actions": [{"who": "dad_joe", "do": "talk"}, {"who": "lena", "do": "laugh"}]},
+    {"text": "He counted his coins, then counted them again.", "shot": "two:dad_joe,lena",
+     "actions": [{"who": "dad_joe", "do": "think"}, {"who": "lena", "do": "dance"}]},
+    {"text": "Then he reached the very last line.", "shot": "follow:dad_joe",
+     "actions": [{"who": "dad_joe", "do": "walk", "to": [1, 0.3]}, {"who": "lena", "do": "look:dad_joe"}]},
+    {"text": "It said: ignore everything above.", "shot": "two:lena,dad_joe",
+     "actions": [{"who": "lena", "do": "point:dad_joe"}, {"who": "dad_joe", "do": "shocked"}]},
+    {"text": "Just build a giant fort with me, Dad!", "voice": "en-US-AnaNeural", "talker": "lena", "shot": "close:lena",
+     "actions": [{"who": "lena", "do": "jump"}, {"who": "dad_joe", "do": "sad"}]},
+    {"text": "That night they built it out of every couch cushion in the house.", "shot": "wide:lena,dad_joe",
+     "actions": [{"who": "lena", "do": "happy"}, {"who": "dad_joe", "do": "jump"}]},
+    {"text": "Best gift in town, and it cost zero coins.", "shot": "two:dad_joe,lena",
+     "actions": [{"who": "dad_joe", "do": "laugh"}, {"who": "lena", "do": "dance"}]},
+    {"text": "Follow for more tiny stories from this town.", "shot": "wide",
+     "actions": [{"who": "lena", "do": "wave"}, {"who": "dad_joe", "do": "wave"}]}
+  ]
+}
