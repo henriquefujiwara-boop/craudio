@@ -1,0 +1,43 @@
+{
+  "id": "robot-copies-everything",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Built a Robot That Copies Everything. Big Mistake #shorts",
+  "cover": "IT COPIES EVERYTHING",
+  "description": "A kid builds a copycat robot, gets grounded, and his big sister finds a better use for it. #animation #story #robot #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "robot", "funny story", "siblings", "shorts"],
+  "pin_comment": "What chore would you make a copycat robot do first? 🤖",
+  "accent": "#4cc9f0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "rory": {"skin": "#e0ac69", "shirt": "#f77f00", "pants": "#1d3557", "hair": "#6f1d1b", "pos": [-3, 0]},
+    "bolt": {"skin": "#b0b7c3", "shirt": "#8d99ae", "pants": "#4a4e69", "hair": "#b0b7c3", "pos": [-0.5, 0.3]},
+    "june": {"skin": "#ffdbac", "shirt": "#9d4edd", "pants": "#2a9d8f", "hair": "#14213d", "hair_style": "long", "pos": [4, 0.3]}
+  },
+  "scenes": [
+    {"text": "In this town, Rory built a robot that copies everything you do.", "shot": "wide:rory,bolt",
+     "actions": [{"who": "rory", "do": "happy"}, {"who": "bolt", "do": "happy"}, {"who": "june", "do": "look:rory"}]},
+    {"text": "Rory waved, and the robot waved.", "shot": "two:rory,bolt",
+     "actions": [{"who": "rory", "do": "wave"}, {"who": "bolt", "do": "wave"}, {"who": "june", "do": "think"}]},
+    {"text": "Rory jumped, and the robot jumped even higher.", "shot": "high",
+     "actions": [{"who": "rory", "do": "jump"}, {"who": "bolt", "do": "jump"}, {"who": "june", "do": "shocked"}]},
+    {"text": "Look, June, it's perfect!", "voice": "en-US-AnaNeural", "talker": "rory", "shot": "close:rory",
+     "actions": [{"who": "rory", "do": "talk"}, {"who": "bolt", "do": "dance"}, {"who": "june", "do": "look:rory"}]},
+    {"text": "But then Rory got grounded for his messy room.", "shot": "close:bolt",
+     "actions": [{"who": "rory", "do": "sad"}, {"who": "bolt", "do": "sad"}, {"who": "june", "do": "laugh"}]},
+    {"text": "He stomped off, and the robot stomped right behind him.", "shot": "follow:rory",
+     "actions": [{"who": "rory", "do": "walk", "to": [1, 0]}, {"who": "bolt", "do": "walk", "to": [-1.5, 0.3]}, {"who": "june", "do": "look:rory"}]},
+    {"text": "Big sister June crossed her arms.", "shot": "close:june",
+     "actions": [{"who": "june", "do": "angry"}, {"who": "rory", "do": "look:june"}, {"who": "bolt", "do": "angry"}]},
+    {"text": "Copy this, robot!", "voice": "en-US-JennyNeural", "talker": "june", "shot": "two:june,bolt",
+     "actions": [{"who": "june", "do": "point:bolt"}, {"who": "bolt", "do": "look:june"}, {"who": "rory", "do": "shocked"}]},
+    {"text": "She grabbed one sock and started cleaning.", "shot": "close:june",
+     "actions": [{"who": "june", "do": "happy"}, {"who": "bolt", "do": "think"}, {"who": "rory", "do": "look:june"}]},
+    {"text": "The robot cleaned the whole house in ten seconds flat.", "shot": "follow:bolt",
+     "actions": [{"who": "bolt", "do": "run", "to": [-6, 0.3]}, {"who": "june", "do": "shocked"}, {"who": "rory", "do": "laugh"}]},
+    {"text": "Now Rory's robot has a brand new boss.", "shot": "wide:june,rory",
+     "actions": [{"who": "june", "do": "dance"}, {"who": "bolt", "do": "dance"}, {"who": "rory", "do": "sad"}]},
+    {"text": "Follow if you'd build one too.", "shot": "wide",
+     "actions": [{"who": "rory", "do": "wave"}, {"who": "bolt", "do": "wave"}, {"who": "june", "do": "wave"}]}
+  ]
+}

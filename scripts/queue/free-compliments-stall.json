@@ -1,0 +1,43 @@
+{
+  "id": "free-compliments-stall",
+  "style": "blocks",
+  "setting": "town",
+  "title": "She Sold Free Compliments at the Holiday Market. Then This #shorts",
+  "cover": "SELLING... FREE?",
+  "description": "A kid opens a stall that sells nothing, and the grumpy scarf seller next door has his best day ever. #animation #story #wholesome #holidays #shorts",
+  "tags": ["animation", "short story", "3d animation", "wholesome", "holiday market", "kindness", "shorts"],
+  "pin_comment": "What's the nicest thing a stranger ever told you? 💬",
+  "accent": "#e63946",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "hana": {"skin": "#f3d2b3", "shirt": "#ffbe0b", "pants": "#3d405b", "hair": "#000000", "hair_style": "long", "pos": [-5, 0]},
+    "mr_grove": {"skin": "#a1665e", "shirt": "#386641", "pants": "#3c1518", "hair": "#d9d9d9", "pos": [4, 0.3]},
+    "cass": {"skin": "#ffe0bd", "shirt": "#00b4d8", "pants": "#bc4749", "hair": "#a47148", "hair_style": "long", "pos": [7, 0.5]}
+  },
+  "scenes": [
+    {"text": "In this town, the holiday market had one empty stall.", "shot": "wide:hana,mr_grove",
+     "actions": [{"who": "hana", "do": "walk", "to": [-2, 0]}, {"who": "mr_grove", "do": "angry"}, {"who": "cass", "do": "think"}]},
+    {"text": "So Hana opened it with a sign that said: free compliments.", "shot": "close:hana",
+     "actions": [{"who": "hana", "do": "happy"}, {"who": "mr_grove", "do": "look:hana"}, {"who": "cass", "do": "look:hana"}]},
+    {"text": "Old Mr. Grove sold scarves next door, and he was not impressed.", "shot": "close:mr_grove",
+     "actions": [{"who": "mr_grove", "do": "angry"}, {"who": "hana", "do": "wave"}, {"who": "cass", "do": "think"}]},
+    {"text": "Free? You can't sell free!", "voice": "en-US-GuyNeural", "talker": "mr_grove", "shot": "two:mr_grove,hana",
+     "actions": [{"who": "mr_grove", "do": "talk"}, {"who": "hana", "do": "think"}, {"who": "cass", "do": "look:mr_grove"}]},
+    {"text": "Hana told the first shopper her laugh was the best in town.", "shot": "wide:hana,cass",
+     "actions": [{"who": "hana", "do": "point:cass"}, {"who": "cass", "do": "laugh"}, {"who": "mr_grove", "do": "look:cass"}]},
+    {"text": "The shopper was so happy, she bought three scarves from Mr. Grove.", "shot": "follow:cass",
+     "actions": [{"who": "cass", "do": "walk", "to": [2, 0.3]}, {"who": "mr_grove", "do": "shocked"}, {"who": "hana", "do": "happy"}]},
+    {"text": "Then another shopper came, and another, and another.", "shot": "high",
+     "actions": [{"who": "cass", "do": "dance"}, {"who": "hana", "do": "talk"}, {"who": "mr_grove", "do": "shocked"}]},
+    {"text": "By sunset, Mr. Grove had sold every single scarf.", "shot": "close:mr_grove",
+     "actions": [{"who": "mr_grove", "do": "happy"}, {"who": "hana", "do": "jump"}, {"who": "cass", "do": "wave"}]},
+    {"text": "He walked over, looking a little shy.", "shot": "follow:mr_grove",
+     "actions": [{"who": "mr_grove", "do": "walk", "to": [0, 0.3]}, {"who": "hana", "do": "look:mr_grove"}, {"who": "cass", "do": "happy"}]},
+    {"text": "Do I get one of those compliments?", "voice": "en-US-GuyNeural", "talker": "mr_grove", "shot": "close:mr_grove",
+     "actions": [{"who": "mr_grove", "do": "talk"}, {"who": "hana", "do": "laugh"}, {"who": "cass", "do": "look:mr_grove"}]},
+    {"text": "You have the best scarves in town!", "voice": "en-US-AnaNeural", "talker": "hana", "shot": "two:hana,mr_grove",
+     "actions": [{"who": "hana", "do": "talk"}, {"who": "mr_grove", "do": "happy"}, {"who": "cass", "do": "laugh"}]},
+    {"text": "Follow and tell us the nicest thing a stranger ever said to you.", "shot": "wide",
+     "actions": [{"who": "hana", "do": "wave"}, {"who": "mr_grove", "do": "wave"}, {"who": "cass", "do": "wave"}]}
+  ]
+}
