@@ -1,0 +1,43 @@
+{
+  "id": "balloon-backpack-homework",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Tied 100 Balloons to His Backpack to Fly to School #shorts",
+  "cover": "100 BALLOONS LATER...",
+  "description": "Ben tried to float to school with balloons. His homework had other plans. #animation #story #balloons #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "balloons", "funny", "school", "shorts"],
+  "pin_comment": "What's the wildest excuse you ever gave for missing homework? 🎈",
+  "accent": "#ff70a6",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "ben": {"skin": "#f1c27d", "shirt": "#3a86ff", "pants": "#283618", "hair": "#e9c46a", "pos": [-5, 0]},
+    "ivy": {"skin": "#c68642", "shirt": "#fb5607", "pants": "#14213d", "hair": "#3b1f0e", "hair_style": "long", "pos": [-1, 0.3]},
+    "ms_ruiz": {"skin": "#e0ac69", "shirt": "#8338ec", "pants": "#22223b", "hair": "#2d1e12", "hair_style": "long", "pos": [5, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, Ben was always late for school. So he made a plan.", "shot": "wide:ben,ivy",
+     "actions": [{"who": "ben", "do": "think"}, {"who": "ivy", "do": "look:ben"}]},
+    {"text": "He tied one hundred balloons to his backpack.", "shot": "close:ben",
+     "actions": [{"who": "ben", "do": "happy"}, {"who": "ivy", "do": "shocked"}]},
+    {"text": "I'm gonna fly there!", "voice": "en-US-AnaNeural", "talker": "ben", "shot": "two:ben,ivy",
+     "actions": [{"who": "ben", "do": "jump"}, {"who": "ivy", "do": "laugh"}]},
+    {"text": "He jumped. And jumped. His feet never left the ground.", "shot": "high",
+     "actions": [{"who": "ben", "do": "jump"}, {"who": "ivy", "do": "laugh"}]},
+    {"text": "So he took the backpack off to add more balloons.", "shot": "close:ben",
+     "actions": [{"who": "ben", "do": "think"}, {"who": "ivy", "do": "point:ben"}]},
+    {"text": "Whoosh. The backpack floated away. With his homework inside.", "shot": "wide",
+     "actions": [{"who": "ben", "do": "shocked"}, {"who": "ivy", "do": "shocked"}, {"who": "ms_ruiz", "do": "think"}]},
+    {"text": "Ben ran all the way to school, empty handed.", "shot": "follow:ben",
+     "actions": [{"who": "ben", "do": "run", "to": [3, 0.2]}, {"who": "ivy", "do": "walk", "to": [0, 0.3]}, {"who": "ms_ruiz", "do": "look:ben"}]},
+    {"text": "Balloons took my homework!", "voice": "en-US-AnaNeural", "talker": "ben", "shot": "two:ben,ms_ruiz",
+     "actions": [{"who": "ben", "do": "talk"}, {"who": "ms_ruiz", "do": "angry"}]},
+    {"text": "Ms. Ruiz did not believe a single word.", "shot": "close:ms_ruiz",
+     "actions": [{"who": "ms_ruiz", "do": "angry"}, {"who": "ben", "do": "sad"}]},
+    {"text": "Then a backpack drifted down and landed right on her desk.", "shot": "wide:ben,ms_ruiz",
+     "actions": [{"who": "ms_ruiz", "do": "shocked"}, {"who": "ben", "do": "point:ms_ruiz"}, {"who": "ivy", "do": "laugh"}]},
+    {"text": "First homework in history to arrive by air mail.", "shot": "two:ben,ms_ruiz",
+     "actions": [{"who": "ben", "do": "dance"}, {"who": "ms_ruiz", "do": "laugh"}, {"who": "ivy", "do": "happy"}]},
+    {"text": "Follow for more stories that float.", "shot": "wide",
+     "actions": [{"who": "ben", "do": "wave"}, {"who": "ivy", "do": "wave"}, {"who": "ms_ruiz", "do": "wave"}]}
+  ]
+}

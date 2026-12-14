@@ -1,0 +1,43 @@
+{
+  "id": "tiny-robot-big-battle",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Everyone Laughed at Her Tiny Robot. Then the Battle Began #shorts",
+  "cover": "THE TINIEST ROBOT WINS?",
+  "description": "The school robot battle had a giant favorite and one robot the size of a shoe. #animation #story #robots #underdog #shorts",
+  "tags": ["animation", "short story", "3d animation", "robot battle", "underdog", "wholesome", "shorts"],
+  "pin_comment": "Team giant robot or team tiny robot? 🤖",
+  "accent": "#4cc9f0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "zara": {"skin": "#8d5524", "shirt": "#ffbe0b", "pants": "#1d3557", "hair": "#1a1a1a", "hair_style": "long", "pos": [-4, 0]},
+    "kai": {"skin": "#ffe0bd", "shirt": "#e63946", "pants": "#2b2d42", "hair": "#c1440e", "pos": [3, 0.3]},
+    "mr_bell": {"skin": "#d2a679", "shirt": "#588157", "pants": "#3d405b", "hair": "#9a9a9a", "pos": [0, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, the school robot battle was the biggest day of the year.", "shot": "wide",
+     "actions": [{"who": "zara", "do": "happy"}, {"who": "kai", "do": "dance"}, {"who": "mr_bell", "do": "wave"}]},
+    {"text": "Kai showed up with a robot taller than the teacher.", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "point:zara"}, {"who": "zara", "do": "shocked"}]},
+    {"text": "Zara's robot was the size of a shoe.", "shot": "close:zara",
+     "actions": [{"who": "zara", "do": "think"}, {"who": "kai", "do": "look:zara"}]},
+    {"text": "That's not a robot, that's a toaster!", "voice": "en-US-GuyNeural", "talker": "kai", "shot": "two:kai,zara",
+     "actions": [{"who": "kai", "do": "laugh"}, {"who": "zara", "do": "sad"}]},
+    {"text": "Robots ready. Fight!", "voice": "en-US-GuyNeural", "talker": "mr_bell", "shot": "close:mr_bell",
+     "actions": [{"who": "mr_bell", "do": "point:kai"}, {"who": "kai", "do": "jump"}, {"who": "zara", "do": "look:mr_bell"}]},
+    {"text": "The giant robot stomped forward, looking everywhere for its enemy.", "shot": "follow:kai",
+     "actions": [{"who": "kai", "do": "walk", "to": [1, 0.3]}, {"who": "zara", "do": "think"}, {"who": "mr_bell", "do": "look:kai"}]},
+    {"text": "But it was too tall to see anything that small.", "shot": "high",
+     "actions": [{"who": "kai", "do": "think"}, {"who": "zara", "do": "laugh"}, {"who": "mr_bell", "do": "shocked"}]},
+    {"text": "The tiny robot just stood there. The giant tripped right over it. Boom.", "shot": "wide:kai,zara",
+     "actions": [{"who": "kai", "do": "shocked"}, {"who": "zara", "do": "jump"}, {"who": "mr_bell", "do": "shocked"}]},
+    {"text": "Kai looked at his broken robot and almost cried.", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "sad"}, {"who": "zara", "do": "look:kai"}]},
+    {"text": "Zara walked over with her toolbox. Want to build the next one together?", "shot": "follow:zara",
+     "actions": [{"who": "zara", "do": "walk", "to": [-2, 0.2]}, {"who": "kai", "do": "look:zara"}, {"who": "mr_bell", "do": "happy"}]},
+    {"text": "Next year, their robot was medium sized. And unbeatable.", "shot": "two:zara,kai",
+     "actions": [{"who": "zara", "do": "dance"}, {"who": "kai", "do": "dance"}, {"who": "mr_bell", "do": "laugh"}]},
+    {"text": "Follow if you're secretly a tiny robot too.", "shot": "wide",
+     "actions": [{"who": "zara", "do": "wave"}, {"who": "kai", "do": "wave"}, {"who": "mr_bell", "do": "wave"}]}
+  ]
+}
