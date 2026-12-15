@@ -1,0 +1,41 @@
+{
+  "id": "ugliest-sweater-wins",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Her Brother Knitted the World's Ugliest Sweater #shorts",
+  "cover": "THE UGLIEST SWEATER",
+  "description": "Ugly sweater season is here, and one homemade sweater is so bad it's legendary. A tiny animated story. #animation #story #uglysweater #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "ugly sweater", "holiday", "wholesome", "shorts"],
+  "pin_comment": "What's the ugliest sweater you've ever worn? Be honest 🧶",
+  "accent": "#06d6a0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "nora": {"skin": "#c68642", "shirt": "#ef476f", "pants": "#073b4c", "hair": "#3b1f0f", "hair_style": "long", "pos": [-3, 0]},
+    "teddy": {"skin": "#c68642", "shirt": "#ffd166", "pants": "#118ab2", "hair": "#3b1f0f", "pos": [-6, 0.4]},
+    "mr_quill": {"skin": "#ffe0bd", "shirt": "#2a9d8f", "pants": "#264653", "hair": "#8d99ae", "pos": [3, 0.3]}
+  },
+  "scenes": [
+    {"text": "In this town, the ugly sweater contest was serious business.", "shot": "wide:nora,mr_quill",
+     "actions": [{"who": "nora", "do": "walk", "to": [-1, 0]}, {"who": "mr_quill", "do": "think"}, {"who": "teddy", "do": "look:nora"}]},
+    {"text": "Nora's little brother Teddy spent a whole month knitting her one.", "shot": "two:teddy,nora",
+     "actions": [{"who": "teddy", "do": "happy"}, {"who": "nora", "do": "look:teddy"}]},
+    {"text": "It had three sleeves, a lopsided reindeer, and one very angry snowman.", "shot": "close:nora",
+     "actions": [{"who": "nora", "do": "shocked"}, {"who": "teddy", "do": "jump"}]},
+    {"text": "Do you love it?", "voice": "en-US-AnaNeural", "talker": "teddy", "shot": "close:teddy",
+     "actions": [{"who": "teddy", "do": "talk"}, {"who": "nora", "do": "think"}]},
+    {"text": "Nora wore it to the contest anyway.", "shot": "follow:nora",
+     "actions": [{"who": "nora", "do": "walk", "to": [1.5, 0]}, {"who": "teddy", "do": "walk", "to": [-2, 0.4]}, {"who": "mr_quill", "do": "look:nora"}]},
+    {"text": "The judge, Mr. Quill, took one look and froze.", "shot": "close:mr_quill",
+     "actions": [{"who": "mr_quill", "do": "shocked"}, {"who": "nora", "do": "sad"}]},
+    {"text": "Teddy thought he had ruined everything.", "shot": "close:teddy",
+     "actions": [{"who": "teddy", "do": "sad"}, {"who": "nora", "do": "look:teddy"}]},
+    {"text": "In thirty years, I've never seen anything this ugly.", "voice": "en-US-GuyNeural", "talker": "mr_quill", "shot": "two:nora,mr_quill",
+     "actions": [{"who": "mr_quill", "do": "talk"}, {"who": "nora", "do": "think"}]},
+    {"text": "First place! And the trophy goes to the knitter!", "shot": "high",
+     "actions": [{"who": "mr_quill", "do": "point:teddy"}, {"who": "teddy", "do": "jump"}, {"who": "nora", "do": "happy"}]},
+    {"text": "Now Teddy has orders for forty more sweaters.", "shot": "wide",
+     "actions": [{"who": "teddy", "do": "dance"}, {"who": "nora", "do": "laugh"}, {"who": "mr_quill", "do": "wave"}]},
+    {"text": "Want one? Follow for more tiny stories.", "shot": "two:teddy,nora",
+     "actions": [{"who": "teddy", "do": "wave"}, {"who": "nora", "do": "wave"}, {"who": "mr_quill", "do": "laugh"}]}
+  ]
+}
