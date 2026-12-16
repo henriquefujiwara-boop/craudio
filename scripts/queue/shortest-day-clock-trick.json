@@ -1,0 +1,41 @@
+{
+  "id": "shortest-day-clock-trick",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Tried to Cancel the Shortest Day of the Year #shorts",
+  "cover": "STOP THE SUNSET",
+  "description": "Luca hated how early it got dark, so he came up with a plan. His neighbor had a better one. #animation #story #wintersolstice #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "winter solstice", "shortest day", "wholesome", "shorts"],
+  "pin_comment": "What time does it get dark where you live? 🌅",
+  "accent": "#ff9f1c",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "luca": {"skin": "#d8a47f", "shirt": "#ff9f1c", "pants": "#1d3557", "hair": "#3b2416", "pos": [-5, 0]},
+    "aya": {"skin": "#f1c27d", "shirt": "#2ec4b6", "pants": "#540b0e", "hair": "#0b0b0b", "hair_style": "long", "pos": [-1, 0.4]},
+    "mrs_birch": {"skin": "#8d5524", "shirt": "#7209b7", "pants": "#3d405b", "hair": "#d9d9d9", "hair_style": "long", "pos": [5, 0.2]}
+  },
+  "scenes": [
+    {"text": "In this town, the sun went down at four, and Luca was furious about it.", "shot": "wide:luca,aya",
+     "actions": [{"who": "luca", "do": "angry"}, {"who": "aya", "do": "look:luca"}, {"who": "mrs_birch", "do": "look:luca"}]},
+    {"text": "This week is the shortest day of the whole year!", "voice": "en-US-AnaNeural", "talker": "luca", "shot": "close:luca",
+     "actions": [{"who": "luca", "do": "talk"}, {"who": "aya", "do": "laugh"}]},
+    {"text": "So he made a plan to cancel it.", "shot": "two:luca,aya",
+     "actions": [{"who": "luca", "do": "think"}, {"who": "aya", "do": "shocked"}]},
+    {"text": "He ran down the street, setting every clock back one hour.", "shot": "follow:luca",
+     "actions": [{"who": "luca", "do": "run", "to": [2, 0]}, {"who": "aya", "do": "look:luca"}, {"who": "mrs_birch", "do": "shocked"}]},
+    {"text": "That's not how the sun works!", "voice": "en-US-AriaNeural", "talker": "aya", "shot": "close:aya",
+     "actions": [{"who": "aya", "do": "point:luca"}, {"who": "luca", "do": "dance"}]},
+    {"text": "The sun set at four anyway.", "shot": "high",
+     "actions": [{"who": "luca", "do": "sad"}, {"who": "aya", "do": "laugh"}, {"who": "mrs_birch", "do": "think"}]},
+    {"text": "Then old Mrs Birch sat down beside him.", "shot": "two:luca,mrs_birch",
+     "actions": [{"who": "mrs_birch", "do": "sit"}, {"who": "luca", "do": "sad"}]},
+    {"text": "The shortest day means every day after it gets a little longer.", "voice": "en-US-JennyNeural", "talker": "mrs_birch", "shot": "close:mrs_birch",
+     "actions": [{"who": "mrs_birch", "do": "talk"}, {"who": "luca", "do": "look:mrs_birch"}]},
+    {"text": "Luca blinked. So the darkest day was actually the start of summer?", "shot": "close:luca",
+     "actions": [{"who": "luca", "do": "shocked"}, {"who": "aya", "do": "happy"}]},
+    {"text": "From then on, he threw a sunset party on it every single year.", "shot": "wide",
+     "actions": [{"who": "luca", "do": "jump"}, {"who": "aya", "do": "dance"}, {"who": "mrs_birch", "do": "happy"}]},
+    {"text": "Follow for more tiny stories, and save me a sunset.", "shot": "wide:luca,mrs_birch",
+     "actions": [{"who": "luca", "do": "wave"}, {"who": "aya", "do": "wave"}, {"who": "mrs_birch", "do": "laugh"}]}
+  ]
+}

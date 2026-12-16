@@ -1,0 +1,41 @@
+{
+  "id": "salty-cookie-contest",
+  "style": "blocks",
+  "setting": "town",
+  "title": "She Used Salt Instead of Sugar. Then the Judge Took a Bite #shorts",
+  "cover": "SALT, NOT SUGAR",
+  "description": "Ezra baked a hundred perfect cookies. Poppy baked one giant mistake. Guess who won. #animation #story #cookies #baking #shorts",
+  "tags": ["animation", "short story", "3d animation", "cookie contest", "baking", "funny", "shorts"],
+  "pin_comment": "Sweet cookies or salty snacks? Pick a side 🍪🥨",
+  "accent": "#e9c46a",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "poppy": {"skin": "#ffe0bd", "shirt": "#e76f51", "pants": "#264653", "hair": "#b5651d", "hair_style": "long", "pos": [-4, 0.2]},
+    "ezra": {"skin": "#6b4226", "shirt": "#ffffff", "pants": "#4a4e69", "hair": "#1a1a1a", "pos": [4, 0.2]},
+    "mr_dunn": {"skin": "#e8b98a", "shirt": "#2a9d8f", "pants": "#3c1518", "hair": "#8d99ae", "pos": [0, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, the holiday cookie contest was serious business.", "shot": "wide:poppy,ezra",
+     "actions": [{"who": "poppy", "do": "happy"}, {"who": "ezra", "do": "angry"}, {"who": "mr_dunn", "do": "think"}]},
+    {"text": "Ezra baked one hundred perfect cookies.", "shot": "close:ezra",
+     "actions": [{"who": "ezra", "do": "dance"}, {"who": "poppy", "do": "look:ezra"}]},
+    {"text": "Poppy baked just one. A giant one.", "shot": "close:poppy",
+     "actions": [{"who": "poppy", "do": "jump"}, {"who": "ezra", "do": "laugh"}]},
+    {"text": "Judge Dunn tried Ezra's first. Perfect, of course.", "shot": "two:mr_dunn,ezra",
+     "actions": [{"who": "mr_dunn", "do": "happy"}, {"who": "ezra", "do": "happy"}, {"who": "poppy", "do": "look:mr_dunn"}]},
+    {"text": "Then he bit into Poppy's, and froze.", "shot": "close:mr_dunn",
+     "actions": [{"who": "mr_dunn", "do": "shocked"}, {"who": "poppy", "do": "shocked"}]},
+    {"text": "She had used salt instead of sugar. A whole cup.", "shot": "high",
+     "actions": [{"who": "poppy", "do": "sad"}, {"who": "ezra", "do": "laugh"}, {"who": "mr_dunn", "do": "think"}]},
+    {"text": "Ha! She's out!", "voice": "en-US-AnaNeural", "talker": "ezra", "shot": "two:ezra,poppy",
+     "actions": [{"who": "ezra", "do": "point:poppy"}, {"who": "poppy", "do": "sad"}]},
+    {"text": "But the judge took another bite, then another.", "shot": "close:mr_dunn",
+     "actions": [{"who": "mr_dunn", "do": "happy"}, {"who": "ezra", "do": "shocked"}]},
+    {"text": "I've eaten three hundred sweet cookies today. This is the best thing I've tasted!", "voice": "en-US-GuyNeural", "talker": "mr_dunn", "shot": "two:mr_dunn,poppy",
+     "actions": [{"who": "mr_dunn", "do": "talk"}, {"who": "poppy", "do": "jump"}]},
+    {"text": "Poppy won a brand new prize: Best Accident.", "shot": "wide",
+     "actions": [{"who": "poppy", "do": "dance"}, {"who": "mr_dunn", "do": "laugh"}, {"who": "ezra", "do": "angry"}]},
+    {"text": "Follow for more tiny stories, and check your jars twice.", "shot": "wide:poppy,ezra",
+     "actions": [{"who": "poppy", "do": "wave"}, {"who": "ezra", "do": "laugh"}, {"who": "mr_dunn", "do": "wave"}]}
+  ]
+}
