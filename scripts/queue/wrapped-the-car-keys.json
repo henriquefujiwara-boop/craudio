@@ -1,0 +1,41 @@
+{
+  "id": "wrapped-the-car-keys",
+  "style": "blocks",
+  "setting": "night",
+  "title": "He Was Told to Wrap the Gifts. He Wrapped EVERYTHING #shorts",
+  "cover": "HE WRAPPED IT ALL",
+  "description": "Dad asked for help with the presents. Nobody expected the remote, the dog bed and the car keys. #animation #story #giftwrapping #christmas #shorts",
+  "tags": ["animation", "short story", "3d animation", "gift wrapping", "christmas", "funny", "family"],
+  "pin_comment": "What's the weirdest thing you've ever found wrapped? 🎁",
+  "accent": "#2ec4b6",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "finn": {"skin": "#f1c27d", "shirt": "#ff9f1c", "pants": "#3c096c", "hair": "#a44a3f", "pos": [-4, 0]},
+    "dad_ray": {"skin": "#6f4e37", "shirt": "#118ab2", "pants": "#222222", "hair": "#0d0d0d", "pos": [1, 0.3]},
+    "mila": {"skin": "#ffdbac", "shirt": "#ff70a6", "pants": "#014f86", "hair": "#111111", "hair_style": "long", "pos": [5, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, Dad gave Finn one job: wrap the presents.", "shot": "two:finn,dad_ray",
+     "actions": [{"who": "dad_ray", "do": "point:finn"}, {"who": "finn", "do": "happy"}, {"who": "mila", "do": "look:finn"}]},
+    {"text": "Finn took it very, very seriously.", "shot": "close:finn",
+     "actions": [{"who": "finn", "do": "dance"}, {"who": "dad_ray", "do": "think"}]},
+    {"text": "By dinner, the remote was wrapped. So was the dog bed.", "shot": "wide",
+     "actions": [{"who": "mila", "do": "shocked"}, {"who": "finn", "do": "happy"}, {"who": "dad_ray", "do": "look:finn"}]},
+    {"text": "Finn, where is the cereal?", "voice": "en-US-JennyNeural", "talker": "mila", "shot": "close:mila",
+     "actions": [{"who": "mila", "do": "angry"}, {"who": "finn", "do": "laugh"}]},
+    {"text": "Wrapped. With a bow.", "shot": "two:finn,mila",
+     "actions": [{"who": "finn", "do": "jump"}, {"who": "mila", "do": "sad"}]},
+    {"text": "Then Dad needed to drive to the store.", "shot": "follow:dad_ray",
+     "actions": [{"who": "dad_ray", "do": "walk", "to": [-1, 0.2]}, {"who": "finn", "do": "look:dad_ray"}, {"who": "mila", "do": "think"}]},
+    {"text": "His car keys were gone.", "shot": "close:dad_ray",
+     "actions": [{"who": "dad_ray", "do": "shocked"}, {"who": "finn", "do": "think"}]},
+    {"text": "Under the tree sat forty tiny boxes, all exactly the same.", "shot": "high",
+     "actions": [{"who": "dad_ray", "do": "sad"}, {"who": "finn", "do": "point:dad_ray"}, {"who": "mila", "do": "laugh"}]},
+    {"text": "Merry Christmas, Dad! Good luck!", "voice": "en-US-AnaNeural", "talker": "finn", "shot": "close:finn",
+     "actions": [{"who": "finn", "do": "laugh"}, {"who": "dad_ray", "do": "angry"}]},
+    {"text": "The keys were in box thirty nine.", "shot": "two:dad_ray,mila",
+     "actions": [{"who": "dad_ray", "do": "jump"}, {"who": "mila", "do": "laugh"}, {"who": "finn", "do": "happy"}]},
+    {"text": "Follow for more stories, and maybe hide your keys.", "shot": "wide",
+     "actions": [{"who": "finn", "do": "wave"}, {"who": "dad_ray", "do": "laugh"}, {"who": "mila", "do": "wave"}]}
+  ]
+}

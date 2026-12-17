@@ -1,0 +1,41 @@
+{
+  "id": "gingerbread-house-giant",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Her Gingerbread House Collapsed. Then She Had an Idea #shorts",
+  "cover": "IT FELL APART",
+  "description": "The street's gingerbread contest, one house that would not stand up, and a very clever sign. #animation #story #gingerbread #holidays #shorts",
+  "tags": ["animation", "short story", "3d animation", "gingerbread house", "holiday baking", "funny", "shorts"],
+  "pin_comment": "Be honest: has your gingerbread house ever survived? 🍪",
+  "accent": "#f4a261",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "ruby": {"skin": "#e0ac69", "shirt": "#e63946", "pants": "#1d3557", "hair": "#3b1f0f", "hair_style": "long", "pos": [-3, 0]},
+    "wes": {"skin": "#ffe0bd", "shirt": "#80b918", "pants": "#463f3a", "hair": "#e09f3e", "pos": [3, 0.3]},
+    "mrs_okafor": {"skin": "#8d5524", "shirt": "#7209b7", "pants": "#2b2d42", "hair": "#d9d9d9", "hair_style": "long", "pos": [7, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, the gingerbread house contest was a very serious thing.", "shot": "wide",
+     "actions": [{"who": "ruby", "do": "happy"}, {"who": "wes", "do": "dance"}, {"who": "mrs_okafor", "do": "wave"}]},
+    {"text": "Ruby spent all week on hers. It fell over every single night.", "shot": "close:ruby",
+     "actions": [{"who": "ruby", "do": "sad"}, {"who": "wes", "do": "look:ruby"}]},
+    {"text": "Her neighbor Wes had a perfect candy castle with a moat.", "shot": "two:ruby,wes",
+     "actions": [{"who": "wes", "do": "laugh"}, {"who": "ruby", "do": "angry"}]},
+    {"text": "Mine looks like a snack that lost a fight!", "voice": "en-US-AnaNeural", "talker": "ruby", "shot": "close:ruby",
+     "actions": [{"who": "ruby", "do": "shocked"}, {"who": "wes", "do": "laugh"}]},
+    {"text": "On contest morning, the walls cracked one last time.", "shot": "high",
+     "actions": [{"who": "ruby", "do": "sad"}, {"who": "wes", "do": "shocked"}, {"who": "mrs_okafor", "do": "think"}]},
+    {"text": "Ruby stared at the crumbs. Then she grabbed a pen.", "shot": "close:ruby",
+     "actions": [{"who": "ruby", "do": "think"}, {"who": "wes", "do": "look:ruby"}]},
+    {"text": "She ran to the judge's table with a tiny sign.", "shot": "follow:ruby",
+     "actions": [{"who": "ruby", "do": "run", "to": [5, 0.4]}, {"who": "mrs_okafor", "do": "look:ruby"}, {"who": "wes", "do": "think"}]},
+    {"text": "It said: this house survived a giant attack.", "shot": "two:ruby,mrs_okafor",
+     "actions": [{"who": "ruby", "do": "point:mrs_okafor"}, {"who": "mrs_okafor", "do": "shocked"}]},
+    {"text": "Judge Okafor laughed so hard she gave Ruby a brand new prize.", "shot": "close:mrs_okafor",
+     "actions": [{"who": "mrs_okafor", "do": "laugh"}, {"who": "ruby", "do": "jump"}]},
+    {"text": "Best story. Wes still wants a rematch.", "shot": "wide:ruby,wes",
+     "actions": [{"who": "ruby", "do": "dance"}, {"who": "wes", "do": "angry"}, {"who": "mrs_okafor", "do": "happy"}]},
+    {"text": "Follow if your baking also needs a good excuse.", "shot": "wide",
+     "actions": [{"who": "ruby", "do": "wave"}, {"who": "wes", "do": "wave"}, {"who": "mrs_okafor", "do": "laugh"}]}
+  ]
+}
