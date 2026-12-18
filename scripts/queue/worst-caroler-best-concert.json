@@ -1,0 +1,43 @@
+{
+  "id": "worst-caroler-best-concert",
+  "style": "blocks",
+  "setting": "night",
+  "title": "She Got Kicked Off the Caroling Team. Then the Dogs Joined In #shorts",
+  "cover": "TOO LOUD TO CAROL",
+  "description": "Juno's singing could crack a window, so she went caroling alone. The neighborhood dogs had other plans. #animation #story #caroling #christmas #shorts",
+  "tags": ["animation", "short story", "3d animation", "christmas caroling", "dogs", "funny", "wholesome"],
+  "pin_comment": "Be honest: are you a Juno or a Rafa when it comes to singing? 🎤",
+  "accent": "#ff595e",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "juno": {"skin": "#ffd7b5", "shirt": "#8ac926", "pants": "#6a040f", "hair": "#e85d04", "hair_style": "long", "pos": [-5, 0]},
+    "rafa": {"skin": "#a0662f", "shirt": "#1982c4", "pants": "#2b2d42", "hair": "#0b0b0b", "pos": [-2, 0.3]},
+    "mrs_tilly": {"skin": "#f3d2b3", "shirt": "#b5179e", "pants": "#3c3c3c", "hair": "#bfbfbf", "hair_style": "long", "pos": [6, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, Juno got kicked off the caroling team.", "shot": "wide:juno,rafa",
+     "actions": [{"who": "juno", "do": "sad"}, {"who": "rafa", "do": "look:juno"}, {"who": "mrs_tilly", "do": "think"}]},
+    {"text": "Her singing could crack a window.", "shot": "close:juno",
+     "actions": [{"who": "juno", "do": "talk"}, {"who": "rafa", "do": "shocked"}]},
+    {"text": "So she went caroling alone.", "shot": "follow:juno",
+     "actions": [{"who": "juno", "do": "walk", "to": [3, 0.2]}, {"who": "rafa", "do": "look:juno"}, {"who": "mrs_tilly", "do": "look:juno"}]},
+    {"text": "Deck the halls!", "voice": "en-US-AnaNeural", "talker": "juno", "shot": "close:juno",
+     "actions": [{"who": "juno", "do": "dance"}, {"who": "mrs_tilly", "do": "shocked"}]},
+    {"text": "Every door on the street slammed shut.", "shot": "high",
+     "actions": [{"who": "mrs_tilly", "do": "angry"}, {"who": "juno", "do": "sad"}, {"who": "rafa", "do": "sad"}]},
+    {"text": "Then, from every yard, the dogs started howling along.", "shot": "wide",
+     "actions": [{"who": "juno", "do": "shocked"}, {"who": "rafa", "do": "shocked"}, {"who": "mrs_tilly", "do": "look:juno"}]},
+    {"text": "Big dogs, tiny dogs, even Mrs. Tilly's grumpy old poodle.", "shot": "two:mrs_tilly,juno",
+     "actions": [{"who": "mrs_tilly", "do": "laugh"}, {"who": "juno", "do": "happy"}, {"who": "rafa", "do": "think"}]},
+    {"text": "They're singing with you!", "voice": "en-US-JennyNeural", "talker": "mrs_tilly", "shot": "close:mrs_tilly",
+     "actions": [{"who": "mrs_tilly", "do": "happy"}, {"who": "juno", "do": "jump"}]},
+    {"text": "Rafa ran over to join the strangest choir in town.", "shot": "follow:rafa",
+     "actions": [{"who": "rafa", "do": "run", "to": [0, 0.3]}, {"who": "juno", "do": "wave"}, {"who": "mrs_tilly", "do": "dance"}]},
+    {"text": "Next year, the caroling team begged her to come back.", "shot": "two:juno,rafa",
+     "actions": [{"who": "rafa", "do": "point:juno"}, {"who": "juno", "do": "think"}, {"who": "mrs_tilly", "do": "look:juno"}]},
+    {"text": "Sorry, I already have a band.", "voice": "en-US-AnaNeural", "talker": "juno", "shot": "close:juno",
+     "actions": [{"who": "juno", "do": "laugh"}, {"who": "rafa", "do": "laugh"}]},
+    {"text": "Follow for more stories, and sing like nobody's listening.", "shot": "wide",
+     "actions": [{"who": "juno", "do": "wave"}, {"who": "rafa", "do": "wave"}, {"who": "mrs_tilly", "do": "wave"}]}
+  ]
+}

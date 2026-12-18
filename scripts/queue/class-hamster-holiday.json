@@ -1,0 +1,41 @@
+{
+  "id": "class-hamster-holiday",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Took the Class Hamster Home for Break. It Vanished #shorts",
+  "cover": "THE HAMSTER IS GONE",
+  "description": "Arlo promised to guard the class hamster all winter break. Day one, the cage was empty. #animation #story #winterbreak #hamster #shorts",
+  "tags": ["animation", "short story", "3d animation", "winter break", "hamster", "funny", "family"],
+  "pin_comment": "Did you ever take the class pet home? What happened? 🐹",
+  "accent": "#f4a261",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "arlo": {"skin": "#e0ac69", "shirt": "#2a9d8f", "pants": "#264653", "hair": "#3b2414", "pos": [-3, 0]},
+    "wren": {"skin": "#fde2c4", "shirt": "#e76f51", "pants": "#1d3557", "hair": "#c9a227", "hair_style": "long", "pos": [0, 0.3]},
+    "pops_eli": {"skin": "#8d5524", "shirt": "#6a4c93", "pants": "#3d405b", "hair": "#d9d9d9", "pos": [4, 0.6]}
+  },
+  "scenes": [
+    {"text": "In this town, one lucky kid takes the class hamster home for winter break.", "shot": "wide:arlo,wren",
+     "actions": [{"who": "arlo", "do": "jump"}, {"who": "wren", "do": "look:arlo"}, {"who": "pops_eli", "do": "wave"}]},
+    {"text": "This year it was Arlo, and he swore to guard Nugget with his life.", "shot": "close:arlo",
+     "actions": [{"who": "arlo", "do": "happy"}, {"who": "wren", "do": "laugh"}]},
+    {"text": "Day one, the cage was empty.", "shot": "two:arlo,wren",
+     "actions": [{"who": "arlo", "do": "shocked"}, {"who": "wren", "do": "shocked"}, {"who": "pops_eli", "do": "think"}]},
+    {"text": "Nugget is gone!", "voice": "en-US-AnaNeural", "talker": "arlo", "shot": "close:arlo",
+     "actions": [{"who": "arlo", "do": "sad"}, {"who": "wren", "do": "think"}]},
+    {"text": "They searched the whole street.", "shot": "follow:arlo",
+     "actions": [{"who": "arlo", "do": "run", "to": [-7, 0.2]}, {"who": "wren", "do": "walk", "to": [-1, 0.3]}, {"who": "pops_eli", "do": "look:arlo"}]},
+    {"text": "Under the cars. Behind the trash cans. Nothing.", "shot": "high",
+     "actions": [{"who": "arlo", "do": "walk", "to": [2, 0]}, {"who": "wren", "do": "sad"}, {"who": "pops_eli", "do": "think"}]},
+    {"text": "Then Grandpa Eli put on his slippers, and froze.", "shot": "close:pops_eli",
+     "actions": [{"who": "pops_eli", "do": "shocked"}, {"who": "arlo", "do": "look:pops_eli"}, {"who": "wren", "do": "look:pops_eli"}]},
+    {"text": "Something in here is wiggling.", "voice": "en-US-GuyNeural", "talker": "pops_eli", "shot": "two:pops_eli,arlo",
+     "actions": [{"who": "pops_eli", "do": "talk"}, {"who": "arlo", "do": "point:pops_eli"}, {"who": "wren", "do": "shocked"}]},
+    {"text": "Nugget had built a cozy nest inside Grandpa's slipper.", "shot": "wide",
+     "actions": [{"who": "arlo", "do": "laugh"}, {"who": "wren", "do": "laugh"}, {"who": "pops_eli", "do": "laugh"}]},
+    {"text": "Now Grandpa has a tiny roommate for the whole winter.", "shot": "two:pops_eli,wren",
+     "actions": [{"who": "pops_eli", "do": "happy"}, {"who": "wren", "do": "dance"}, {"who": "arlo", "do": "happy"}]},
+    {"text": "Follow for more stories, and check your slippers.", "shot": "wide",
+     "actions": [{"who": "arlo", "do": "wave"}, {"who": "wren", "do": "wave"}, {"who": "pops_eli", "do": "wave"}]}
+  ]
+}
