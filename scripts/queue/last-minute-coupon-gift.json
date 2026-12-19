@@ -1,0 +1,39 @@
+{
+  "id": "last-minute-coupon-gift",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Forgot Grandma's Gift. So He Made Her Coupons #shorts",
+  "cover": "HE FORGOT THE GIFT",
+  "description": "One day before the holidays, one forgetful kid, and one very clever grandma. A tiny animated story. #animation #story #lastminutegifts #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "last minute gifts", "grandma", "holiday", "wholesome", "shorts"],
+  "pin_comment": "What's the best last-minute gift you ever gave? 🎁",
+  "accent": "#f77f00",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "milo": {"skin": "#f1c27d", "shirt": "#2ec4b6", "pants": "#1d3557", "hair": "#d4a017", "pos": [-4, 0]},
+    "gran_ida": {"skin": "#e0ac69", "shirt": "#9b5de5", "pants": "#3d405b", "hair": "#e5e5e5", "hair_style": "long", "pos": [4, 0.3]},
+    "pia": {"skin": "#8d5524", "shirt": "#fee440", "pants": "#6a4c93", "hair": "#1b1b1b", "hair_style": "long", "pos": [-7, 0.5]}
+  },
+  "scenes": [
+    {"text": "In this town, Milo forgot to buy Grandma Ida a gift.", "shot": "wide:milo,gran_ida",
+     "actions": [{"who": "milo", "do": "shocked"}, {"who": "gran_ida", "do": "wave"}, {"who": "pia", "do": "look:milo"}]},
+    {"text": "The stores were closed, and his piggy bank was empty.", "shot": "close:milo",
+     "actions": [{"who": "milo", "do": "sad"}, {"who": "pia", "do": "think"}]},
+    {"text": "Just make her coupons!", "voice": "en-US-AnaNeural", "talker": "pia", "shot": "two:pia,milo",
+     "actions": [{"who": "pia", "do": "talk"}, {"who": "milo", "do": "look:pia"}]},
+    {"text": "So Milo wrote ten coupons: one free hug, one clean room, one dishes night.", "shot": "close:milo",
+     "actions": [{"who": "milo", "do": "think"}, {"who": "pia", "do": "happy"}]},
+    {"text": "He ran them over to Grandma's house.", "shot": "follow:milo",
+     "actions": [{"who": "milo", "do": "run", "to": [2, 0]}, {"who": "pia", "do": "walk", "to": [-3, 0.5]}, {"who": "gran_ida", "do": "look:milo"}]},
+    {"text": "Grandma read every single one, very slowly.", "shot": "close:gran_ida",
+     "actions": [{"who": "gran_ida", "do": "think"}, {"who": "milo", "do": "look:gran_ida"}]},
+    {"text": "I'd like to use all ten. Right now.", "voice": "en-US-JennyNeural", "talker": "gran_ida", "shot": "two:milo,gran_ida",
+     "actions": [{"who": "gran_ida", "do": "talk"}, {"who": "milo", "do": "shocked"}]},
+    {"text": "Milo spent the whole holiday doing dishes.", "shot": "high",
+     "actions": [{"who": "milo", "do": "sad"}, {"who": "gran_ida", "do": "laugh"}, {"who": "pia", "do": "laugh"}]},
+    {"text": "But she saved the hug coupon for last, and it was the longest hug ever.", "shot": "two:gran_ida,milo",
+     "actions": [{"who": "gran_ida", "do": "happy"}, {"who": "milo", "do": "happy"}]},
+    {"text": "Next year he's buying socks. Follow for more tiny stories.", "shot": "wide",
+     "actions": [{"who": "milo", "do": "wave"}, {"who": "gran_ida", "do": "dance"}, {"who": "pia", "do": "wave"}]}
+  ]
+}

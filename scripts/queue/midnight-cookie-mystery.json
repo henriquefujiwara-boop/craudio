@@ -1,0 +1,39 @@
+{
+  "id": "midnight-cookie-mystery",
+  "style": "blocks",
+  "setting": "night",
+  "title": "Cookies Kept Vanishing Every Night. Then They Saw Who #shorts",
+  "cover": "WHO STOLE THE COOKIES?",
+  "description": "Every night the holiday cookies disappeared, so two kids set up a stakeout. The culprit was not who they expected. #animation #story #mystery #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "cookies", "mystery", "funny", "shorts"],
+  "pin_comment": "Who's the secret cookie thief in your house? 🍪",
+  "accent": "#4cc9f0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "suki": {"skin": "#ffdbac", "shirt": "#e63946", "pants": "#14213d", "hair": "#2b2b2b", "hair_style": "long", "pos": [-3, 0.2]},
+    "dev": {"skin": "#a0522d", "shirt": "#80ed99", "pants": "#22577a", "hair": "#0b0b0b", "pos": [-6, 0.4]},
+    "uncle_bo": {"skin": "#c68642", "shirt": "#f4a261", "pants": "#264653", "hair": "#6c757d", "pos": [5, 0]}
+  },
+  "scenes": [
+    {"text": "In this town, the holiday cookies vanished every single night.", "shot": "wide:suki,dev",
+     "actions": [{"who": "suki", "do": "shocked"}, {"who": "dev", "do": "angry"}, {"who": "uncle_bo", "do": "think"}]},
+    {"text": "Tonight, we catch the thief.", "voice": "en-US-AnaNeural", "talker": "suki", "shot": "two:suki,dev",
+     "actions": [{"who": "suki", "do": "talk"}, {"who": "dev", "do": "look:suki"}]},
+    {"text": "Suki and her cousin Dev hid outside with a flashlight and zero patience.", "shot": "high",
+     "actions": [{"who": "suki", "do": "sit"}, {"who": "dev", "do": "sit"}, {"who": "uncle_bo", "do": "look:suki"}]},
+    {"text": "At midnight, someone came creeping down the street.", "shot": "follow:uncle_bo",
+     "actions": [{"who": "uncle_bo", "do": "walk", "to": [1, 0]}, {"who": "suki", "do": "look:uncle_bo"}, {"who": "dev", "do": "shocked"}]},
+    {"text": "It was Uncle Bo, in pajamas, with his eyes closed.", "shot": "close:uncle_bo",
+     "actions": [{"who": "uncle_bo", "do": "think"}, {"who": "suki", "do": "shocked"}]},
+    {"text": "He's sleepwalking!", "voice": "en-US-AnaNeural", "talker": "dev", "shot": "close:dev",
+     "actions": [{"who": "dev", "do": "point:uncle_bo"}, {"who": "suki", "do": "look:dev"}]},
+    {"text": "Fast asleep, he grabbed three cookies and did a happy little dance.", "shot": "two:suki,uncle_bo",
+     "actions": [{"who": "uncle_bo", "do": "dance"}, {"who": "suki", "do": "laugh"}]},
+    {"text": "The next morning, Uncle Bo blamed the neighbor's cat.", "shot": "close:uncle_bo",
+     "actions": [{"who": "uncle_bo", "do": "talk"}, {"who": "dev", "do": "laugh"}]},
+    {"text": "So the kids showed him the video.", "shot": "wide",
+     "actions": [{"who": "suki", "do": "point:uncle_bo"}, {"who": "dev", "do": "jump"}, {"who": "uncle_bo", "do": "shocked"}]},
+    {"text": "Now he bakes the cookies himself. Follow for more tiny stories.", "shot": "wide:suki,uncle_bo",
+     "actions": [{"who": "uncle_bo", "do": "happy"}, {"who": "suki", "do": "wave"}, {"who": "dev", "do": "wave"}]}
+  ]
+}
