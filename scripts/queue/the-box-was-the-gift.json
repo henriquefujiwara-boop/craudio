@@ -1,0 +1,39 @@
+{
+  "id": "the-box-was-the-gift",
+  "style": "blocks",
+  "setting": "town",
+  "title": "He Waited All Week for a Package. His Brother Stole the Box #shorts",
+  "cover": "THE BOX WON",
+  "description": "Ari waited all week for one holiday package, but his little brother only cared about the giant box. #animation #story #funny #holidays #shorts",
+  "tags": ["animation", "short story", "3d animation", "holidays", "funny", "siblings", "shorts"],
+  "pin_comment": "Be honest: was the box ever more fun than the gift? 📦",
+  "accent": "#f77f00",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "ari": {"skin": "#e0ac69", "shirt": "#3a86ff", "pants": "#1b263b", "hair": "#3d2b1f", "pos": [-2, 0]},
+    "pip": {"skin": "#e0ac69", "shirt": "#ffbe0b", "pants": "#6a4c93", "hair": "#3d2b1f", "pos": [-5, 0.4]},
+    "rosa": {"skin": "#8d5524", "shirt": "#2a9d8f", "pants": "#3d405b", "hair": "#1a1a1a", "hair_style": "long", "pos": [6, 0.2]}
+  },
+  "scenes": [
+    {"text": "In this town, Ari waited all week for one package.", "shot": "wide:ari,pip",
+     "actions": [{"who": "ari", "do": "sit"}, {"who": "pip", "do": "look:ari"}, {"who": "rosa", "do": "think"}]},
+    {"text": "Every morning he sat on the porch and stared down the street.", "shot": "close:ari",
+     "actions": [{"who": "ari", "do": "think"}, {"who": "pip", "do": "sit"}]},
+    {"text": "Then the delivery lady finally came.", "shot": "follow:rosa",
+     "actions": [{"who": "rosa", "do": "walk", "to": [1, 0.2]}, {"who": "ari", "do": "look:rosa"}, {"who": "pip", "do": "jump"}]},
+    {"text": "Big one for you!", "voice": "en-US-JennyNeural", "talker": "rosa", "shot": "two:rosa,ari",
+     "actions": [{"who": "rosa", "do": "talk"}, {"who": "ari", "do": "shocked"}, {"who": "pip", "do": "happy"}]},
+    {"text": "The box was huge. Ari ripped it open in two seconds.", "shot": "high",
+     "actions": [{"who": "ari", "do": "jump"}, {"who": "pip", "do": "dance"}, {"who": "rosa", "do": "laugh"}]},
+    {"text": "Inside was one tiny pair of headphones.", "shot": "close:ari",
+     "actions": [{"who": "ari", "do": "sad"}, {"who": "pip", "do": "look:ari"}]},
+    {"text": "But his little brother Pip saw something way better.", "shot": "close:pip",
+     "actions": [{"who": "pip", "do": "point:ari"}, {"who": "ari", "do": "look:pip"}]},
+    {"text": "It's a spaceship!", "voice": "en-US-AnaNeural", "talker": "pip", "shot": "two:pip,ari",
+     "actions": [{"who": "pip", "do": "jump"}, {"who": "ari", "do": "laugh"}]},
+    {"text": "By lunch, the box was a rocket, a castle, and a very bad submarine.", "shot": "wide:ari,pip",
+     "actions": [{"who": "pip", "do": "run", "to": [-6, 0.4]}, {"who": "ari", "do": "dance"}, {"who": "rosa", "do": "wave"}]},
+    {"text": "The headphones? Still in the bag. Follow for more tiny stories.", "shot": "wide",
+     "actions": [{"who": "ari", "do": "wave"}, {"who": "pip", "do": "happy"}, {"who": "rosa", "do": "wave"}]}
+  ]
+}

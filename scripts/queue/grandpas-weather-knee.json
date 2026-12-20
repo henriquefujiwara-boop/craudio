@@ -1,0 +1,39 @@
+{
+  "id": "grandpas-weather-knee",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Grandpa's Knee vs the Weather App. Guess Who Won #shorts",
+  "cover": "KNEE VS APP",
+  "description": "The app said sunny, Grandpa's knee said snow. On the first day of winter, the whole street found out who was right. #animation #story #winter #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "winter", "grandpa", "funny", "shorts"],
+  "pin_comment": "Does someone in your family predict the weather better than the app? ❄️",
+  "accent": "#90e0ef",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "grandpa_oz": {"skin": "#f1c27d", "shirt": "#9d0208", "pants": "#495057", "hair": "#e9ecef", "pos": [1, 0]},
+    "tess": {"skin": "#c68642", "shirt": "#7209b7", "pants": "#03045e", "hair": "#2d1e12", "hair_style": "long", "pos": [-3, 0.3]},
+    "kip": {"skin": "#ffdbac", "shirt": "#06d6a0", "pants": "#3c096c", "hair": "#d4a373", "pos": [5, 0.5]}
+  },
+  "scenes": [
+    {"text": "In this town, Grandpa Oz says his knee can predict the weather.", "shot": "wide:grandpa_oz,tess",
+     "actions": [{"who": "grandpa_oz", "do": "point:tess"}, {"who": "tess", "do": "laugh"}, {"who": "kip", "do": "look:grandpa_oz"}]},
+    {"text": "Tomorrow is the first day of winter, and his knee says snow.", "shot": "close:grandpa_oz",
+     "actions": [{"who": "grandpa_oz", "do": "think"}, {"who": "tess", "do": "look:grandpa_oz"}]},
+    {"text": "The app says zero percent, Grandpa.", "voice": "en-US-AriaNeural", "talker": "tess", "shot": "two:tess,grandpa_oz",
+     "actions": [{"who": "tess", "do": "talk"}, {"who": "grandpa_oz", "do": "angry"}]},
+    {"text": "Her neighbor Kip agreed and made a bet: loser shovels the whole street.", "shot": "follow:kip",
+     "actions": [{"who": "kip", "do": "walk", "to": [3, 0.5]}, {"who": "tess", "do": "happy"}, {"who": "grandpa_oz", "do": "look:kip"}]},
+    {"text": "Deal. Bring a big shovel.", "voice": "en-US-GuyNeural", "talker": "grandpa_oz", "shot": "two:grandpa_oz,kip",
+     "actions": [{"who": "grandpa_oz", "do": "talk"}, {"who": "kip", "do": "laugh"}]},
+    {"text": "That night, Grandpa sat on the porch, rubbing his knee and smiling.", "shot": "high",
+     "actions": [{"who": "grandpa_oz", "do": "sit"}, {"who": "tess", "do": "think"}, {"who": "kip", "do": "think"}]},
+    {"text": "The next morning, the whole street was buried in snow.", "shot": "wide",
+     "actions": [{"who": "tess", "do": "shocked"}, {"who": "kip", "do": "shocked"}, {"who": "grandpa_oz", "do": "dance"}]},
+    {"text": "Kip shoveled until lunch while Grandpa supervised.", "shot": "close:kip",
+     "actions": [{"who": "kip", "do": "sad"}, {"who": "grandpa_oz", "do": "point:kip"}]},
+    {"text": "Then Tess checked the app again. It finally said snow.", "shot": "close:tess",
+     "actions": [{"who": "tess", "do": "laugh"}, {"who": "grandpa_oz", "do": "happy"}]},
+    {"text": "Knee one, app zero. Follow for more tiny stories.", "shot": "wide:tess,kip",
+     "actions": [{"who": "grandpa_oz", "do": "jump"}, {"who": "tess", "do": "wave"}, {"who": "kip", "do": "wave"}]}
+  ]
+}
