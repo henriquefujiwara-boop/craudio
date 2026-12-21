@@ -1,0 +1,41 @@
+{
+  "id": "winter-break-bus-stop",
+  "style": "blocks",
+  "setting": "night",
+  "title": "He Ran to the Bus Stop at 6 AM. Then His Sister Ran Out #shorts",
+  "cover": "WHERE IS THE BUS?",
+  "description": "Theo never missed the school bus. This morning, the bus never came. #animation #story #winterbreak #funny #shorts",
+  "tags": ["animation", "short story", "3d animation", "winter break", "school", "funny", "shorts"],
+  "pin_comment": "Did you ever get ready for school on a day off? 😅",
+  "accent": "#4cc9f0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "theo": {"skin": "#f1c27d", "shirt": "#f77f00", "pants": "#003049", "hair": "#6f4e37", "pos": [-4, 0]},
+    "juno": {"skin": "#f1c27d", "shirt": "#cdb4db", "pants": "#ffafcc", "hair": "#6f4e37", "hair_style": "long", "pos": [-7, 0.4]},
+    "mr_pell": {"skin": "#8d5524", "shirt": "#2a9d8f", "pants": "#264653", "hair": "#3d3d3d", "pos": [5, 0.2]}
+  },
+  "scenes": [
+    {"text": "In this town, Theo had never missed the school bus, not even once.", "shot": "wide:theo,juno",
+     "actions": [{"who": "theo", "do": "happy"}, {"who": "juno", "do": "sit"}, {"who": "mr_pell", "do": "walk", "to": [4, 0.2]}]},
+    {"text": "So at six in the morning, he sprinted to the bus stop in the dark.", "shot": "follow:theo",
+     "actions": [{"who": "theo", "do": "run", "to": [1, 0]}, {"who": "juno", "do": "sit"}, {"who": "mr_pell", "do": "look:theo"}]},
+    {"text": "Theo waited, and waited, and waited.", "shot": "high",
+     "actions": [{"who": "theo", "do": "think"}, {"who": "juno", "do": "sit"}, {"who": "mr_pell", "do": "look:theo"}]},
+    {"text": "No bus. No kids. Just Mr Pell out for his morning jog.", "shot": "two:theo,mr_pell",
+     "actions": [{"who": "theo", "do": "shocked"}, {"who": "mr_pell", "do": "wave"}]},
+    {"text": "Big day at school, Theo?", "voice": "en-US-GuyNeural", "talker": "mr_pell", "shot": "close:mr_pell",
+     "actions": [{"who": "mr_pell", "do": "talk"}, {"who": "theo", "do": "happy"}]},
+    {"text": "The biggest! I can't be late!", "voice": "en-US-AnaNeural", "talker": "theo", "shot": "close:theo",
+     "actions": [{"who": "theo", "do": "jump"}, {"who": "mr_pell", "do": "laugh"}]},
+    {"text": "Then his sister Juno came running out in her pajamas.", "shot": "follow:juno",
+     "actions": [{"who": "juno", "do": "run", "to": [-1, 0.4]}, {"who": "theo", "do": "look:juno"}, {"who": "mr_pell", "do": "look:juno"}]},
+    {"text": "Theo! It's winter break!", "voice": "en-US-AriaNeural", "talker": "juno", "shot": "close:juno",
+     "actions": [{"who": "juno", "do": "point:theo"}, {"who": "theo", "do": "shocked"}]},
+    {"text": "Theo froze, then danced all the way home and went straight back to bed.", "shot": "wide:theo,juno",
+     "actions": [{"who": "theo", "do": "dance"}, {"who": "juno", "do": "laugh"}, {"who": "mr_pell", "do": "laugh"}]},
+    {"text": "Two weeks later, on the first day back, he overslept.", "shot": "wide",
+     "actions": [{"who": "theo", "do": "sad"}, {"who": "juno", "do": "laugh"}, {"who": "mr_pell", "do": "shocked"}]},
+    {"text": "Follow for more tiny stories, and enjoy the break.", "shot": "two:theo,juno",
+     "actions": [{"who": "theo", "do": "wave"}, {"who": "juno", "do": "wave"}, {"who": "mr_pell", "do": "wave"}]}
+  ]
+}

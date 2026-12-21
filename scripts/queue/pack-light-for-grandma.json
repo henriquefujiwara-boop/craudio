@@ -1,0 +1,41 @@
+{
+  "id": "pack-light-for-grandma",
+  "style": "blocks",
+  "setting": "town",
+  "title": "Mom Said Pack Light for the Holiday Trip. He Didn't #shorts",
+  "cover": "HE PACKED EVERYTHING",
+  "description": "Kai's family had one rule for the trip to Grandma's. Then Grandma had a surprise of her own. #animation #story #holidaytravel #wholesome #shorts",
+  "tags": ["animation", "short story", "3d animation", "holiday travel", "packing", "wholesome", "shorts"],
+  "pin_comment": "Are you a pack-light person or a pack-everything person? 🧳",
+  "accent": "#06d6a0",
+  "voice": "en-US-AndrewNeural",
+  "characters": {
+    "kai": {"skin": "#e0ac69", "shirt": "#06d6a0", "pants": "#26547c", "hair": "#2b1d0e", "pos": [-4, 0]},
+    "rosa": {"skin": "#c68642", "shirt": "#ef476f", "pants": "#2f2f2f", "hair": "#1a1a1a", "hair_style": "long", "pos": [0, 0.4]},
+    "gran_june": {"skin": "#ffdbac", "shirt": "#ffd166", "pants": "#5e548e", "hair": "#e8e8e8", "hair_style": "long", "pos": [6, 0.2]}
+  },
+  "scenes": [
+    {"text": "In this town, Kai's family was driving to Grandma's for the holidays, and Mom had one rule.", "shot": "wide:kai,rosa",
+     "actions": [{"who": "kai", "do": "happy"}, {"who": "rosa", "do": "talk"}, {"who": "gran_june", "do": "think"}]},
+    {"text": "Pack light!", "voice": "en-US-AriaNeural", "talker": "rosa", "shot": "close:rosa",
+     "actions": [{"who": "rosa", "do": "point:kai"}, {"who": "kai", "do": "look:rosa"}]},
+    {"text": "Kai nodded, then ran inside and packed everything he owned.", "shot": "follow:kai",
+     "actions": [{"who": "kai", "do": "run", "to": [-7, 0]}, {"who": "rosa", "do": "look:kai"}, {"who": "gran_june", "do": "think"}]},
+    {"text": "His bike, his blanket fort, and even the fish tank.", "shot": "high",
+     "actions": [{"who": "kai", "do": "jump"}, {"who": "rosa", "do": "shocked"}, {"who": "gran_june", "do": "think"}]},
+    {"text": "Kai, the car only has four seats!", "voice": "en-US-AriaNeural", "talker": "rosa", "shot": "two:kai,rosa",
+     "actions": [{"who": "rosa", "do": "angry"}, {"who": "kai", "do": "sad"}]},
+    {"text": "So he started unpacking, one sad toy at a time.", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "sad"}, {"who": "rosa", "do": "think"}, {"who": "gran_june", "do": "walk", "to": [4, 0.2]}]},
+    {"text": "Then a car horn honked down the street.", "shot": "wide",
+     "actions": [{"who": "kai", "do": "look:gran_june"}, {"who": "rosa", "do": "look:gran_june"}, {"who": "gran_june", "do": "wave"}]},
+    {"text": "Surprise! I came to you this year!", "voice": "en-US-JennyNeural", "talker": "gran_june", "shot": "close:gran_june",
+     "actions": [{"who": "gran_june", "do": "dance"}, {"who": "kai", "do": "shocked"}, {"who": "rosa", "do": "shocked"}]},
+    {"text": "Kai looked at the giant mountain of bags.", "shot": "two:kai,gran_june",
+     "actions": [{"who": "kai", "do": "think"}, {"who": "gran_june", "do": "laugh"}, {"who": "rosa", "do": "laugh"}]},
+    {"text": "Perfect, Grandma, the blanket fort is already packed!", "voice": "en-US-AnaNeural", "talker": "kai", "shot": "close:kai",
+     "actions": [{"who": "kai", "do": "laugh"}, {"who": "rosa", "do": "happy"}, {"who": "gran_june", "do": "happy"}]},
+    {"text": "Follow for more tiny stories, and pack light, or don't.", "shot": "wide:kai,gran_june",
+     "actions": [{"who": "kai", "do": "wave"}, {"who": "rosa", "do": "wave"}, {"who": "gran_june", "do": "wave"}]}
+  ]
+}
