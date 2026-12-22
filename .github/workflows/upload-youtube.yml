@@ -1,11 +1,11 @@
 name: Upload to YouTube
 
 # Uploads the day's shorts to YouTube (see upload_youtube.py).
-# Runs by itself after every "Render 3D shorts" run and schedules the new videos as public.
+# Runs by itself after every 3D or 2D render and schedules the new videos as public.
 # A manual run posts one video straight away, unlisted by default, as a test.
 on:
   workflow_run:
-    workflows: ["Render 3D shorts"]
+    workflows: ["Render 3D shorts", "Render 2D shorts"]
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -43,11 +43,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
           SINCE: ${{ github.event.workflow_run.created_at }}
+          KIND: ${{ github.event.workflow_run.name == 'Render 2D shorts' && 'shorts2d-' || 'shorts3d-' }}
         run: |
           if [ -z "$TAG" ]; then
             # an automatic run only takes a release made by the render that triggered it
-            TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=20" | jq -r --arg since "$SINCE" \
-              '[.[] | select((.tag_name | startswith("shorts3d-")) and .published_at >= $since)] | sort_by(.published_at) | last | .tag_name // ""')
+            TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=20" | jq -r --arg since "$SINCE" --arg kind "$KIND" \
+              '[.[] | select((.tag_name | startswith($kind)) and .published_at >= $since)] | sort_by(.published_at) | last | .tag_name // ""')
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           if [ -z "$TAG" ]; then echo "No new release to upload."; exit 0; fi
@@ -61,11 +62,14 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           ID: ${{ inputs.id }}
           PRIVACY: ${{ inputs.privacy }}
+          TAG: ${{ steps.get.outputs.tag }}
         run: |
           if [ -n "$ID" ]; then
             python3 upload_youtube.py videos --only "$ID" --now --privacy "$PRIVACY"
           else
-            python3 upload_youtube.py videos
+            # 3D stories go public at 12:00 and 18:00, 2D brainrot at 15:00 and 21:00
+            case "$TAG" in shorts2d-*) slots=15,21 ;; *) slots=12,18 ;; esac
+            python3 upload_youtube.py videos --slots "$slots"
           fi
 
       - name: Remember what was posted

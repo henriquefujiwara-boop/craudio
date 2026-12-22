@@ -33,8 +33,9 @@ for older teens and young adults, never for children.
    - `actions`: list of {"who": key, "do": ...}. "do" is one of walk, run (both need "to": [x, y]),
      wave, point:<key>, look:<key>, shocked, jump, happy, dance, sad, angry, think, laugh, sit, talk.
      Give every visible character something to do in every scene.
-   - Narration uses the main "voice". A character's spoken line gets "voice" (e.g. "en-US-AriaNeural",
-     "en-US-GuyNeural", "en-US-JennyNeural"; not the child voice "en-US-AnaNeural") and "talker": key.
+   - Voices are Kokoro voices, which sound more natural: narrator "am_michael", "am_puck" or "af_heart" (vary it).
+     A character's spoken line gets its own "voice" (am_fenrir, am_puck, af_bella, af_heart, bf_emma, bm_george)
+     and "talker": key. Write numbers and abbreviations as spoken words.
    - `cover`: 2 to 4 punchy words for the first frame. `pin_comment`: a short question that invites replies.
    - Title: under 70 characters, curiosity-driven, ending with #shorts. Tags: 5 to 8.
    - Description (it goes on YouTube as written): 2 to 3 short sentences that tease the story without
@@ -60,7 +61,7 @@ Never upload to YouTube, change the workflow, or touch secrets.
   "tags": ["group chat", "relatable", "comedy", "animation", "3d animation", "shorts"],
   "pin_comment": "Who's the 'k' person in your group chat? 💀",
   "accent": "#ffd60a",
-  "voice": "en-US-AndrewNeural",
+  "voice": "am_michael",
   "characters": {
     "mia": {"skin": "#ffcc99", "shirt": "#ff4d6d", "pants": "#3a0ca3", "hair": "#5a3825", "hair_style": "long", "pos": [-3, 0]},
     "leo": {"skin": "#c68642", "shirt": "#4361ee", "pants": "#22223b", "hair": "#111111", "pos": [3, 0.3]}
@@ -68,7 +69,7 @@ Never upload to YouTube, change the workflow, or touch secrets.
   "scenes": [
     {"text": "Leo typed one letter, and the group chat collapsed.", "shot": "wide:mia,leo",
      "actions": [{"who": "mia", "do": "walk", "to": [-1, 0]}, {"who": "leo", "do": "angry"}]},
-    {"text": "Did you just say K?", "voice": "en-US-AriaNeural", "talker": "mia", "shot": "close:mia",
+    {"text": "Did you just say K?", "voice": "af_bella", "talker": "mia", "shot": "close:mia",
      "actions": [{"who": "mia", "do": "shocked"}, {"who": "leo", "do": "think"}]}
   ]
 }

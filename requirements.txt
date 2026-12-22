@@ -3,3 +3,4 @@ piper-tts
 pillow
 requests
 feedparser
+kokoro-onnx>=0.4

@@ -1,0 +1,481 @@
+{
+ "id": "duck-doubles-every-minute",
+ "style": "flat",
+ "title": "What If A Duck Doubled Every Minute? 🦆 #shorts",
+ "cover": "1 duck. every minute. x2.",
+ "description": "One duck becomes two. Two become four. By the one hour mark, humanity has a duck problem. The math is real, sadly.\n\nFollow for a new terrible idea every day.\n\n#whatif #duck #brainrot #animation #shorts",
+ "tags": [
+  "what if",
+  "duck",
+  "brainrot",
+  "funny animation",
+  "exponential growth",
+  "cartoon",
+  "shorts"
+ ],
+ "pin_comment": "Minute 33: are you fighting the ducks or joining them? 🦆",
+ "voice": "am_puck",
+ "speed": 1.14,
+ "scenes": [
+  {
+   "text": "What if one duck doubled every single minute?",
+   "bg": "field",
+   "sfx": "pop",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 52,
+     "size": 62,
+     "face": "blank",
+     "loop": "bob"
+    }
+   ]
+  },
+  {
+   "text": "Minute one. Two ducks. Cute.",
+   "bg": "field",
+   "tag": "Minute 1",
+   "big": "2 ducks",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 30,
+     "y": 56,
+     "size": 46,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 70,
+     "y": 56,
+     "size": 46,
+     "face": "smug",
+     "flip": true,
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Minute five. Thirty two ducks. Your landlord has questions.",
+   "bg": "room",
+   "tag": "Minute 5",
+   "counter": {
+    "from": 2,
+    "to": 32,
+    "suffix": " ducks"
+   },
+   "actors": [
+    {
+     "type": "duck",
+     "x": 16,
+     "y": 64,
+     "size": 30,
+     "delay": 0.1
+    },
+    {
+     "type": "duck",
+     "x": 38,
+     "y": 66,
+     "size": 30,
+     "delay": 0.2,
+     "face": "smug"
+    },
+    {
+     "type": "duck",
+     "x": 82,
+     "y": 66,
+     "size": 30,
+     "delay": 0.3,
+     "flip": true
+    },
+    {
+     "type": "person",
+     "x": 60,
+     "y": 52,
+     "size": 46,
+     "face": "angry",
+     "hair_style": "bald",
+     "color": "#7a5cff",
+     "pose": "shrug",
+     "enter": "right",
+     "delay": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Minute ten. Over a thousand. The kitchen is gone.",
+   "bg": "kitchen",
+   "tag": "Minute 10",
+   "counter": {
+    "from": 32,
+    "to": 1024,
+    "suffix": " ducks"
+   },
+   "sfx": "boom",
+   "actors": [
+    {
+     "type": "fridge",
+     "x": 50,
+     "y": 46,
+     "size": 46,
+     "face": "crying",
+     "loop": "shake"
+    },
+    {
+     "type": "duck",
+     "x": 14,
+     "y": 66,
+     "size": 27,
+     "loop": "bounce",
+     "enter": "drop",
+     "delay": 0.1,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 36,
+     "y": 70,
+     "size": 27,
+     "loop": "bounce",
+     "enter": "drop",
+     "delay": 0.25,
+     "face": "smug"
+    },
+    {
+     "type": "duck",
+     "x": 64,
+     "y": 70,
+     "size": 27,
+     "loop": "bounce",
+     "enter": "drop",
+     "delay": 0.15,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 86,
+     "y": 66,
+     "size": 27,
+     "loop": "bounce",
+     "enter": "drop",
+     "delay": 0.3,
+     "face": "crazy"
+    },
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 74,
+     "size": 27,
+     "loop": "bounce",
+     "enter": "drop",
+     "delay": 0.4,
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Minute twenty. One million ducks. They have a mayor now.",
+   "bg": "city",
+   "tag": "Minute 20",
+   "counter": {
+    "from": 1024,
+    "to": 1048576
+   },
+   "sfx": "ding",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 53,
+     "size": 60,
+     "face": "smug",
+     "enter": "rise"
+    },
+    {
+     "type": "trophy",
+     "x": 80,
+     "y": 42,
+     "size": 20,
+     "delay": 0.9
+    }
+   ]
+  },
+  {
+   "text": "He is honestly doing a great job.",
+   "bg": "burst_yellow",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 50,
+     "size": 70,
+     "face": "smug",
+     "loop": "wobble"
+    }
+   ],
+   "big": "Approval 94%"
+  },
+  {
+   "text": "Minute thirty three. Eight and a half billion. There are now more ducks than people.",
+   "bg": "space",
+   "tag": "Minute 33",
+   "counter": {
+    "from": 1048576,
+    "to": 8589934592,
+    "label": "ducks"
+   },
+   "actors": [
+    {
+     "type": "earth",
+     "x": 50,
+     "y": 55,
+     "size": 62,
+     "face": "shocked"
+    },
+    {
+     "type": "duck",
+     "x": 16,
+     "y": 40,
+     "size": 20,
+     "delay": 0.4,
+     "loop": "float",
+     "tilt": -20
+    },
+    {
+     "type": "duck",
+     "x": 84,
+     "y": 42,
+     "size": 20,
+     "delay": 0.6,
+     "loop": "float",
+     "tilt": 20
+    },
+    {
+     "type": "duck",
+     "x": 14,
+     "y": 68,
+     "size": 20,
+     "delay": 0.8,
+     "loop": "float",
+     "tilt": -30
+    },
+    {
+     "type": "duck",
+     "x": 86,
+     "y": 68,
+     "size": 20,
+     "delay": 1.0,
+     "loop": "float",
+     "tilt": 30
+    }
+   ]
+  },
+  {
+   "text": "Bro, I just wanted a pet!",
+   "voice": "am_michael",
+   "bg": "bedroom",
+   "camera": "shake",
+   "actors": [
+    {
+     "type": "person",
+     "x": 50,
+     "y": 52,
+     "size": 66,
+     "face": "crying",
+     "hair_style": "spiky",
+     "pose": "panic",
+     "talk": true,
+     "color": "#ff8c42"
+    }
+   ]
+  },
+  {
+   "text": "Minute forty seven. One duck for every square meter of land.",
+   "bg": "desert",
+   "tag": "Minute 47",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 12,
+     "y": 48,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.0,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 31,
+     "y": 50,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.05,
+     "face": "smug"
+    },
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 48,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.1,
+     "face": "crazy"
+    },
+    {
+     "type": "duck",
+     "x": 69,
+     "y": 50,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.15000000000000002,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 88,
+     "y": 48,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.2,
+     "face": "smug"
+    },
+    {
+     "type": "duck",
+     "x": 20,
+     "y": 60,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.25,
+     "face": "crazy"
+    },
+    {
+     "type": "duck",
+     "x": 40,
+     "y": 62,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.30000000000000004,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 60,
+     "y": 60,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.35000000000000003,
+     "face": "smug"
+    },
+    {
+     "type": "duck",
+     "x": 80,
+     "y": 62,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.4,
+     "face": "crazy"
+    },
+    {
+     "type": "duck",
+     "x": 30,
+     "y": 71,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.45,
+     "face": "blank"
+    },
+    {
+     "type": "duck",
+     "x": 70,
+     "y": 71,
+     "size": 24,
+     "loop": "bounce",
+     "delay": 0.5,
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Bread is now the only currency.",
+   "bg": "burst_blue",
+   "sfx": "ding",
+   "actors": [
+    {
+     "type": "toaster",
+     "x": 50,
+     "y": 50,
+     "size": 64,
+     "face": "smug",
+     "loop": "bounce"
+    }
+   ],
+   "big": "rich"
+  },
+  {
+   "text": "Minute eighty three. The ducks weigh more than planet Earth.",
+   "bg": "space",
+   "tag": "Minute 83",
+   "camera": "out",
+   "sfx": "boom",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 46,
+     "size": 96,
+     "face": "smug",
+     "loop": "grow"
+    },
+    {
+     "type": "earth",
+     "x": 50,
+     "y": 68,
+     "size": 22,
+     "face": "crying",
+     "loop": "shake",
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Earth collapses. And in the silence of space, you hear it.",
+   "bg": "space",
+   "fx": "explosion",
+   "actors": []
+  },
+  {
+   "text": "Quack.",
+   "voice": "bm_george",
+   "speed": 0.8,
+   "hold": 0.5,
+   "bg": "space",
+   "camera": "still",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 50,
+     "size": 40,
+     "face": "dead",
+     "loop": "spin",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "text": "Follow, or minute one starts at your house.",
+   "bg": "burst_red",
+   "actors": [
+    {
+     "type": "duck",
+     "x": 50,
+     "y": 50,
+     "size": 74,
+     "face": "angry",
+     "loop": "shake"
+    }
+   ]
+  }
+ ]
+}

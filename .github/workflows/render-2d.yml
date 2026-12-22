@@ -1,0 +1,71 @@
+name: Render 2D shorts
+
+# Flat cartoon "brainrot" scripts (scripts/queue2d/*.json), drawn by make_short_2d.py. About 1 to 2 minutes each.
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/queue2d/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render2d
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and graphics libraries
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libgl1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -q "kokoro-onnx>=0.4" "skia-python>=138" numpy
+
+      - name: Cache the Kokoro voices
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro
+          key: kokoro-v1.0
+
+      - name: Render
+        run: |
+          shopt -s nullglob
+          mkdir -p output
+          for f in scripts/queue2d/*.json; do
+            python make_short_2d.py "$f" --out output || echo "RENDER FAILED: $f" >> output/failures.txt
+          done
+          ls -la output
+
+      - name: Publish as a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          vids=(output/*.mp4)
+          if [ ${#vids[@]} -eq 0 ]; then echo "No videos rendered"; exit 1; fi
+          tag="shorts2d-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
+          {
+            for j in output/*.json; do
+              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"### {m['title']}\n\n{m['description']}\n\n**Pinned comment:** {m.get('pin_comment') or '-'}\n\")" "$j"
+            done
+            if [ -f output/failures.txt ]; then cat output/failures.txt; fi
+          } > notes.md
+          gh release create "$tag" output/*.mp4 output/*.json --title "$tag" --notes-file notes.md
+
+      - name: Move rendered scripts to scripts/done2d
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          mkdir -p scripts/done2d
+          for v in output/*.mp4; do git mv "scripts/queue2d/$(basename "$v" .mp4).json" scripts/done2d/; done
+          git commit -m "Rendered 2D shorts [skip ci]"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push && break; sleep 5; done
