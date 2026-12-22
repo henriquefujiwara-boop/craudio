@@ -1,12 +1,12 @@
 name: Upload to YouTube
 
 # Uploads the day's shorts to YouTube (see upload_youtube.py).
-# Automatic runs after "Render 3D shorts" are not switched on yet: that needs the workflow_run trigger below.
+# Runs by itself after every "Render 3D shorts" run and schedules the new videos as public.
 # A manual run posts one video straight away, unlisted by default, as a test.
 on:
-  # workflow_run:
-  #   workflows: ["Render 3D shorts"]
-  #   types: [completed]
+  workflow_run:
+    workflows: ["Render 3D shorts"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       id:
