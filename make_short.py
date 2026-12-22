@@ -101,6 +101,9 @@ async def _edge(text, voice, rate, mp3):
 
 
 def tts(text, spec, wav_path, engine):
+    import voice_kokoro
+    if voice_kokoro.is_kokoro(spec.get("voice")):
+        return voice_kokoro.speak(text, spec["voice"], wav_path, spec.get("speed", 1.1))
     if engine == "edge":
         # The free Edge voice service drops connections now and then: retry with backoff.
         # Never mix voices inside one video: if it keeps failing, the video fails.

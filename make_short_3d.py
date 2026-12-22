@@ -10,6 +10,7 @@ The script JSON has "style": "blocks", a cast of original blocky characters and 
   "scenes": [{"text": "In this town, nobody ever smiled.", "shot": "wide",
               "actions": [{"who": "mia", "do": "sad"}], "talker": "mia"}]
 }
+Scenes can also carry "tag", "big", "counter", "sfx", "set", "cast", "at", "shake" and "fx": see DAILY_TASK.md.
 Narration is spoken by the narrator voice; a scene with "voice" uses that voice instead (for a
 character's line). Animation is computed frame by frame in blocks/scene3d.py.
 """
@@ -26,6 +27,7 @@ import tempfile
 import wave
 
 import make_short as ms
+import sfx
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FPS = 24
@@ -51,6 +53,74 @@ def envelope(wav_path, frames):
     return out
 
 
+VERBS = set("walk run fly wave point look face shocked jump happy dance sad angry think laugh sit talk panic flex nod shake collapse "
+            "pop grow shrink drop float spin tumble smug still".split())
+SHOTS = set("wide close two follow high low orbit crash pull".split())
+FX = {"explosion", "confetti", "smoke", "hearts"}
+
+
+def check(spec):
+    """Catch script mistakes before a long render."""
+    src = open(os.path.join(HERE, "blocks", "kinds.py"), encoding="utf-8").read()
+    kinds = set(re.findall(r'"(\w+)": ', src[src.index("KINDS = {"):src.index("class Thing")]))
+    src = open(os.path.join(HERE, "blocks", "sets.py"), encoding="utf-8").read()
+    sets = set(re.findall(r'"(\w+)"', src[src.index("SETS = ["):src.index("]", src.index("SETS = ["))]))
+    cast, bad = spec["characters"], []
+
+    def need(ok, msg):
+        if not ok:
+            bad.append(msg)
+    need(len(spec.get("title", "")) <= 100, "title over 100 characters")
+    need(spec.get("setting", "town") in sets, f"unknown setting {spec.get('setting')}")
+    for k, c in cast.items():
+        need(not c.get("kind") or c["kind"] in kinds, f"{k}: unknown kind {c.get('kind')}")
+    for i, sc in enumerate(spec["scenes"], 1):
+        kind, _, who = sc.get("shot", "wide").partition(":")
+        names = [w for w in who.split(",") if w] + [a["who"] for a in sc.get("actions", [])] + list(sc.get("cast", [])) + list(sc.get("at", {}))
+        names += [sc["talker"]] if sc.get("talker") else []
+        need(sc.get("text"), f"scene {i}: no text")
+        need(kind in SHOTS, f"scene {i}: unknown shot {kind}")
+        need(sc.get("set", "town") in sets, f"scene {i}: unknown set {sc.get('set')}")
+        need(sc.get("fx") in FX | {None}, f"scene {i}: unknown fx {sc.get('fx')}")
+        need(sc.get("sfx") in set(sfx.SFX) | {None}, f"scene {i}: unknown sfx {sc.get('sfx')}")
+        for a in sc.get("actions", []):
+            verb, _, arg = a["do"].partition(":")
+            need(verb in VERBS, f"scene {i}: unknown action {a['do']}")
+            need(verb not in ("walk", "run", "fly") or a.get("to"), f"scene {i}: {verb} needs \"to\"")
+            if verb in ("point", "look", "face"):
+                names.append(arg)
+        for n in names:
+            need(n in cast, f"scene {i}: {n!r} is not a character")
+            need(n not in cast or not sc.get("cast") or n in sc["cast"], f"scene {i}: {n!r} is not in this scene's cast")
+    if bad:
+        raise SystemExit("Script problems:\n  " + "\n  ".join(bad))
+
+
+def overlays(sc, st, d, accent):
+    """Small label, huge words and counting numbers at the top of the picture."""
+    clean = lambda x: re.sub(r"[{}\\]", "", str(x))
+    line = lambda a, b, style, tags, txt: f"Dialogue: 4,{ms.ass_time(a)},{ms.ass_time(b)},{style},,0,0,0,,{{{tags}}}{txt}"
+    ev, end = [], st + d
+    if sc.get("tag"):
+        ev.append(line(st, end, "Tag", r"\an7\pos(60,215)", " " + clean(sc["tag"]).upper() + " "))
+    if sc.get("big"):
+        ev.append(line(st, end, "Big", r"\pos(540,400)\fscx20\fscy20\t(0,130,\fscx112\fscy112)\t(130,210,\fscx100\fscy100)", clean(sc["big"]).upper()))
+    n = sc.get("counter")
+    if n:
+        lo, hi, run = float(n.get("from", 0)), float(n["to"]), min(1.3, d * 0.7)
+        steps = max(1, int(run * FPS / 2))
+        for k in range(steps + 1):
+            x = k / steps
+            v = lo + (hi - lo) * x * x * (3 - 2 * x)
+            txt = f"{v:,.0f}" if hi.is_integer() else f"{v:,.1f}"
+            size = max(70, min(150, int(1700 / max(1, len(f"{hi:,.0f}" + str(n.get("prefix", "")) + str(n.get("suffix", "")))))))
+            ev.append(line(st + run * x, st + run * (x + 1 / steps) if k < steps else end, "Big",
+                           rf"\pos(540,390)\fs{size}\c" + ms.ass_color(accent), clean(n.get("prefix", "")) + txt + clean(n.get("suffix", ""))))
+        if n.get("label"):
+            ev.append(line(st, end, "Big", r"\pos(540,500)\fs62", clean(n["label"]).upper()))
+    return ev
+
+
 def build_ass(spec, scene_words, starts, durations, accent):
     acc = ms.ass_color(accent)
     font = ms.FONT
@@ -64,6 +134,8 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{font},96,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,1,0,1,10,4,5,40,40,0,1
 Style: Cover,{font},124,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,1,0,1,14,6,5,60,60,0,1
+Style: Big,{font},150,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,1,0,1,13,5,5,40,40,0,1
+Style: Tag,{font},40,&H00101010,&H00101010,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,1,0,3,12,0,7,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -72,6 +144,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     cover = (spec.get("cover") or "").upper().replace("{", "").replace("}", "")
     if cover:
         ev.append(r"Dialogue: 5,0:00:00.00,0:00:01.30,Cover,,0,0,0,,{\pos(540,560)\fad(0,250)}" + cover)
+    for sc, st, d in zip(spec["scenes"], starts, durations):
+        ev += overlays(sc, st, d, accent)
     for words, st, d in zip(scene_words, starts, durations):
         chunks, cur = [], []
         for w in words:
@@ -94,16 +168,32 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return head + "\n".join(ev) + "\n"
 
 
+def add_sfx(spec, starts, path):
+    import numpy as np
+    with wave.open(path) as w:
+        mix = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768
+    for sc, st in zip(spec["scenes"], starts):
+        kind = sc.get("sfx") or ("boom" if sc.get("fx") == "explosion" else None)
+        if kind:
+            n = int((st + sc.get("sfx_at", 0)) * sfx.SR)
+            x = sfx.sfx(kind)[: max(0, mix.size - n)] * 0.6
+            mix[n:n + x.size] += x.astype(np.float32)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sfx.SR)
+        w.writeframes((np.clip(mix, -0.98, 0.98) * 32767).astype("<i2").tobytes())
+
+
 def prep(spec, work, a):
     """Voice, timings, captions and the Blender plan, all written into the work dir."""
+    check(spec)
     accent = spec.get("accent", "#ffd60a")
-    GAP = 0.15
+    GAP = 0.15 if spec.get("series") != "brainrot" else 0.08
     durations, scene_words, wavs = [], [], []
     for i, sc in enumerate(spec["scenes"]):
         wp = os.path.join(work, f"v{i}.wav")
-        vs = dict(spec, voice=sc.get("voice", spec.get("voice", "en-US-AndrewNeural")))
+        vs = dict(spec, voice=sc.get("voice", spec.get("voice", "am_michael")), speed=sc.get("speed", spec.get("speed", 1.1)))
         d, words = ms.tts(sc["text"], vs, wp, a.tts)
-        durations.append(d + GAP); scene_words.append(words); wavs.append(wp)
+        durations.append(d + GAP + sc.get("hold", 0)); scene_words.append(words); wavs.append(wp)
         print(f"scene {i + 1}: {d:.1f}s  shot={sc.get('shot', 'wide')}")
     # snap scene boundaries to whole video frames so picture cuts and audio stay in sync
     bounds = [0]
@@ -126,8 +216,9 @@ def prep(spec, work, a):
     rx, ry = (int(v) for v in a.res.split("x"))
     plan = {"fps": FPS, "res": [rx, ry], "samples": a.samples, "setting": spec.get("setting", "town"),
             "characters": spec["characters"],
-            "scenes": [dict(sc, start=fb[i], end=fb[i + 1]) for i, sc in enumerate(spec["scenes"])],
+            "stills": spec.get("stills"), "scenes": [dict(sc, start=fb[i], end=fb[i + 1]) for i, sc in enumerate(spec["scenes"])],
             "env": envelope(os.path.join(work, "voice.wav"), fb[-1])}
+    add_sfx(spec, starts, os.path.join(work, "voice.wav"))      # after the envelope, so mouths ignore the effects
     if "only_frame" in spec:
         plan["only_frame"] = spec["only_frame"]
     json.dump(plan, open(os.path.join(work, "plan.json"), "w"))
@@ -140,7 +231,7 @@ def prep(spec, work, a):
             "bandpass=f=1800:width_type=o:w=1.2,afade=t=in:d=0.12,afade=t=out:st=0.15:d=0.2,volume=0.25",
             "-ar", "48000", "-ac", "1", os.path.join(work, "whoosh.wav")])
     meta = {"title": spec.get("title"), "description": spec.get("description", ""), "tags": spec.get("tags"),
-            "pin_comment": spec.get("pin_comment"), "sources": spec.get("sources"),
+            "pin_comment": spec.get("pin_comment"), "series": spec.get("series", "story"), "sources": spec.get("sources"),
             "duration_sec": round(total, 1)}
     json.dump({"id": spec["id"], "accent": accent, "total": total, "frames": fb[-1], "cuts": cut_starts,
                "meta": meta}, open(os.path.join(work, "job.json"), "w"), indent=1)
@@ -199,6 +290,7 @@ def assemble(work, out_dir):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script", nargs="?", help="script JSON (needed for prep / all)")
+    ap.add_argument("--check", action="store_true", help="only check the script for mistakes")
     ap.add_argument("--stage", choices=["all", "prep", "frames", "assemble"], default="all")
     ap.add_argument("--work", help="work dir shared by the stages (default: a temp dir)")
     ap.add_argument("--chunk", default="1/1", help="frames stage: render chunk k of n, e.g. 3/10")
@@ -207,6 +299,10 @@ def main():
     ap.add_argument("--res", default=os.environ.get("BLOCKS_RES", "720x1280"))
     ap.add_argument("--samples", type=int, default=int(os.environ.get("BLOCKS_SAMPLES", "8")))
     a = ap.parse_args()
+    if a.check:
+        check(json.load(open(a.script, encoding="utf-8")))
+        print("script ok")
+        return
     work = os.path.abspath(a.work or tempfile.mkdtemp(prefix="blocks_"))
     os.makedirs(work, exist_ok=True)
     if a.stage in ("all", "prep"):
