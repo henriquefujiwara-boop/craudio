@@ -1,12 +1,12 @@
 name: Upload to YouTube
 
 # Uploads the day's shorts to YouTube (see upload_youtube.py).
-# Automatic runs start after "Render 3D shorts" and only when the repo variable AUTO_UPLOAD is "on".
+# Automatic runs after "Render 3D shorts" are not switched on yet: that needs the workflow_run trigger below.
 # A manual run posts one video straight away, unlisted by default, as a test.
 on:
-  workflow_run:
-    workflows: ["Render 3D shorts"]
-    types: [completed]
+  # workflow_run:
+  #   workflows: ["Render 3D shorts"]
+  #   types: [completed]
   workflow_dispatch:
     inputs:
       id:
@@ -28,11 +28,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  MADE_FOR_KIDS: ""   # "yes" or "no": the channel owner's answer. Nothing is posted while this is empty.
+  MADE_FOR_KIDS: "no"   # the channel owner's answer (2026-12-21): the stories are aimed at ages 16 to 20
 
 jobs:
   upload:
-    if: github.event_name == 'workflow_dispatch' || vars.AUTO_UPLOAD == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

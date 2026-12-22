@@ -24,7 +24,7 @@ YouTube's own free API. They go public at 12:00 and 18:00 São Paulo time, with 
 It needs three repo secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`), from a Google Cloud
 "Personal mode" app created with the Google account that owns the channel, and a "yes" or "no" for
 `MADE_FOR_KIDS` in the workflow file.
-Automatic uploads are off until the repo variable `AUTO_UPLOAD` is set to `on`.
+Automatic uploads are off until the `workflow_run` trigger in the workflow file is uncommented.
 To test one video, run the workflow by hand: it posts as unlisted unless you choose otherwise.
 
 ## Run by hand (any machine with Python 3.10+ and ffmpeg)
