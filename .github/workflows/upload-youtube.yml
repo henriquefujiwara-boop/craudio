@@ -52,6 +52,11 @@ jobs:
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           if [ -z "$TAG" ]; then echo "No new release to upload."; exit 0; fi
           gh release download "$TAG" --dir videos
+          # when earlier videos go public, so that two never land close together
+          mkdir -p posted
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=30" \
+            --jq '.[] | select(any(.assets[]; .name == "youtube-posts.json")) | .tag_name' > tags.txt
+          while read -r t; do gh release download "$t" -p youtube-posts.json -O "posted/$t.json" </dev/null; done < tags.txt
 
       - name: Upload to YouTube
         if: steps.get.outputs.tag != ''
@@ -63,9 +68,9 @@ jobs:
           PRIVACY: ${{ inputs.privacy }}
         run: |
           if [ -n "$ID" ]; then
-            python3 upload_youtube.py videos --only "$ID" --now --privacy "$PRIVACY"
+            python3 upload_youtube.py videos --only "$ID" --now --privacy "$PRIVACY" --posted posted
           else
-            python3 upload_youtube.py videos
+            python3 upload_youtube.py videos --posted posted
           fi
 
       - name: Remember what was posted
