@@ -1,7 +1,7 @@
-# Daily task: write today's 3D story Shorts
+# Daily task: write today's 2 story and 2 brainrot Shorts
 
 This is what the scheduled Claude run does each morning. It only writes scripts.
-GitHub Actions (`.github/workflows/render-3d.yml`) animates them in Blender (about 30 to 40 minutes)
+GitHub Actions (`.github/workflows/render-3d.yml`) animates them in Blender (about 60 to 90 minutes)
 and publishes a Release named `shorts3d-<date>`.
 
 **Audience: 16 to 20 year olds.** The channel is declared "not made for kids", so every story must really be
@@ -18,24 +18,45 @@ for older teens and young adults, never for children.
    The stories are fiction with original characters. Never use real people, brands, game/movie
    characters or anything that looks like Roblox, Minecraft or another game's IP.
    Skip politics, tragedies, crime, gossip and medical advice.
-2. Write **2** stories, each different from the last 14 days in `scripts/done/` (style "blocks").
-   Good shapes: a twist ending, a small problem that spirals, a funny misunderstanding, an absurd rule everyone obeys.
-3. For each story, write `scripts/queue/<id>.json` (file name MUST equal the "id") in the format below.
+2. Write **4** scripts, each different from the last 14 days in `scripts/done/` (style "blocks"):
+   - **2 stories:** tiny relatable stories about people. Good shapes: a twist ending, a small problem that spirals,
+     a funny misunderstanding, an absurd rule everyone obeys. No "series" field.
+   - **2 brainrot videos** with `"series": "brainrot"`: pure absurd chaos, played completely straight. Good shapes:
+     "What if..." taken far too seriously, a timeline that gets worse every scene, an object with a grudge, a stupid rule
+     that ends civilisation. One clear idea, escalation in every scene, a new place or framing almost every scene, a
+     punchline. Any number or fact must be right: work it out or look it up. Absurd idea plus real math works best.
+     Use objects, animals, swarms, effects and the big texts below. Original ideas only: never copy another video or meme character.
+   If `scripts/ready/` holds approved scripts, `git mv` them to `scripts/queue/` first and count them toward the 4.
+   Try to make the animation a little better every day: more happening in each shot, reactions in the background,
+   camera moves that fit the joke, and shots or actions that were not used the day before.
+3. For each video, write `scripts/queue/<id>.json` (file name MUST equal the "id") in the format below.
    - 8 to 12 scenes, 30 to 50 seconds total (about 80 to 130 spoken words). One sentence per scene.
    - Scene 1 is the hook, no greeting: start in the middle of the problem, in under 12 words. Vary the opening.
      Something new must happen every scene. Final scene: the punchline plus a very short, varied call to follow.
-   - 2 to 4 characters. Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
+   - 2 to 4 people in a story (brainrot can have any cast). Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
      and a start "pos" [x, y]. Characters stand on the sidewalk: x from -8 to 8, y from 0 to 0.6.
-     Keep them at least 2 apart. Vary names and colors from earlier stories.
-   - `setting`: "town" (day) or "night".
+     Keep them at least 2 apart, and within about 5 of each other: the picture is narrow, so a spread-out cast looks tiny. Vary names and colors from earlier stories.
+   - `setting`: the main place. `"set"` in a scene switches place for that scene. Places: town, night, city, room, bedroom,
+     kitchen, classroom, desert, beach, space (everyone floats: use the float action), hell, stage.
    - `shot` per scene: "wide", "wide:a,b", "close:a", "two:a,b", "follow:a" (use while a walks/runs),
-     "high". Change the shot most scenes; repeat a shot only for a reason.
-   - `actions`: list of {"who": key, "do": ...}. "do" is one of walk, run (both need "to": [x, y]),
-     wave, point:<key>, look:<key>, shocked, jump, happy, dance, sad, angry, think, laugh, sit, talk.
+     "high", "low:a" (hero shot from the ground), "crash:a" (fast zoom onto the face, great for a shout), "orbit:a"
+     (circles around), "pull:a" (starts close, then reveals the scene). Change the shot most scenes; repeat a shot only for a reason.
+   - `actions`: list of {"who": key, "do": ...}. Several can be combined for one character. "do" is one of:
+     walk, run, fly (these need "to": [x, y]), wave, point:<key>, look:<key>, shocked, jump, happy, dance, sad, angry, think,
+     laugh, sit, talk, panic, flex, nod, shake, smug, collapse (falls over), pop (appears), drop (falls from the sky),
+     grow:<times>, shrink:<times>, float, spin, tumble.
      Give every visible character something to do in every scene.
-   - Voices are Kokoro voices, which sound more natural: narrator "am_michael", "am_puck" or "af_heart" (vary it).
+   - Voices are Kokoro voices, which sound more natural: the narrator is always "am_michael" (Henrique's pick).
      A character's spoken line gets its own "voice" (am_fenrir, am_puck, af_bella, af_heart, bf_emma, bm_george)
      and "talker": key. Write numbers and abbreviations as spoken words.
+   - Extra cast: `{"kind": "duck", "size": 1.2, "pos": [0, 0], "color": "#hex"}` is an animal or object with a face, arms and
+     legs that can do every action. Kinds: duck, chicken, cat, dog, bear, cow, frog, shark, toaster, fridge, phone, tv, toilet, burger, pizza, banana, car, rocket, ufo, earth, moon, sun, planet, trophy, money, ghost, alarm, brain, box, block, house. Add `"count": 2 to 80, "area": [width, depth]` for a swarm of them
+     (actions: drop, jump, run with "to", float, spin, still). People also take "hat": "#hex" and "glasses": true.
+   - Extra scene fields: `"cast": [keys]` (who is in this scene; everyone if left out: always set it when the cast is big),
+     `"at": {key: [x, y]}` (new positions for this scene), `"fx"`: explosion, confetti, smoke or hearts (`"fx_at": [x, y, z]`),
+     `"sfx"`: boom, pop, fart, ding, alarm or sad, `"shake": true`, `"hold": 0.5` (extra seconds),
+     `"tag"`: "Minute 5" (small label), and `"big"`: "RICH" (1 to 3 words) or `"counter"`: {"from": 2, "to": 32, "suffix": " DUCKS"}.
+     Put big things (size 3 or more) further back (y 3 to 6) and keep swarms from hiding the main character.
    - `cover`: 2 to 4 punchy words for the first frame. `pin_comment`: a short question that invites replies.
    - Title: under 70 characters, curiosity-driven, ending with #shorts. Tags: 5 to 8.
    - Description (it goes on YouTube as written): 2 to 3 short sentences that tease the story without
@@ -45,7 +66,9 @@ for older teens and young adults, never for children.
      No unrelated trending hashtags: YouTube can remove videos for misleading ones.
      Use "\n\n" between the parts.
      No links and no < or > characters.
-4. Commit only the new files in `scripts/queue/` with the message "Daily scripts YYYY-MM-DD" and push
+   - Check every script before pushing: `pip install numpy pillow`, then `python make_short_3d.py scripts/queue/X.json --check`.
+     `scripts/ready/` or `scripts/done/duck-doubles-every-minute.json` is a full brainrot example.
+4. Commit only the scripts with the message "Daily scripts YYYY-MM-DD" and push
    to `main` (`git push origin HEAD:main`). The push starts the render workflow.
 
 Never upload to YouTube, change the workflow, or touch secrets.

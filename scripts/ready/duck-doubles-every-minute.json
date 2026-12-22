@@ -1,0 +1,569 @@
+{
+ "id": "duck-doubles-every-minute",
+ "style": "blocks",
+ "series": "brainrot",
+ "setting": "town",
+ "title": "What If A Duck Doubled Every Minute? 🦆 #shorts",
+ "cover": "1 DUCK DOUBLES EVERY MINUTE",
+ "description": "One duck becomes two. Two become four. By the one hour mark, humanity has a duck problem. The math is real, sadly.\n\nFollow for a new terrible idea every day.\n\n#whatif #duck #brainrot #animation #shorts",
+ "tags": [
+  "what if",
+  "duck",
+  "brainrot",
+  "funny animation",
+  "exponential growth",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Minute 33: are you fighting the ducks or joining them? 🦆",
+ "accent": "#ffd43b",
+ "voice": "am_michael",
+ "speed": 1.16,
+ "characters": {
+  "duck": {
+   "kind": "duck",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "duck2": {
+   "kind": "duck",
+   "size": 1.1,
+   "pos": [
+    1.4,
+    0
+   ]
+  },
+  "sam": {
+   "skin": "#e0ac69",
+   "shirt": "#4263eb",
+   "pants": "#343a40",
+   "hair": "#2b1d0e",
+   "hat": "#fa5252",
+   "pos": [
+    2.2,
+    0.6
+   ]
+  },
+  "landlord": {
+   "skin": "#ffcf9e",
+   "shirt": "#7048e8",
+   "pants": "#212529",
+   "glasses": true,
+   "pos": [
+    2.4,
+    0.4
+   ]
+  },
+  "few": {
+   "kind": "duck",
+   "count": 26,
+   "size": 0.62,
+   "area": [
+    9,
+    3.6
+   ],
+   "pos": [
+    0,
+    1.2
+   ]
+  },
+  "many": {
+   "kind": "duck",
+   "count": 80,
+   "size": 0.8,
+   "area": [
+    24,
+    15
+   ],
+   "pos": [
+    0,
+    5
+   ]
+  },
+  "fridge": {
+   "kind": "fridge",
+   "pos": [
+    -1.2,
+    1.6
+   ]
+  },
+  "mayor": {
+   "kind": "duck",
+   "size": 1.25,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "trophy": {
+   "kind": "trophy",
+   "size": 0.8,
+   "pos": [
+    2,
+    0.2
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.5,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "orbiters": {
+   "kind": "duck",
+   "count": 14,
+   "size": 0.7,
+   "area": [
+    9,
+    5
+   ],
+   "pos": [
+    0,
+    0.5,
+    2
+   ]
+  },
+  "toaster": {
+   "kind": "toaster",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "money": {
+   "kind": "money",
+   "size": 0.8,
+   "pos": [
+    -2.3,
+    0.8
+   ]
+  },
+  "money2": {
+   "kind": "money",
+   "size": 0.8,
+   "pos": [
+    2.3,
+    0.8
+   ]
+  },
+  "bigduck": {
+   "kind": "duck",
+   "size": 3.4,
+   "pos": [
+    0,
+    4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if one duck doubled every single minute?",
+   "cast": [
+    "duck"
+   ],
+   "shot": "crash:duck",
+   "actions": [
+    {
+     "who": "duck",
+     "do": "smug"
+    },
+    {
+     "who": "duck",
+     "do": "pop"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "text": "Minute one. Two ducks. Cute.",
+   "tag": "Minute 1",
+   "cast": [
+    "duck",
+    "duck2"
+   ],
+   "at": {
+    "duck": [
+     -1.1,
+     0
+    ],
+    "duck2": [
+     1.1,
+     0
+    ]
+   },
+   "shot": "two:duck,duck2",
+   "actions": [
+    {
+     "who": "duck",
+     "do": "dance"
+    },
+    {
+     "who": "duck2",
+     "do": "pop"
+    },
+    {
+     "who": "duck2",
+     "do": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Minute five. Thirty two ducks. Your landlord has questions.",
+   "tag": "Minute 5",
+   "set": "room",
+   "counter": {
+    "from": 2,
+    "to": 32,
+    "suffix": " DUCKS"
+   },
+   "cast": [
+    "few",
+    "landlord"
+   ],
+   "at": {
+    "landlord": [
+     0.3,
+     0.2
+    ]
+   },
+   "shot": "wide:landlord",
+   "actions": [
+    {
+     "who": "landlord",
+     "do": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Minute ten. Over a thousand. The kitchen is gone.",
+   "tag": "Minute 10",
+   "set": "kitchen",
+   "counter": {
+    "from": 32,
+    "to": 1024,
+    "suffix": " DUCKS"
+   },
+   "cast": [
+    "few",
+    "fridge"
+   ],
+   "at": {
+    "fridge": [
+     0,
+     0.6
+    ]
+   },
+   "shot": "low:fridge",
+   "shake": true,
+   "sfx": "boom",
+   "actions": [
+    {
+     "who": "few",
+     "do": "drop"
+    },
+    {
+     "who": "fridge",
+     "do": "panic"
+    }
+   ]
+  },
+  {
+   "text": "Minute twenty. One million ducks. They elected a mayor.",
+   "tag": "Minute 20",
+   "set": "city",
+   "counter": {
+    "from": 1024,
+    "to": 1048576
+   },
+   "cast": [
+    "many",
+    "mayor",
+    "trophy"
+   ],
+   "at": {
+    "mayor": [
+     0,
+     -3.2
+    ],
+    "trophy": [
+     2.1,
+     -3
+    ]
+   },
+   "shot": "pull:mayor",
+   "actions": [
+    {
+     "who": "mayor",
+     "do": "wave"
+    },
+    {
+     "who": "mayor",
+     "do": "smug"
+    },
+    {
+     "who": "trophy",
+     "do": "happy"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "He is honestly doing a great job.",
+   "set": "stage",
+   "big": "Approval 94%",
+   "cast": [
+    "mayor"
+   ],
+   "at": {
+    "mayor": [
+     0,
+     0
+    ]
+   },
+   "shot": "orbit:mayor",
+   "fx": "confetti",
+   "actions": [
+    {
+     "who": "mayor",
+     "do": "flex"
+    },
+    {
+     "who": "mayor",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Minute thirty three. Eight and a half billion. There are now more ducks than people.",
+   "tag": "Minute 33",
+   "set": "space",
+   "counter": {
+    "from": 1048576,
+    "to": 8589934592,
+    "label": "ducks"
+   },
+   "cast": [
+    "earth",
+    "orbiters"
+   ],
+   "shot": "wide:earth",
+   "actions": [
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "orbiters",
+     "do": "float"
+    }
+   ]
+  },
+  {
+   "text": "Bro, I just wanted a pet!",
+   "voice": "am_puck",
+   "talker": "sam",
+   "set": "bedroom",
+   "cast": [
+    "sam",
+    "duck"
+   ],
+   "at": {
+    "sam": [
+     0,
+     0
+    ],
+    "duck": [
+     -1.9,
+     0.6
+    ]
+   },
+   "shot": "crash:sam",
+   "actions": [
+    {
+     "who": "sam",
+     "do": "panic"
+    },
+    {
+     "who": "duck",
+     "do": "smug"
+    },
+    {
+     "who": "duck",
+     "do": "look:sam"
+    }
+   ]
+  },
+  {
+   "text": "Minute forty seven. One duck for every square meter of land.",
+   "tag": "Minute 47",
+   "set": "desert",
+   "cast": [
+    "many",
+    "sam"
+   ],
+   "at": {
+    "sam": [
+     -7,
+     -3
+    ]
+   },
+   "shot": "follow:sam",
+   "actions": [
+    {
+     "who": "sam",
+     "do": "run",
+     "to": [
+      7,
+      -3
+     ]
+    },
+    {
+     "who": "sam",
+     "do": "panic"
+    },
+    {
+     "who": "many",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Bread is now the only currency.",
+   "set": "stage",
+   "big": "Rich",
+   "cast": [
+    "toaster",
+    "money",
+    "money2"
+   ],
+   "shot": "wide:toaster",
+   "actions": [
+    {
+     "who": "toaster",
+     "do": "dance"
+    },
+    {
+     "who": "toaster",
+     "do": "smug"
+    },
+    {
+     "who": "money",
+     "do": "happy"
+    },
+    {
+     "who": "money2",
+     "do": "happy"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Minute eighty three. The ducks weigh more than planet Earth.",
+   "tag": "Minute 83",
+   "set": "space",
+   "cast": [
+    "bigduck",
+    "earth"
+   ],
+   "at": {
+    "earth": [
+     -1.4,
+     -3.4
+    ],
+    "bigduck": [
+     1.2,
+     3
+    ]
+   },
+   "shot": "wide:earth",
+   "shake": true,
+   "sfx": "boom",
+   "actions": [
+    {
+     "who": "bigduck",
+     "do": "smug"
+    },
+    {
+     "who": "bigduck",
+     "do": "float"
+    },
+    {
+     "who": "earth",
+     "do": "panic"
+    },
+    {
+     "who": "earth",
+     "do": "shrink:0.6"
+    }
+   ]
+  },
+  {
+   "text": "Earth collapses. And in the silence of space, you hear it.",
+   "set": "space",
+   "cast": [
+    "orbiters"
+   ],
+   "fx": "explosion",
+   "shot": "wide:orbiters",
+   "actions": [
+    {
+     "who": "orbiters",
+     "do": "float"
+    }
+   ]
+  },
+  {
+   "text": "Quack.",
+   "voice": "bm_george",
+   "speed": 0.85,
+   "hold": 0.6,
+   "set": "space",
+   "cast": [
+    "duck"
+   ],
+   "at": {
+    "duck": [
+     0,
+     0
+    ]
+   },
+   "shot": "wide:duck",
+   "actions": [
+    {
+     "who": "duck",
+     "do": "tumble"
+    }
+   ]
+  },
+  {
+   "text": "Follow, or minute one starts at your house.",
+   "set": "night",
+   "cast": [
+    "duck"
+   ],
+   "at": {
+    "duck": [
+     0,
+     0
+    ]
+   },
+   "shot": "crash:duck",
+   "actions": [
+    {
+     "who": "duck",
+     "do": "angry"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 """Upload the rendered shorts to YouTube with the YouTube Data API (standard library only).
 
-  python upload_youtube.py DIR [--only ID] [--now] [--privacy public|unlisted|private] [--slots 12,18] [--dry-run]
+  python upload_youtube.py DIR [--only ID] [--now] [--privacy public|unlisted|private] [--dry-run]
 
 DIR holds <id>.mp4 + <id>.json pairs, as attached to a GitHub Release.
 Environment: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (scope youtube.upload) and
@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 TOKEN_URL = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
 UPLOAD_URL = os.environ.get("YT_UPLOAD_URL", "https://www.googleapis.com/upload/youtube/v3/videos")
 TZ = ZoneInfo("America/Sao_Paulo")
+SLOTS = {"story": (12, 18), "brainrot": (15, 21)}   # posting hours, São Paulo time
 CATEGORY = "24"           # Entertainment
 RECORD = "youtube-posts.json"
 
@@ -49,13 +50,16 @@ def upload(path, resource, token):
     return json.loads(request(headers["Location"], data, {**auth, "Content-Type": "video/mp4"}, "PUT")[1])
 
 
-def due_times(slots, n, now):
-    """Today's slots; a slot that has already passed becomes a time shortly after now."""
+def schedule(videos, now):
+    """[(id, "story" or "brainrot"), ...] -> [(id, time), ...] in posting order. Videos over the daily slots are left out.
+    A slot that has already passed becomes a time shortly after now, at least 2 hours after the previous video."""
+    free = {k: list(v) for k, v in SLOTS.items()}
+    picked = sorted((free[kind].pop(0), vid) for vid, kind in videos if free[kind])
     out = []
-    for i in range(n):
-        slot = now.replace(hour=slots[i], minute=0, second=0, microsecond=0)
-        earliest = now + dt.timedelta(minutes=10) if not out else out[-1] + dt.timedelta(hours=2)
-        out.append(max(slot, earliest))
+    for hour, vid in picked:
+        slot = now.replace(hour=hour, minute=0, second=0, microsecond=0)
+        earliest = out[-1][1] + dt.timedelta(hours=2) if out else now + dt.timedelta(minutes=10)
+        out.append((vid, slot if slot >= now + dt.timedelta(minutes=10) else max(slot, earliest)))
     return out
 
 
@@ -78,10 +82,8 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--now", action="store_true", help="publish now with --privacy instead of scheduling")
     ap.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
-    ap.add_argument("--slots", default="12,18", help="posting hours, São Paulo time; one video each")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    slots = [int(h) for h in a.slots.split(",")]
 
     answer = os.environ.get("MADE_FOR_KIDS", "").strip().lower()
     if answer not in ("yes", "no"):
@@ -95,18 +97,23 @@ def main():
     if a.only and a.only not in ids:
         sys.exit(f"No video called {a.only}; this release has: {', '.join(ids)}")
     todo = [i for i in ids if i not in record and a.only in ("", i)]
-    for i in todo[len(slots):]:
-        print(f"::warning::{i} not scheduled: over the {len(slots)} posts a day")
-    todo = todo[:len(slots)]
+    metas = {}
+    for i in todo:
+        with open(os.path.join(a.dir, i + ".json"), encoding="utf-8") as f:
+            metas[i] = json.load(f)
     if not todo:
         print("Nothing new to schedule.")
         return
 
-    dues = [None] * len(todo) if a.now else due_times(slots, len(todo), dt.datetime.now(TZ))
+    if a.now:
+        plan = [(i, None) for i in todo]
+    else:
+        plan = schedule([(i, "brainrot" if metas[i].get("series") == "brainrot" else "story") for i in todo], dt.datetime.now(TZ))
+        for i in set(todo) - {v for v, _ in plan}:
+            print(f"::warning::{i} not scheduled: over the daily number of posts")
     token = None if a.dry_run else access_token()
-    for vid, due in zip(todo, dues):
-        with open(os.path.join(a.dir, vid + ".json"), encoding="utf-8") as f:
-            res = resource(json.load(f), due, a.privacy, answer == "yes")
+    for vid, due in plan:
+        res = resource(metas[vid], due, a.privacy, answer == "yes")
         if a.dry_run:
             print(json.dumps(res, indent=1, ensure_ascii=False))
             continue
