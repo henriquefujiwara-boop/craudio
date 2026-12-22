@@ -1,0 +1,557 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "home-for-break-de-aged",
+ "setting": "town",
+ "accent": "#ff922b",
+ "title": "She Came Home For Break And Turned 15 Again #shorts",
+ "cover": "19 OUTSIDE 15 INSIDE",
+ "description": "Nora is nineteen. She pays bills. Then she walked through her mom's front door, and something terrible happened to her personality.\n\nFollow for a new unhinged story every day.\n\n#homefortheholidays #winterbreak #collegelife #relatable #animation #shorts",
+ "tags": [
+  "home for the holidays",
+  "winter break",
+  "college life",
+  "relatable",
+  "family comedy",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How old do you turn when you walk into your parents' house? 💀",
+ "characters": {
+  "nora": {
+   "skin": "#d9a066",
+   "shirt": "#0ca678",
+   "pants": "#343a40",
+   "hair": "#6b2d1a",
+   "hair_style": "long",
+   "pos": [
+    -3,
+    0
+   ]
+  },
+  "mom": {
+   "skin": "#d9a066",
+   "shirt": "#e8590c",
+   "pants": "#495057",
+   "hair": "#3d1f12",
+   "hair_style": "long",
+   "glasses": true,
+   "pos": [
+    1.4,
+    0.3
+   ]
+  },
+  "nana": {
+   "skin": "#d9a066",
+   "shirt": "#9c36b5",
+   "pants": "#5f3dc4",
+   "hair": "#e9ecef",
+   "glasses": true,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fridge": {
+   "kind": "fridge",
+   "pos": [
+    1.5,
+    1
+   ]
+  },
+  "bill": {
+   "kind": "money",
+   "size": 0.8,
+   "pos": [
+    2,
+    0.4
+   ]
+  },
+  "dog": {
+   "kind": "dog",
+   "size": 0.8,
+   "pos": [
+    2.4,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Nora was nineteen until she opened her mom's front door.",
+   "shot": "follow:nora",
+   "actions": [
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      2.5,
+      0
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "smug"
+    },
+    {
+     "who": "dog",
+     "do": "jump"
+    },
+    {
+     "who": "dog",
+     "do": "look:nora"
+    }
+   ],
+   "cast": [
+    "nora",
+    "dog"
+   ],
+   "at": {
+    "dog": [
+     4.2,
+     0.6
+    ]
+   }
+  },
+  {
+   "text": "At college, she cooks, does laundry, and argues with the electric company.",
+   "shot": "orbit:nora",
+   "actions": [
+    {
+     "who": "nora",
+     "do": "flex"
+    },
+    {
+     "who": "nora",
+     "do": "smug"
+    },
+    {
+     "who": "bill",
+     "do": "sad"
+    }
+   ],
+   "set": "city",
+   "cast": [
+    "nora",
+    "bill"
+   ],
+   "at": {
+    "nora": [
+     -0.8,
+     0
+    ],
+    "bill": [
+     0.9,
+     0.3
+    ]
+   },
+   "big": "Adult"
+  },
+  {
+   "text": "Four seconds at home, and she forgot how a fridge works.",
+   "shot": "two:nora,fridge",
+   "actions": [
+    {
+     "who": "nora",
+     "do": "shocked"
+    },
+    {
+     "who": "nora",
+     "do": "shrink:0.75"
+    },
+    {
+     "who": "nora",
+     "do": "look:fridge"
+    },
+    {
+     "who": "fridge",
+     "do": "shake"
+    },
+    {
+     "who": "fridge",
+     "do": "look:nora"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "nora",
+    "fridge"
+   ],
+   "at": {
+    "nora": [
+     -1,
+     0
+    ],
+    "fridge": [
+     1.2,
+     0.7
+    ]
+   },
+   "tag": "4 seconds later",
+   "counter": {
+    "from": 19,
+    "to": 15,
+    "prefix": "AGE "
+   },
+   "sfx": "fart"
+  },
+  {
+   "text": "Mom! There's no food!",
+   "shot": "crash:nora",
+   "actions": [
+    {
+     "who": "nora",
+     "do": "angry"
+    },
+    {
+     "who": "nora",
+     "do": "panic"
+    },
+    {
+     "who": "fridge",
+     "do": "sad"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "nora",
+    "fridge"
+   ],
+   "at": {
+    "nora": [
+     -0.8,
+     0
+    ],
+    "fridge": [
+     1.3,
+     0.9
+    ]
+   },
+   "voice": "af_bella",
+   "talker": "nora"
+  },
+  {
+   "text": "The fridge was so full it could barely breathe.",
+   "shot": "close:fridge",
+   "actions": [
+    {
+     "who": "fridge",
+     "do": "shocked"
+    },
+    {
+     "who": "fridge",
+     "do": "nod"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "fridge"
+   ],
+   "at": {
+    "fridge": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "text": "By day two, she was slamming doors she does not even have at college.",
+   "shot": "two:nora,mom",
+   "actions": [
+    {
+     "who": "nora",
+     "do": "angry"
+    },
+    {
+     "who": "nora",
+     "do": "shake"
+    },
+    {
+     "who": "mom",
+     "do": "shocked"
+    },
+    {
+     "who": "mom",
+     "do": "look:nora"
+    }
+   ],
+   "set": "bedroom",
+   "cast": [
+    "nora",
+    "mom"
+   ],
+   "at": {
+    "nora": [
+     -1.2,
+     0
+    ],
+    "mom": [
+     1.2,
+     0.3
+    ]
+   },
+   "tag": "Day 2",
+   "shake": true,
+   "sfx": "boom"
+  },
+  {
+   "text": "You pay rent, Nora. Act your age!",
+   "shot": "low:mom",
+   "actions": [
+    {
+     "who": "mom",
+     "do": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "flex"
+    },
+    {
+     "who": "mom",
+     "do": "talk"
+    },
+    {
+     "who": "nora",
+     "do": "sit"
+    },
+    {
+     "who": "nora",
+     "do": "sad"
+    }
+   ],
+   "set": "bedroom",
+   "cast": [
+    "nora",
+    "mom"
+   ],
+   "at": {
+    "nora": [
+     -1.3,
+     0.5
+    ],
+    "mom": [
+     0.3,
+     0
+    ]
+   },
+   "voice": "af_heart",
+   "talker": "mom"
+  },
+  {
+   "text": "Then they drove to Nana's house, and Mom touched the doorknob.",
+   "shot": "pull:mom",
+   "actions": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      1.2,
+      0
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "think"
+    },
+    {
+     "who": "nora",
+     "do": "look:mom"
+    },
+    {
+     "who": "dog",
+     "do": "tumble"
+    }
+   ],
+   "set": "night",
+   "cast": [
+    "mom",
+    "nora",
+    "dog"
+   ],
+   "at": {
+    "mom": [
+     -0.6,
+     0
+    ],
+    "nora": [
+     -2,
+     0.5
+    ],
+    "dog": [
+     3,
+     0.6
+    ]
+   },
+   "tag": "Day 3",
+   "sfx": "ding"
+  },
+  {
+   "text": "Ugh! You never let me do anything!",
+   "shot": "crash:mom",
+   "actions": [
+    {
+     "who": "mom",
+     "do": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "panic"
+    },
+    {
+     "who": "nora",
+     "do": "shocked"
+    },
+    {
+     "who": "nora",
+     "do": "look:mom"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "mom",
+    "nora"
+   ],
+   "at": {
+    "mom": [
+     0,
+     0
+    ],
+    "nora": [
+     -1.9,
+     0.6
+    ]
+   },
+   "voice": "af_heart",
+   "talker": "mom",
+   "counter": {
+    "from": 48,
+    "to": 15,
+    "prefix": "AGE "
+   }
+  },
+  {
+   "text": "Nana looked at her two teenagers, and slowly put on her coat.",
+   "shot": "wide:nora,nana,mom",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "shake"
+    },
+    {
+     "who": "nana",
+     "do": "walk",
+     "to": [
+      0.2,
+      -0.4
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "angry"
+    },
+    {
+     "who": "nora",
+     "do": "look:mom"
+    },
+    {
+     "who": "mom",
+     "do": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "look:nora"
+    }
+   ],
+   "set": "room",
+   "at": {
+    "nora": [
+     -1.8,
+     0.3
+    ],
+    "nana": [
+     0,
+     0.2
+    ],
+    "mom": [
+     1.8,
+     0.3
+    ]
+   },
+   "cast": [
+    "nora",
+    "mom",
+    "nana"
+   ]
+  },
+  {
+   "text": "I'm going to my mother's.",
+   "shot": "close:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "talk"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "nana"
+   ],
+   "at": {
+    "nana": [
+     0,
+     0
+    ]
+   },
+   "voice": "bf_emma",
+   "talker": "nana",
+   "speed": 0.95,
+   "hold": 0.5
+  },
+  {
+   "text": "Follow, or you're grounded.",
+   "shot": "crash:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "angry"
+    },
+    {
+     "who": "nana",
+     "do": "nod"
+    },
+    {
+     "who": "nora",
+     "do": "collapse"
+    },
+    {
+     "who": "mom",
+     "do": "shocked"
+    }
+   ],
+   "set": "town",
+   "cast": [
+    "nana",
+    "nora",
+    "mom"
+   ],
+   "at": {
+    "nana": [
+     0,
+     -0.4
+    ],
+    "nora": [
+     -2,
+     0.6
+    ],
+    "mom": [
+     2,
+     0.6
+    ]
+   }
+  }
+ ]
+}
