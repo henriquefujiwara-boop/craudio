@@ -4,17 +4,26 @@ This is what the scheduled Claude run does each morning. It only writes scripts.
 GitHub Actions (`.github/workflows/render-3d.yml`) animates them in Blender (about 30 to 40 minutes)
 and publishes a Release named `shorts3d-<date>`.
 
-1. Get ideas. Use web search for what people are talking about in the last 1 to 3 days (Google Trends,
-   Reddit front page, Wikipedia's most-read pages) and turn one relatable, everyday angle into a tiny
-   original story: school, neighbors, a new gadget, weather, a holiday, pets, a strange fact.
+**Audience: 16 to 20 year olds.** The channel is declared "not made for kids", so every story must really be
+for older teens and young adults, never for children.
+
+1. Get ideas. Use web search for what 16 to 20 year olds are joking about in the last 1 to 3 days (meme
+   roundups, Reddit, Google Trends) and turn one angle into a tiny original story: group chats, exams, first
+   job, being broke, dating, roommates, gym, driving test, doomscrolling, screen time, AI, parents texting.
+   Absurd, chaotic "brainrot" humor is welcome: fast escalation, deadpan narration, an unhinged twist.
+   Keep it well made: one clear idea, a real setup and payoff, and lines that make sense without the meme.
+   Use at most one or two current slang words per story, and only if they are still in use.
+   Lead characters are 16 or older. No toys, playgrounds, primary school or nursery-style lessons.
+   Keep it advertiser-friendly: no swearing, sexual content, drugs, gore or dangerous stunts.
    The stories are fiction with original characters. Never use real people, brands, game/movie
    characters or anything that looks like Roblox, Minecraft or another game's IP.
    Skip politics, tragedies, crime, gossip and medical advice.
 2. Write **2** stories, each different from the last 14 days in `scripts/done/` (style "blocks").
-   Good shapes: a twist ending, a wholesome payoff, a funny misunderstanding, "In this town..." setups.
+   Good shapes: a twist ending, a small problem that spirals, a funny misunderstanding, an absurd rule everyone obeys.
 3. For each story, write `scripts/queue/<id>.json` (file name MUST equal the "id") in the format below.
    - 8 to 12 scenes, 30 to 50 seconds total (about 80 to 130 spoken words). One sentence per scene.
-   - Scene 1 is the hook ("In this town, ..."), no greeting. Final scene: a short, varied call to follow.
+   - Scene 1 is the hook, no greeting: start in the middle of the problem, in under 12 words. Vary the opening.
+     Something new must happen every scene. Final scene: the punchline plus a very short, varied call to follow.
    - 2 to 4 characters. Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
      and a start "pos" [x, y]. Characters stand on the sidewalk: x from -8 to 8, y from 0 to 0.6.
      Keep them at least 2 apart. Vary names and colors from earlier stories.
@@ -24,11 +33,17 @@ and publishes a Release named `shorts3d-<date>`.
    - `actions`: list of {"who": key, "do": ...}. "do" is one of walk, run (both need "to": [x, y]),
      wave, point:<key>, look:<key>, shocked, jump, happy, dance, sad, angry, think, laugh, sit, talk.
      Give every visible character something to do in every scene.
-   - Narration uses the main "voice". A character's spoken line gets "voice" (e.g. "en-US-AnaNeural"
-     for a kid, "en-US-AriaNeural", "en-US-GuyNeural", "en-US-JennyNeural") and "talker": key.
+   - Narration uses the main "voice". A character's spoken line gets "voice" (e.g. "en-US-AriaNeural",
+     "en-US-GuyNeural", "en-US-JennyNeural"; not the child voice "en-US-AnaNeural") and "talker": key.
    - `cover`: 2 to 4 punchy words for the first frame. `pin_comment`: a short question that invites replies.
-   - Title: under 70 characters, curiosity-driven, ending with #shorts. Description: 1 to 2 sentences
-     plus 3 to 5 hashtags. Tags: 5 to 8.
+   - Title: under 70 characters, curiosity-driven, ending with #shorts. Tags: 5 to 8.
+   - Description (it goes on YouTube as written): 2 to 3 short sentences that tease the story without
+     giving away the ending, then a line inviting people to follow, then a line with 4 to 6 hashtags.
+     Use web search to pick hashtags that are active now and truly match the story: 2 or 3 about its topic,
+     1 or 2 about the format (such as #animation or #comedy) and #shorts. The 3 most relevant go first.
+     No unrelated trending hashtags: YouTube can remove videos for misleading ones.
+     Use "\n\n" between the parts.
+     No links and no < or > characters.
 4. Commit only the new files in `scripts/queue/` with the message "Daily scripts YYYY-MM-DD" and push
    to `main` (`git push origin HEAD:main`). The push starts the render workflow.
 
@@ -36,14 +51,14 @@ Never upload to YouTube, change the workflow, or touch secrets.
 
 ```json
 {
-  "id": "town-that-never-waved",
+  "id": "group-chat-of-doom",
   "style": "blocks",
   "setting": "town",
-  "title": "The Town Where Nobody Said Hi #shorts",
-  "cover": "NOBODY HERE SAYS HI",
-  "description": "One kid, one wave, one very grumpy neighbor. #animation #story #shorts",
-  "tags": ["animation", "short story", "3d animation", "wholesome", "shorts"],
-  "pin_comment": "Who's the Leo on your street? 👋",
+  "title": "He Typed K And The Group Chat Collapsed #shorts",
+  "cover": "HE JUST SAID K",
+  "description": "Leo sent one letter. Mia called an emergency meeting. It got worse from there.\n\nFollow for a new unhinged story every day.\n\n#groupchat #relatable #comedy #animation #shorts",
+  "tags": ["group chat", "relatable", "comedy", "animation", "3d animation", "shorts"],
+  "pin_comment": "Who's the 'k' person in your group chat? 💀",
   "accent": "#ffd60a",
   "voice": "en-US-AndrewNeural",
   "characters": {
@@ -51,10 +66,10 @@ Never upload to YouTube, change the workflow, or touch secrets.
     "leo": {"skin": "#c68642", "shirt": "#4361ee", "pants": "#22223b", "hair": "#111111", "pos": [3, 0.3]}
   },
   "scenes": [
-    {"text": "In this town, nobody ever said hi.", "shot": "wide:mia,leo",
+    {"text": "Leo typed one letter, and the group chat collapsed.", "shot": "wide:mia,leo",
      "actions": [{"who": "mia", "do": "walk", "to": [-1, 0]}, {"who": "leo", "do": "angry"}]},
-    {"text": "You waved!", "voice": "en-US-AnaNeural", "talker": "mia", "shot": "close:mia",
-     "actions": [{"who": "mia", "do": "jump"}, {"who": "leo", "do": "wave"}]}
+    {"text": "Did you just say K?", "voice": "en-US-AriaNeural", "talker": "mia", "shot": "close:mia",
+     "actions": [{"who": "mia", "do": "shocked"}, {"who": "leo", "do": "think"}]}
   ]
 }
 ```

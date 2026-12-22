@@ -16,7 +16,16 @@ The whole pipeline is free and runs in the cloud, so your PC can stay off.
    - moves the rendered scripts to `scripts/done/`.
 
 No music is added by default. To add some, pass `--music` with a YouTube Audio Library track.
-Nothing is uploaded to YouTube automatically.
+
+## YouTube uploads
+
+`.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which uploads the day's two 3D shorts with
+YouTube's own free API. They go public at 12:00 and 18:00 São Paulo time, with each script's title, description and tags.
+It needs three repo secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`), from a Google Cloud
+"Personal mode" app created with the Google account that owns the channel, and a "yes" or "no" for
+`MADE_FOR_KIDS` in the workflow file.
+Automatic uploads are off until the `workflow_run` trigger in the workflow file is uncommented.
+To test one video, run the workflow by hand: it posts as unlisted unless you choose otherwise.
 
 ## Run by hand (any machine with Python 3.10+ and ffmpeg)
 
