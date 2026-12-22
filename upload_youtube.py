@@ -1,85 +1,54 @@
-"""Schedule the rendered shorts on YouTube through Buffer's API (standard library only).
+"""Upload the rendered shorts to YouTube with the YouTube Data API (standard library only).
 
   python upload_youtube.py DIR [--only ID] [--now] [--privacy public|unlisted|private] [--dry-run]
 
 DIR holds <id>.mp4 + <id>.json pairs, as attached to a GitHub Release.
-Environment: BUFFER_API_KEY, MADE_FOR_KIDS ("yes" or "no", the channel owner's answer; there is no default),
-optional BUFFER_CHANNEL_ID (needed only if the Buffer account has several YouTube channels).
-DIR/buffer-posts.json records what was scheduled, so a second run never posts a video twice.
+Environment: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (scope youtube.upload) and
+MADE_FOR_KIDS ("yes" or "no", the channel owner's answer; there is no default).
+Without --now, videos go up private and YouTube makes them public at the posting hours.
+DIR/youtube-posts.json records what was uploaded, so a second run never posts a video twice.
 """
-import argparse, base64, datetime as dt, glob, json, os, sys, time, urllib.error, urllib.request
+import argparse, datetime as dt, glob, json, os, sys, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
-API = os.environ.get("BUFFER_API_URL", "https://api.buffer.com")
-UPLOADS = os.environ.get("BUFFER_UPLOAD_URL", "https://uploads.buffer.com/uploads")
+TOKEN_URL = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
+UPLOAD_URL = os.environ.get("YT_UPLOAD_URL", "https://www.googleapis.com/upload/youtube/v3/videos")
 TZ = ZoneInfo("America/Sao_Paulo")
 SLOTS = (12, 18)          # posting hours, São Paulo time
-MAX_POSTS = len(SLOTS)    # Buffer's free plan allows 2 YouTube posts per 24 hours
+MAX_POSTS = len(SLOTS)
 CATEGORY = "24"           # Entertainment
-RECORD = "buffer-posts.json"
-
-CREATE = """mutation Create($input: CreatePostInput!) {
-  createPost(input: $input) {
-    ... on PostActionSuccess { post { id } }
-    ... on MutationError { message }
-  }
-}"""
+RECORD = "youtube-posts.json"
 
 
-def request(url, data, headers):
-    req = urllib.request.Request(url, data=data, method="POST", headers={
-        "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"].strip(),
-        "User-Agent": "shorts-uploader", **headers})
+def request(url, data, headers, method="POST"):
     try:
-        with urllib.request.urlopen(req, timeout=180) as r:
-            return json.load(r)
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=headers),
+                                    timeout=300) as r:
+            return r.headers, r.read()
     except urllib.error.HTTPError as e:
-        sys.exit(f"Buffer answered {e.code}: {e.read().decode(errors='replace')[:500]}")
+        sys.exit(f"Google answered {e.code}: {e.read().decode(errors='replace')[:600]}")
 
 
-def gql(query, variables=None):
-    r = request(API, json.dumps({"query": query, "variables": variables or {}}).encode(),
-                {"Content-Type": "application/json"})
-    if r.get("errors"):
-        sys.exit("Buffer error: " + "; ".join(e.get("message", "?") for e in r["errors"]))
-    return r["data"]
+def access_token():
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if missing:
+        sys.exit("Missing secrets: " + ", ".join(missing))
+    body = urllib.parse.urlencode({
+        "grant_type": "refresh_token", "client_id": os.environ["YT_CLIENT_ID"].strip(),
+        "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip()}).encode()
+    return json.loads(request(TOKEN_URL, body, {})[1])["access_token"]
 
 
-def find_channel():
-    """Return (organization id, channel id) of the YouTube channel to post to."""
-    want = os.environ.get("BUFFER_CHANNEL_ID", "").strip()
-    found = []
-    for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
-        chans = gql("query C($input: ChannelsInput!) { channels(input: $input) { id name service } }",
-                    {"input": {"organizationId": org["id"]}})["channels"]
-        found += [(org["id"], c) for c in chans if c["service"].lower() == "youtube"]
-    if want:
-        found = [f for f in found if f[1]["id"] == want]
-    if len(found) != 1:
-        sys.exit(f"Expected one YouTube channel in Buffer, found {len(found)}: "
-                 + ", ".join(f"{c['name']} ({c['id']})" for _, c in found)
-                 + ". Connect YouTube in Buffer, or set BUFFER_CHANNEL_ID.")
-    return found[0][0], found[0][1]["id"]
-
-
-def upload(path, org):
-    b64 = lambda s: base64.b64encode(s.encode()).decode()
+def upload(path, resource, token):
+    """Resumable upload: send the details first, then the file to the address YouTube returns."""
+    auth = {"Authorization": "Bearer " + token}
     with open(path, "rb") as f:
-        body = f.read()
-    asset = request(UPLOADS, body, {
-        "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream",
-        "Upload-Length": str(len(body)),
-        "Upload-Metadata": f"filename {b64(os.path.basename(path))},organizationId {b64(org)}"})
-    wait = 5
-    while asset.get("status") == "processing" and wait <= 160:
-        time.sleep(wait)
-        wait *= 2
-        edges = gql("query A($input: AssetsInput!) { assets(input: $input) { edges { node { id status } } } }",
-                    {"input": {"organizationId": org, "ids": [asset["id"]]}})["assets"]["edges"]
-        asset = edges[0]["node"] if edges else asset
-    if asset.get("status") != "ready":
-        sys.exit(f"Buffer could not process {path}: {asset.get('status')}")
-    return asset["id"]
+        data = f.read()
+    headers, _ = request(UPLOAD_URL + "?uploadType=resumable&part=snippet,status", json.dumps(resource).encode(),
+                         {**auth, "Content-Type": "application/json; charset=UTF-8",
+                          "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(data))})
+    return json.loads(request(headers["Location"], data, {**auth, "Content-Type": "video/mp4"}, "PUT")[1])
 
 
 def due_times(n, now):
@@ -92,25 +61,24 @@ def due_times(n, now):
     return out
 
 
-def post_input(meta, channel, asset, due, privacy, kids):
+def resource(meta, due, privacy, kids):
     title = " ".join(meta["title"].split())
     if not title or len(title) > 100:
         sys.exit(f"Title must be 1 to 100 characters: {title!r}")
-    inp = {"channelId": channel, "text": meta["description"].strip()[:5000],
-           "schedulingType": "automatic", "mode": "customScheduled" if due else "shareNow",
-           "needsApproval": False, "assets": [{"video": {"id": asset}}],
-           "metadata": {"youtube": {"title": title, "categoryId": CATEGORY, "privacy": privacy,
-                                    "madeForKids": kids, "type": "short"}}}
-    if due:
-        inp["dueAt"] = due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    return inp
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": kids}
+    if due:   # YouTube only accepts publishAt on a private video, and makes it public at that time
+        status.update(privacyStatus="private",
+                      publishAt=due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    return {"snippet": {"title": title, "description": meta["description"].strip(), "tags": meta.get("tags") or [],
+                        "categoryId": CATEGORY, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+            "status": status}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dir")
     ap.add_argument("--only", default="")
-    ap.add_argument("--now", action="store_true")
+    ap.add_argument("--now", action="store_true", help="publish now with --privacy instead of scheduling")
     ap.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -128,29 +96,27 @@ def main():
         sys.exit(f"No video called {a.only}; this release has: {', '.join(ids)}")
     todo = [i for i in ids if i not in record and a.only in ("", i)]
     for i in todo[MAX_POSTS:]:
-        print(f"::warning::{i} not scheduled: over the {MAX_POSTS} posts a day of Buffer's free plan")
+        print(f"::warning::{i} not scheduled: over the {MAX_POSTS} posts a day")
     todo = todo[:MAX_POSTS]
     if not todo:
         print("Nothing new to schedule.")
         return
 
-    org, channel = ("org", "channel") if a.dry_run else find_channel()
     dues = [None] * len(todo) if a.now else due_times(len(todo), dt.datetime.now(TZ))
+    token = None if a.dry_run else access_token()
     for vid, due in zip(todo, dues):
         with open(os.path.join(a.dir, vid + ".json"), encoding="utf-8") as f:
-            meta = json.load(f)
-        inp = post_input(meta, channel, "asset", due, a.privacy, answer == "yes")
+            res = resource(json.load(f), due, a.privacy, answer == "yes")
         if a.dry_run:
-            print(json.dumps(inp, indent=1, ensure_ascii=False))
+            print(json.dumps(res, indent=1, ensure_ascii=False))
             continue
-        inp["assets"][0]["video"]["id"] = upload(os.path.join(a.dir, vid + ".mp4"), org)
-        res = gql(CREATE, {"input": inp})["createPost"]
-        if not res.get("post"):
-            sys.exit(f"Buffer refused {vid}: {res.get('message')}")
-        record[vid] = {"post": res["post"]["id"], "due": inp.get("dueAt", "now"), "privacy": a.privacy}
-        with open(record_path, "w") as f:   # saved after every post, so a later failure can't cause a repeat
+        done = upload(os.path.join(a.dir, vid + ".mp4"), res, token)
+        record[vid] = {"video": done["id"], "publish_at": res["status"].get("publishAt", "now")}
+        with open(record_path, "w") as f:   # saved after every video, so a later failure can't cause a repeat
             json.dump(record, f, indent=1)
-        print(f"Scheduled {vid} for {due.strftime('%Y-%m-%d %H:%M') if due else 'now'} ({a.privacy})")
+        when = f"goes public {due:%Y-%m-%d %H:%M} São Paulo" if due else a.privacy
+        print(f"Uploaded {vid} to {done.get('snippet', {}).get('channelTitle', '?')}: "
+              f"https://youtu.be/{done['id']} ({when})")
 
 
 if __name__ == "__main__":

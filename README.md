@@ -19,9 +19,11 @@ No music is added by default. To add some, pass `--music` with a YouTube Audio L
 
 ## YouTube uploads
 
-`.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which schedules the day's two 3D shorts
-through [Buffer](https://buffer.com) (free plan) at 12:00 and 18:00 São Paulo time, with each script's title and description.
-It needs the repo secret `BUFFER_API_KEY` and a "yes" or "no" for `MADE_FOR_KIDS` in the workflow file.
+`.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which uploads the day's two 3D shorts with
+YouTube's own free API. They go public at 12:00 and 18:00 São Paulo time, with each script's title, description and tags.
+It needs three repo secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`), from a Google Cloud
+"Personal mode" app created with the Google account that owns the channel, and a "yes" or "no" for
+`MADE_FOR_KIDS` in the workflow file.
 Automatic uploads are off until the repo variable `AUTO_UPLOAD` is set to `on`.
 To test one video, run the workflow by hand: it posts as unlisted unless you choose otherwise.
 

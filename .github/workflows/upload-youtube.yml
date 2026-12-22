@@ -1,6 +1,6 @@
 name: Upload to YouTube
 
-# Schedules the day's shorts on YouTube through Buffer (see upload_youtube.py).
+# Uploads the day's shorts to YouTube (see upload_youtube.py).
 # Automatic runs start after "Render 3D shorts" and only when the repo variable AUTO_UPLOAD is "on".
 # A manual run posts one video straight away, unlisted by default, as a test.
 on:
@@ -21,7 +21,7 @@ on:
         default: unlisted
 
 permissions:
-  contents: write   # to attach buffer-posts.json to the release
+  contents: write   # to attach youtube-posts.json to the release
 
 concurrency:
   group: upload-youtube
@@ -54,11 +54,12 @@ jobs:
           if [ -z "$TAG" ]; then echo "No new release to upload."; exit 0; fi
           gh release download "$TAG" --dir videos
 
-      - name: Schedule on YouTube
+      - name: Upload to YouTube
         if: steps.get.outputs.tag != ''
         env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           ID: ${{ inputs.id }}
           PRIVACY: ${{ inputs.privacy }}
         run: |
@@ -74,6 +75,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.get.outputs.tag }}
         run: |
-          if [ -f videos/buffer-posts.json ]; then
-            gh release upload "$TAG" videos/buffer-posts.json --clobber
+          if [ -f videos/youtube-posts.json ]; then
+            gh release upload "$TAG" videos/youtube-posts.json --clobber
           fi
