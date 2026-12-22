@@ -1,0 +1,79 @@
+name: Upload to YouTube
+
+# Schedules the day's shorts on YouTube through Buffer (see upload_youtube.py).
+# Automatic runs start after "Render 3D shorts" and only when the repo variable AUTO_UPLOAD is "on".
+# A manual run posts one video straight away, unlisted by default, as a test.
+on:
+  workflow_run:
+    workflows: ["Render 3D shorts"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Video id, for example pack-light-for-grandma"
+        required: true
+      tag:
+        description: "Release tag (empty = newest shorts3d release)"
+        default: ""
+      privacy:
+        type: choice
+        options: [unlisted, private, public]
+        default: unlisted
+
+permissions:
+  contents: write   # to attach buffer-posts.json to the release
+
+concurrency:
+  group: upload-youtube
+  cancel-in-progress: false
+
+env:
+  MADE_FOR_KIDS: ""   # "yes" or "no": the channel owner's answer. Nothing is posted while this is empty.
+
+jobs:
+  upload:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTO_UPLOAD == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the videos
+        id: get
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          SINCE: ${{ github.event.workflow_run.created_at }}
+        run: |
+          if [ -z "$TAG" ]; then
+            # an automatic run only takes a release made by the render that triggered it
+            TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=20" | jq -r --arg since "$SINCE" \
+              '[.[] | select((.tag_name | startswith("shorts3d-")) and .published_at >= $since)] | sort_by(.published_at) | last | .tag_name // ""')
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if [ -z "$TAG" ]; then echo "No new release to upload."; exit 0; fi
+          gh release download "$TAG" --dir videos
+
+      - name: Schedule on YouTube
+        if: steps.get.outputs.tag != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          ID: ${{ inputs.id }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          if [ -n "$ID" ]; then
+            python3 upload_youtube.py videos --only "$ID" --now --privacy "$PRIVACY"
+          else
+            python3 upload_youtube.py videos
+          fi
+
+      - name: Remember what was posted
+        if: always() && steps.get.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.get.outputs.tag }}
+        run: |
+          if [ -f videos/buffer-posts.json ]; then
+            gh release upload "$TAG" videos/buffer-posts.json --clobber
+          fi

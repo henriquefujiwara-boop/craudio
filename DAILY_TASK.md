@@ -27,8 +27,11 @@ and publishes a Release named `shorts3d-<date>`.
    - Narration uses the main "voice". A character's spoken line gets "voice" (e.g. "en-US-AnaNeural"
      for a kid, "en-US-AriaNeural", "en-US-GuyNeural", "en-US-JennyNeural") and "talker": key.
    - `cover`: 2 to 4 punchy words for the first frame. `pin_comment`: a short question that invites replies.
-   - Title: under 70 characters, curiosity-driven, ending with #shorts. Description: 1 to 2 sentences
-     plus 3 to 5 hashtags. Tags: 5 to 8.
+   - Title: under 70 characters, curiosity-driven, ending with #shorts. Tags: 5 to 8.
+   - Description (it goes on YouTube as written): 2 to 3 short sentences that tease the story without
+     giving away the ending, then a line inviting people to follow, then a line with 4 to 6 hashtags.
+     Put the 3 most relevant hashtags first and include #shorts. Use "\n\n" between the parts.
+     No links and no < or > characters.
 4. Commit only the new files in `scripts/queue/` with the message "Daily scripts YYYY-MM-DD" and push
    to `main` (`git push origin HEAD:main`). The push starts the render workflow.
 
@@ -41,7 +44,7 @@ Never upload to YouTube, change the workflow, or touch secrets.
   "setting": "town",
   "title": "The Town Where Nobody Said Hi #shorts",
   "cover": "NOBODY HERE SAYS HI",
-  "description": "One kid, one wave, one very grumpy neighbor. #animation #story #shorts",
+  "description": "Mia waves at everyone. Leo has never waved back. Today she has a plan.\n\nFollow for a tiny new story every day.\n\n#animation #story #wholesome #funny #shorts",
   "tags": ["animation", "short story", "3d animation", "wholesome", "shorts"],
   "pin_comment": "Who's the Leo on your street? 👋",
   "accent": "#ffd60a",
