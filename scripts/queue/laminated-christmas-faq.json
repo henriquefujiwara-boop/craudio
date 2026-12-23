@@ -1,0 +1,503 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "laminated-christmas-faq",
+ "setting": "room",
+ "accent": "#ff8787",
+ "speed": 1.12,
+ "title": "He Brought A Laminated FAQ To Christmas Dinner #shorts",
+ "cover": "READ THE FAQ",
+ "description": "Same relatives, same nine questions, every single year. This time Enzo came with paperwork. Nobody warned him about Grandma.\n\nFollow for a new unhinged story every day.\n\n#christmasdinner #familygathering #relatives #comedy #animation #shorts",
+ "tags": [
+  "christmas dinner",
+  "family gathering",
+  "awkward relatives",
+  "relatable",
+  "funny story",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Which question are you getting this year? Mine is number one 🎄",
+ "characters": {
+  "enzo": {
+   "skin": "#e0ac7e",
+   "shirt": "#4263eb",
+   "pants": "#2b2b3a",
+   "hair": "#241812",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "vera": {
+   "skin": "#e0ac7e",
+   "shirt": "#c2255c",
+   "pants": "#5c3b6e",
+   "hair": "#8f3b1b",
+   "pos": [
+    1.4,
+    0.3
+   ],
+   "hair_style": "long"
+  },
+  "beto": {
+   "skin": "#c98f62",
+   "shirt": "#66a80f",
+   "pants": "#4a3728",
+   "hair": "#4d4d55",
+   "pos": [
+    1.3,
+    0
+   ],
+   "hat": "#e03131"
+  },
+  "gran": {
+   "skin": "#e0ac7e",
+   "shirt": "#e03131",
+   "pants": "#2f5d3a",
+   "hair": "#f1f3f5",
+   "pos": [
+    1.3,
+    0
+   ],
+   "glasses": true,
+   "hair_style": "long"
+  },
+  "line": {
+   "skin": "#c98f62",
+   "shirt": "#e8590c",
+   "pants": "#5c3b6e",
+   "hair": "#adb5bd",
+   "pos": [
+    0,
+    4
+   ],
+   "glasses": true,
+   "hat": "#e03131",
+   "count": 14,
+   "size": 0.85,
+   "area": [
+    8,
+    3
+   ]
+  },
+  "turkey": {
+   "kind": "chicken",
+   "size": 0.9,
+   "color": "#b5651d",
+   "pos": [
+    2,
+    0.5
+   ]
+  },
+  "dog": {
+   "kind": "dog",
+   "size": 0.8,
+   "color": "#f1e3c6",
+   "pos": [
+    -2,
+    0.5
+   ]
+  },
+  "plates": {
+   "kind": "burger",
+   "count": 9,
+   "size": 0.5,
+   "area": [
+    5,
+    1.6
+   ],
+   "pos": [
+    0,
+    2.4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Enzo walked into Christmas dinner with a laminated FAQ.",
+   "shot": "follow:enzo",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "walk",
+     "to": [
+      0.4,
+      0
+     ]
+    },
+    {
+     "who": "enzo",
+     "do": "smug"
+    },
+    {
+     "who": "dog",
+     "do": "happy"
+    }
+   ],
+   "cast": [
+    "enzo",
+    "dog"
+   ],
+   "at": {
+    "enzo": [
+     -4,
+     0
+    ],
+    "dog": [
+     2,
+     0.7
+    ]
+   }
+  },
+  {
+   "text": "Every year, the same nine relatives asked the same nine questions.",
+   "shot": "wide:enzo",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "think"
+    },
+    {
+     "who": "line",
+     "do": "jump"
+    }
+   ],
+   "cast": [
+    "enzo",
+    "line"
+   ],
+   "at": {
+    "enzo": [
+     0,
+     -0.6
+    ],
+    "line": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "text": "So! Any girlfriend yet?",
+   "shot": "crash:vera",
+   "actions": [
+    {
+     "who": "vera",
+     "do": "happy"
+    },
+    {
+     "who": "enzo",
+     "do": "sad"
+    }
+   ],
+   "cast": [
+    "vera",
+    "enzo"
+   ],
+   "at": {
+    "vera": [
+     0,
+     0
+    ],
+    "enzo": [
+     -2,
+     0.8
+    ]
+   },
+   "voice": "af_bella",
+   "talker": "vera",
+   "sfx": "ding"
+  },
+  {
+   "text": "Question one. No. Question two. Also no.",
+   "shot": "low:enzo",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "shake"
+    },
+    {
+     "who": "vera",
+     "do": "shocked"
+    }
+   ],
+   "cast": [
+    "enzo",
+    "vera"
+   ],
+   "at": {
+    "enzo": [
+     0,
+     0
+    ],
+    "vera": [
+     2,
+     0.8
+    ]
+   },
+   "voice": "am_puck",
+   "talker": "enzo"
+  },
+  {
+   "text": "Uncle Beto asked what his degree is for. That was on the back.",
+   "shot": "two:enzo,beto",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "point:beto"
+    },
+    {
+     "who": "beto",
+     "do": "think"
+    },
+    {
+     "who": "beto",
+     "do": "look:enzo"
+    }
+   ],
+   "cast": [
+    "enzo",
+    "beto"
+   ],
+   "at": {
+    "enzo": [
+     -1.2,
+     0
+    ],
+    "beto": [
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "text": "By dessert, there was a line. People took numbers.",
+   "shot": "pull:enzo",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "talk"
+    },
+    {
+     "who": "line",
+     "do": "jump"
+    },
+    {
+     "who": "turkey",
+     "do": "happy"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "enzo",
+    "line",
+    "turkey"
+   ],
+   "at": {
+    "enzo": [
+     0,
+     -0.4
+    ],
+    "line": [
+     0,
+     3
+    ],
+    "turkey": [
+     -1.9,
+     0.3
+    ]
+   },
+   "counter": {
+    "from": 1,
+    "to": 21,
+    "prefix": "NOW SERVING "
+   }
+  },
+  {
+   "text": "Then Grandma pulled number twenty two. The room went silent.",
+   "shot": "low:gran",
+   "actions": [
+    {
+     "who": "gran",
+     "do": "smug"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "gran"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ]
+   },
+   "big": "22",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Are you eating enough?",
+   "shot": "close:gran",
+   "actions": [
+    {
+     "who": "gran",
+     "do": "nod"
+    }
+   ],
+   "cast": [
+    "gran"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ]
+   },
+   "voice": "bf_emma",
+   "talker": "gran"
+  },
+  {
+   "text": "Enzo checked the front. He checked the back. He had nothing.",
+   "shot": "orbit:enzo",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "panic"
+    },
+    {
+     "who": "dog",
+     "do": "sad"
+    }
+   ],
+   "cast": [
+    "enzo",
+    "dog"
+   ],
+   "at": {
+    "enzo": [
+     0,
+     0
+    ],
+    "dog": [
+     -1.8,
+     0.6
+    ]
+   },
+   "sfx": "alarm"
+  },
+  {
+   "text": "Grandma slid her own form across the table. Laminated.",
+   "shot": "two:gran,enzo",
+   "actions": [
+    {
+     "who": "gran",
+     "do": "point:enzo"
+    },
+    {
+     "who": "gran",
+     "do": "smug"
+    },
+    {
+     "who": "enzo",
+     "do": "shocked"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "gran",
+    "enzo"
+   ],
+   "at": {
+    "gran": [
+     1.2,
+     0
+    ],
+    "enzo": [
+     -1.2,
+     0
+    ]
+   }
+  },
+  {
+   "text": "Four plates. Minimum. No refunds.",
+   "shot": "crash:gran",
+   "actions": [
+    {
+     "who": "gran",
+     "do": "flex"
+    },
+    {
+     "who": "plates",
+     "do": "drop"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "gran",
+    "plates"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ],
+    "plates": [
+     0,
+     2.2
+    ]
+   },
+   "voice": "bf_emma",
+   "talker": "gran"
+  },
+  {
+   "text": "He is on plate three. Follow, and send help.",
+   "shot": "wide:enzo,gran",
+   "actions": [
+    {
+     "who": "enzo",
+     "do": "collapse"
+    },
+    {
+     "who": "gran",
+     "do": "dance"
+    },
+    {
+     "who": "plates",
+     "do": "jump"
+    },
+    {
+     "who": "turkey",
+     "do": "laugh"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "enzo",
+    "gran",
+    "plates",
+    "turkey"
+   ],
+   "at": {
+    "enzo": [
+     -0.9,
+     0
+    ],
+    "gran": [
+     1.1,
+     0.3
+    ],
+    "plates": [
+     0,
+     2.6
+    ],
+    "turkey": [
+     -2.4,
+     0.8
+    ]
+   },
+   "fx": "confetti"
+  }
+ ]
+}

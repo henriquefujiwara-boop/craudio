@@ -1,0 +1,535 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "banana-night-shift-manager",
+ "series": "brainrot",
+ "setting": "kitchen",
+ "accent": "#ffe066",
+ "speed": 1.16,
+ "title": "They Promoted A Banana To Manager 🍌 #shorts",
+ "cover": "MEET YOUR NEW BOSS",
+ "description": "The night shift manager quit, and the only one left standing was a banana. Sales went up. Then the week went on.\n\nFollow for a new terrible idea every day.\n\n#firstjob #coworkers #banana #brainrot #animation #shorts",
+ "tags": [
+  "first job",
+  "coworkers",
+  "banana",
+  "brainrot",
+  "work humor",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Be honest: would the banana be better than your manager? 🍌",
+ "characters": {
+  "nana": {
+   "kind": "banana",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bigb": {
+   "kind": "banana",
+   "size": 2,
+   "pos": [
+    0,
+    2
+   ]
+  },
+  "kira": {
+   "skin": "#f3cfb0",
+   "shirt": "#12b886",
+   "pants": "#22223b",
+   "hair": "#d9480f",
+   "pos": [
+    -1.4,
+    0
+   ],
+   "hair_style": "long",
+   "hat": "#12b886"
+  },
+  "sol": {
+   "skin": "#7d4e2d",
+   "shirt": "#12b886",
+   "pants": "#22223b",
+   "hair": "#111111",
+   "pos": [
+    1.4,
+    0
+   ],
+   "hat": "#12b886"
+  },
+  "toaster": {
+   "kind": "toaster",
+   "size": 0.9,
+   "color": "#4dabf7",
+   "pos": [
+    1.5,
+    0.4
+   ]
+  },
+  "cash": {
+   "kind": "money",
+   "count": 40,
+   "size": 0.5,
+   "area": [
+    11,
+    6
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  },
+  "fans": {
+   "kind": "phone",
+   "count": 36,
+   "size": 0.6,
+   "color": "#364fc7",
+   "area": [
+    10,
+    4
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 1.2,
+   "pos": [
+    1.8,
+    2
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.6,
+   "pos": [
+    -2,
+    5
+   ]
+  },
+  "tv": {
+   "kind": "tv",
+   "size": 0.9,
+   "pos": [
+    -1.6,
+    0.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "The night manager quit, so they promoted a banana.",
+   "shot": "crash:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "drop"
+    },
+    {
+     "who": "nana",
+     "do": "smug"
+    }
+   ],
+   "cast": [
+    "nana"
+   ],
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Day one. It said nothing in the meeting. Everyone felt heard.",
+   "shot": "orbit:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "still"
+    },
+    {
+     "who": "kira",
+     "do": "nod"
+    },
+    {
+     "who": "sol",
+     "do": "nod"
+    },
+    {
+     "who": "toaster",
+     "do": "happy"
+    }
+   ],
+   "set": "classroom",
+   "cast": [
+    "nana",
+    "kira",
+    "sol",
+    "toaster"
+   ],
+   "at": {
+    "nana": [
+     0,
+     -0.4
+    ],
+    "kira": [
+     -1.9,
+     0.6
+    ],
+    "sol": [
+     1.9,
+     0.6
+    ],
+    "toaster": [
+     0.2,
+     2
+    ]
+   },
+   "tag": "Day 1"
+  },
+  {
+   "text": "Day two. Sales doubled. Nobody knows what it does.",
+   "shot": "pull:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "dance"
+    },
+    {
+     "who": "cash",
+     "do": "drop"
+    }
+   ],
+   "cast": [
+    "nana",
+    "cash"
+   ],
+   "at": {
+    "nana": [
+     0,
+     -0.6
+    ],
+    "cash": [
+     0,
+     2.4
+    ]
+   },
+   "tag": "Day 2",
+   "counter": {
+    "from": 100,
+    "to": 200,
+    "suffix": "%"
+   }
+  },
+  {
+   "text": "Day three. Thousands paid to watch it stand there.",
+   "shot": "low:nana",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "flex"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ],
+   "set": "stage",
+   "cast": [
+    "nana",
+    "fans"
+   ],
+   "at": {
+    "nana": [
+     0,
+     0
+    ],
+    "fans": [
+     0,
+     4
+    ]
+   },
+   "tag": "Day 3",
+   "fx": "confetti"
+  },
+  {
+   "text": "Day four. It started going soft. Investors called it leadership.",
+   "shot": "two:nana,tv",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "sad"
+    },
+    {
+     "who": "nana",
+     "do": "look:tv"
+    },
+    {
+     "who": "tv",
+     "do": "talk"
+    },
+    {
+     "who": "tv",
+     "do": "look:nana"
+    }
+   ],
+   "set": "city",
+   "cast": [
+    "nana",
+    "tv"
+   ],
+   "at": {
+    "nana": [
+     1.1,
+     0
+    ],
+    "tv": [
+     -1.2,
+     0.2
+    ]
+   },
+   "tag": "Day 4"
+  },
+  {
+   "text": "Is it just me, or does the boss smell sweet?",
+   "shot": "close:kira",
+   "actions": [
+    {
+     "who": "kira",
+     "do": "think"
+    }
+   ],
+   "cast": [
+    "kira"
+   ],
+   "at": {
+    "kira": [
+     0,
+     0
+    ]
+   },
+   "voice": "af_bella",
+   "talker": "kira"
+  },
+  {
+   "text": "Day five. It gave no answer. It opened a space program.",
+   "shot": "wide:nana,rocket",
+   "actions": [
+    {
+     "who": "nana",
+     "do": "fly",
+     "to": [
+      0.6,
+      0,
+      2
+     ]
+    },
+    {
+     "who": "rocket",
+     "do": "fly",
+     "to": [
+      2.4,
+      1.5,
+      3.2
+     ]
+    },
+    {
+     "who": "earth",
+     "do": "shocked"
+    }
+   ],
+   "set": "space",
+   "cast": [
+    "nana",
+    "rocket",
+    "earth"
+   ],
+   "at": {
+    "nana": [
+     -1.6,
+     0,
+     0
+    ],
+    "rocket": [
+     1.4,
+     1.5,
+     0
+    ],
+    "earth": [
+     -2.6,
+     6,
+     1
+    ]
+   },
+   "tag": "Day 5",
+   "sfx": "boom"
+  },
+  {
+   "text": "Day six. It owned your street.",
+   "shot": "pull:bigb",
+   "actions": [
+    {
+     "who": "bigb",
+     "do": "grow:1.6"
+    },
+    {
+     "who": "bigb",
+     "do": "angry"
+    },
+    {
+     "who": "sol",
+     "do": "run",
+     "to": [
+      4,
+      -0.3
+     ]
+    },
+    {
+     "who": "sol",
+     "do": "panic"
+    }
+   ],
+   "set": "town",
+   "cast": [
+    "bigb",
+    "sol"
+   ],
+   "at": {
+    "bigb": [
+     0,
+     3
+    ],
+    "sol": [
+     -3,
+     -0.3
+    ]
+   },
+   "tag": "Day 6",
+   "shake": true
+  },
+  {
+   "text": "Day seven. A lovely retirement party. There was a speech. There was cake.",
+   "shot": "wide:kira,sol",
+   "actions": [
+    {
+     "who": "kira",
+     "do": "happy"
+    },
+    {
+     "who": "sol",
+     "do": "dance"
+    },
+    {
+     "who": "toaster",
+     "do": "smug"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "kira",
+    "sol",
+    "toaster"
+   ],
+   "at": {
+    "kira": [
+     -1.2,
+     0
+    ],
+    "sol": [
+     1.2,
+     0
+    ],
+    "toaster": [
+     0,
+     1.4
+    ]
+   },
+   "tag": "Day 7",
+   "fx": "confetti"
+  },
+  {
+   "text": "This is the best banana bread I have ever had!",
+   "shot": "low:sol",
+   "actions": [
+    {
+     "who": "sol",
+     "do": "happy"
+    },
+    {
+     "who": "toaster",
+     "do": "look:sol"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "sol",
+    "toaster"
+   ],
+   "at": {
+    "sol": [
+     0,
+     0
+    ],
+    "toaster": [
+     1.8,
+     0.8
+    ]
+   },
+   "voice": "am_puck",
+   "talker": "sol"
+  },
+  {
+   "text": "Wait. Where is the manager?",
+   "shot": "crash:toaster",
+   "actions": [
+    {
+     "who": "toaster",
+     "do": "shocked"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "toaster"
+   ],
+   "at": {
+    "toaster": [
+     0,
+     0
+    ]
+   },
+   "voice": "am_fenrir",
+   "talker": "toaster",
+   "sfx": "sad",
+   "hold": 0.4
+  },
+  {
+   "text": "Follow. The avocado starts Monday. It has ten minutes.",
+   "shot": "two:kira,sol",
+   "actions": [
+    {
+     "who": "kira",
+     "do": "shocked"
+    },
+    {
+     "who": "sol",
+     "do": "collapse"
+    }
+   ],
+   "cast": [
+    "kira",
+    "sol"
+   ],
+   "at": {
+    "kira": [
+     -1.1,
+     0
+    ],
+    "sol": [
+     1.1,
+     0
+    ]
+   }
+  }
+ ]
+}

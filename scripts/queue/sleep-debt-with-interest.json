@@ -1,0 +1,532 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "sleep-debt-with-interest",
+ "series": "brainrot",
+ "setting": "bedroom",
+ "accent": "#91a7ff",
+ "speed": 1.16,
+ "title": "What If Sleep Debt Charged Interest? 🌙 #shorts",
+ "cover": "YOU OWE SLEEP",
+ "description": "Two missing hours a night does not sound like much. Then the Moon opened a bank. The math is real, sadly.\n\nFollow for a new terrible idea every day.\n\n#sleep #whatif #nightowl #brainrot #animation #shorts",
+ "tags": [
+  "what if",
+  "sleep debt",
+  "sleep schedule",
+  "night owl",
+  "brainrot",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How many hours did you sleep last night? The Moon is asking 🌙",
+ "characters": {
+  "moon": {
+   "kind": "moon",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bigm": {
+   "kind": "moon",
+   "size": 2.6,
+   "pos": [
+    0,
+    3
+   ]
+  },
+  "ravi": {
+   "skin": "#b57a50",
+   "shirt": "#f783ac",
+   "pants": "#5c7cfa",
+   "hair": "#1a1210",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "alarm": {
+   "kind": "alarm",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "alarms": {
+   "kind": "alarm",
+   "count": 26,
+   "size": 0.55,
+   "area": [
+    9,
+    4
+   ],
+   "pos": [
+    0,
+    2.5
+   ]
+  },
+  "bear": {
+   "kind": "bear",
+   "size": 1.1,
+   "pos": [
+    1.2,
+    0.3
+   ]
+  },
+  "bear2": {
+   "kind": "bear",
+   "size": 0.8,
+   "color": "#5f4330",
+   "pos": [
+    -1.2,
+    0.3
+   ]
+  },
+  "shark": {
+   "kind": "shark",
+   "size": 0.9,
+   "pos": [
+    1.6,
+    0.5
+   ]
+  },
+  "sun": {
+   "kind": "sun",
+   "size": 1.3,
+   "pos": [
+    2.4,
+    4
+   ]
+  },
+  "gran": {
+   "skin": "#b57a50",
+   "shirt": "#fd7e14",
+   "pants": "#495057",
+   "hair": "#f1f3f5",
+   "pos": [
+    1.3,
+    0
+   ],
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if sleep debt charged interest?",
+   "shot": "crash:moon",
+   "actions": [
+    {
+     "who": "moon",
+     "do": "drop"
+    },
+    {
+     "who": "moon",
+     "do": "smug"
+    }
+   ],
+   "set": "space",
+   "cast": [
+    "moon"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0
+    ]
+   },
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "You need eight hours. You sleep six. That is two short, every night.",
+   "shot": "low:ravi",
+   "actions": [
+    {
+     "who": "ravi",
+     "do": "think"
+    },
+    {
+     "who": "alarms",
+     "do": "jump"
+    }
+   ],
+   "cast": [
+    "ravi",
+    "alarms"
+   ],
+   "at": {
+    "ravi": [
+     0,
+     0
+    ],
+    "alarms": [
+     0,
+     2.6
+    ]
+   },
+   "counter": {
+    "from": 0,
+    "to": 2,
+    "suffix": " HOURS"
+   }
+  },
+  {
+   "text": "So the Moon opens a bank. Ten percent interest, every day.",
+   "shot": "two:ravi,moon",
+   "actions": [
+    {
+     "who": "ravi",
+     "do": "think"
+    },
+    {
+     "who": "moon",
+     "do": "talk"
+    },
+    {
+     "who": "moon",
+     "do": "look:ravi"
+    },
+    {
+     "who": "shark",
+     "do": "nod"
+    }
+   ],
+   "set": "city",
+   "cast": [
+    "ravi",
+    "moon",
+    "shark"
+   ],
+   "at": {
+    "ravi": [
+     -1.2,
+     0
+    ],
+    "moon": [
+     1.2,
+     0
+    ],
+    "shark": [
+     0.2,
+     2.6
+    ]
+   },
+   "big": "10% A DAY"
+  },
+  {
+   "text": "Nice bed. Shame if something happened to it.",
+   "shot": "low:moon",
+   "actions": [
+    {
+     "who": "moon",
+     "do": "smug"
+    },
+    {
+     "who": "shark",
+     "do": "flex"
+    }
+   ],
+   "cast": [
+    "moon",
+    "shark"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0
+    ],
+    "shark": [
+     -2.1,
+     1
+    ]
+   },
+   "voice": "bm_george",
+   "talker": "moon"
+  },
+  {
+   "text": "One week. You owe nineteen hours. Cute.",
+   "shot": "orbit:ravi",
+   "actions": [
+    {
+     "who": "ravi",
+     "do": "dance"
+    }
+   ],
+   "set": "room",
+   "cast": [
+    "ravi"
+   ],
+   "at": {
+    "ravi": [
+     0,
+     0
+    ]
+   },
+   "tag": "Day 7",
+   "counter": {
+    "from": 2,
+    "to": 19,
+    "suffix": " HOURS"
+   }
+  },
+  {
+   "text": "One month. Almost two weeks. They repossess your pillow.",
+   "shot": "wide:ravi,shark",
+   "actions": [
+    {
+     "who": "shark",
+     "do": "run",
+     "to": [
+      1.3,
+      0
+     ]
+    },
+    {
+     "who": "shark",
+     "do": "happy"
+    },
+    {
+     "who": "ravi",
+     "do": "run",
+     "to": [
+      -1.3,
+      0.2
+     ]
+    },
+    {
+     "who": "ravi",
+     "do": "panic"
+    }
+   ],
+   "set": "town",
+   "cast": [
+    "shark",
+    "ravi"
+   ],
+   "at": {
+    "shark": [
+     -3,
+     0
+    ],
+    "ravi": [
+     -5.4,
+     0.2
+    ]
+   },
+   "tag": "Day 30"
+  },
+  {
+   "text": "Day one hundred. Thirty one years. Your grandma has to co-sign.",
+   "shot": "two:gran,moon",
+   "actions": [
+    {
+     "who": "gran",
+     "do": "angry"
+    },
+    {
+     "who": "gran",
+     "do": "look:moon"
+    },
+    {
+     "who": "moon",
+     "do": "laugh"
+    }
+   ],
+   "set": "kitchen",
+   "cast": [
+    "gran",
+    "moon"
+   ],
+   "at": {
+    "gran": [
+     -1.2,
+     0
+    ],
+    "moon": [
+     1.2,
+     0
+    ]
+   },
+   "tag": "Day 100",
+   "counter": {
+    "from": 0,
+    "to": 31,
+    "suffix": " YEARS"
+   }
+  },
+  {
+   "text": "Six months. Almost seventy eight thousand years. Even bears are worried.",
+   "shot": "wide:bear,bear2",
+   "actions": [
+    {
+     "who": "bear",
+     "do": "shocked"
+    },
+    {
+     "who": "bear2",
+     "do": "panic"
+    }
+   ],
+   "set": "desert",
+   "cast": [
+    "bear",
+    "bear2"
+   ],
+   "at": {
+    "bear": [
+     1.1,
+     0
+    ],
+    "bear2": [
+     -1.1,
+     0
+    ]
+   },
+   "tag": "Day 182",
+   "counter": {
+    "from": 31,
+    "to": 78000,
+    "suffix": " YEARS"
+   }
+  },
+  {
+   "text": "One year. You owe more sleep than the universe has existed. Two hundred times over.",
+   "shot": "pull:bigm",
+   "actions": [
+    {
+     "who": "bigm",
+     "do": "grow:1.4"
+    },
+    {
+     "who": "bigm",
+     "do": "laugh"
+    },
+    {
+     "who": "ravi",
+     "do": "tumble"
+    },
+    {
+     "who": "sun",
+     "do": "shocked"
+    }
+   ],
+   "set": "space",
+   "cast": [
+    "bigm",
+    "ravi",
+    "sun"
+   ],
+   "at": {
+    "bigm": [
+     0,
+     4,
+     0
+    ],
+    "ravi": [
+     -1.4,
+     -0.5,
+     0.6
+    ],
+    "sun": [
+     4,
+     8,
+     3
+    ]
+   },
+   "tag": "Day 365",
+   "big": "200 UNIVERSES",
+   "shake": true
+  },
+  {
+   "text": "So you finally lie down, close your eyes, and start paying it back.",
+   "shot": "pull:ravi",
+   "actions": [
+    {
+     "who": "ravi",
+     "do": "collapse"
+    },
+    {
+     "who": "moon",
+     "do": "nod"
+    }
+   ],
+   "cast": [
+    "ravi",
+    "moon"
+   ],
+   "at": {
+    "ravi": [
+     -0.7,
+     0
+    ],
+    "moon": [
+     1.4,
+     0.8
+    ]
+   }
+  },
+  {
+   "text": "Good morning!",
+   "shot": "crash:alarm",
+   "actions": [
+    {
+     "who": "alarm",
+     "do": "panic"
+    },
+    {
+     "who": "alarm",
+     "do": "happy"
+    }
+   ],
+   "cast": [
+    "alarm"
+   ],
+   "at": {
+    "alarm": [
+     0,
+     0
+    ]
+   },
+   "voice": "am_puck",
+   "talker": "alarm",
+   "sfx": "alarm",
+   "shake": true,
+   "hold": 0.5
+  },
+  {
+   "text": "Follow, and go to bed. The Moon knows where you live.",
+   "shot": "crash:moon",
+   "actions": [
+    {
+     "who": "moon",
+     "do": "smug"
+    },
+    {
+     "who": "moon",
+     "do": "nod"
+    },
+    {
+     "who": "shark",
+     "do": "smug"
+    }
+   ],
+   "set": "town",
+   "cast": [
+    "moon",
+    "shark"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0
+    ],
+    "shark": [
+     -1.9,
+     1
+    ]
+   }
+  }
+ ]
+}

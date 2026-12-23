@@ -1,0 +1,513 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "blink-to-be-rescued",
+ "setting": "room",
+ "accent": "#63e6be",
+ "speed": 1.12,
+ "title": "One Blink Means Rescue Me. Then He Got Contacts #shorts",
+ "cover": "ONE BLINK = RESCUE",
+ "description": "Bea and Gabe had the perfect signal for escaping bad conversations. Then his eyes stopped cooperating, and the week got very loud.\n\nFollow for a new unhinged story every day.\n\n#bestfriends #awkward #crush #comedy #animation #shorts",
+ "tags": [
+  "best friends",
+  "awkward moments",
+  "crush",
+  "relatable",
+  "funny story",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What's your secret 'get me out of here' signal? 👁️",
+ "characters": {
+  "bea": {
+   "skin": "#a86b43",
+   "shirt": "#f76707",
+   "pants": "#364fc7",
+   "hair": "#1b1210",
+   "pos": [
+    -3,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "gabe": {
+   "skin": "#f1c7a3",
+   "shirt": "#2f9e44",
+   "pants": "#3b3b4f",
+   "hair": "#7a4a21",
+   "pos": [
+    1,
+    0
+   ]
+  },
+  "guy": {
+   "skin": "#d6a07a",
+   "shirt": "#ae3ec9",
+   "pants": "#212529",
+   "hair": "#2d2016",
+   "pos": [
+    -1.2,
+    0
+   ],
+   "hat": "#fab005"
+  },
+  "boss": {
+   "skin": "#8a5a3a",
+   "shirt": "#dee2e6",
+   "pants": "#343a40",
+   "hair": "#868e96",
+   "pos": [
+    1.3,
+    0
+   ],
+   "glasses": true
+  },
+  "lina": {
+   "skin": "#e8b48c",
+   "shirt": "#e64980",
+   "pants": "#1864ab",
+   "hair": "#301a12",
+   "pos": [
+    1.3,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "omi": {
+   "skin": "#6f4529",
+   "shirt": "#15aabf",
+   "pants": "#5f3dc4",
+   "hair": "#0f0b0a",
+   "pos": [
+    -4,
+    0
+   ]
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.1,
+   "color": "#fcc419",
+   "pos": [
+    0.4,
+    1.6
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "One blink, and Bea would drag Gabe out of any conversation.",
+   "shot": "crash:gabe",
+   "actions": [
+    {
+     "who": "gabe",
+     "do": "panic"
+    },
+    {
+     "who": "guy",
+     "do": "talk"
+    },
+    {
+     "who": "guy",
+     "do": "look:gabe"
+    }
+   ],
+   "cast": [
+    "gabe",
+    "guy"
+   ],
+   "at": {
+    "gabe": [
+     0.9,
+     0
+    ],
+    "guy": [
+     -1.2,
+     0.3
+    ]
+   }
+  },
+  {
+   "text": "At parties, it worked perfectly.",
+   "shot": "follow:bea",
+   "actions": [
+    {
+     "who": "bea",
+     "do": "run",
+     "to": [
+      -0.4,
+      0
+     ]
+    },
+    {
+     "who": "gabe",
+     "do": "wave"
+    },
+    {
+     "who": "guy",
+     "do": "shocked"
+    }
+   ],
+   "cast": [
+    "bea",
+    "gabe",
+    "guy"
+   ],
+   "at": {
+    "bea": [
+     -5,
+     0
+    ],
+    "gabe": [
+     1.4,
+     0.2
+    ],
+    "guy": [
+     3.3,
+     0.5
+    ]
+   }
+  },
+  {
+   "text": "Gabe! Your goldfish is on fire!",
+   "shot": "low:bea",
+   "actions": [
+    {
+     "who": "bea",
+     "do": "panic"
+    },
+    {
+     "who": "gabe",
+     "do": "nod"
+    },
+    {
+     "who": "guy",
+     "do": "shocked"
+    }
+   ],
+   "cast": [
+    "bea",
+    "gabe",
+    "guy"
+   ],
+   "at": {
+    "bea": [
+     -0.6,
+     0
+    ],
+    "gabe": [
+     1.5,
+     0.4
+    ],
+    "guy": [
+     -2.6,
+     0.8
+    ]
+   },
+   "voice": "af_bella",
+   "talker": "bea",
+   "sfx": "alarm"
+  },
+  {
+   "text": "Then Gabe got contact lenses, and could not stop blinking.",
+   "shot": "orbit:gabe",
+   "actions": [
+    {
+     "who": "gabe",
+     "do": "shake"
+    },
+    {
+     "who": "gabe",
+     "do": "sad"
+    }
+   ],
+   "set": "bedroom",
+   "cast": [
+    "gabe"
+   ],
+   "at": {
+    "gabe": [
+     0,
+     0
+    ]
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "Monday, his job interview. She was through the door in four seconds.",
+   "shot": "pull:gabe",
+   "actions": [
+    {
+     "who": "bea",
+     "do": "run",
+     "to": [
+      -1.2,
+      0.2
+     ]
+    },
+    {
+     "who": "gabe",
+     "do": "shocked"
+    },
+    {
+     "who": "boss",
+     "do": "shocked"
+    }
+   ],
+   "set": "classroom",
+   "cast": [
+    "bea",
+    "gabe",
+    "boss"
+   ],
+   "at": {
+    "bea": [
+     -6,
+     0.2
+    ],
+    "gabe": [
+     0.6,
+     0
+    ],
+    "boss": [
+     2.5,
+     0.5
+    ]
+   },
+   "tag": "Monday"
+  },
+  {
+   "text": "Wednesday, his driving test. She was already in the back seat.",
+   "shot": "low:gabe",
+   "actions": [
+    {
+     "who": "car",
+     "do": "shake"
+    },
+    {
+     "who": "gabe",
+     "do": "panic"
+    },
+    {
+     "who": "bea",
+     "do": "pop"
+    },
+    {
+     "who": "bea",
+     "do": "wave"
+    }
+   ],
+   "set": "city",
+   "cast": [
+    "car",
+    "gabe",
+    "bea"
+   ],
+   "at": {
+    "car": [
+     0.4,
+     2.6
+    ],
+    "gabe": [
+     -0.6,
+     0
+    ],
+    "bea": [
+     1.5,
+     0.5
+    ]
+   },
+   "tag": "Wednesday"
+  },
+  {
+   "text": "Friday, he finally talked to Lina. His crush of two years. Do. Not. Blink.",
+   "shot": "two:gabe,lina",
+   "actions": [
+    {
+     "who": "gabe",
+     "do": "look:lina"
+    },
+    {
+     "who": "gabe",
+     "do": "shake"
+    },
+    {
+     "who": "lina",
+     "do": "look:gabe"
+    },
+    {
+     "who": "lina",
+     "do": "talk"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "gabe",
+    "lina"
+   ],
+   "at": {
+    "gabe": [
+     -1.2,
+     0
+    ],
+    "lina": [
+     1.2,
+     0
+    ]
+   },
+   "tag": "Friday"
+  },
+  {
+   "text": "He lasted four minutes. One tear rolled down his cheek.",
+   "shot": "close:gabe",
+   "actions": [
+    {
+     "who": "gabe",
+     "do": "shake"
+    },
+    {
+     "who": "gabe",
+     "do": "sad"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "gabe"
+   ],
+   "at": {
+    "gabe": [
+     0,
+     0
+    ]
+   },
+   "counter": {
+    "from": 0,
+    "to": 240,
+    "suffix": " SEC"
+   }
+  },
+  {
+   "text": "Aww. Are you crying? That is so sweet.",
+   "shot": "close:lina",
+   "actions": [
+    {
+     "who": "lina",
+     "do": "happy"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "lina"
+   ],
+   "at": {
+    "lina": [
+     0,
+     0
+    ]
+   },
+   "voice": "af_heart",
+   "talker": "lina",
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    1.5,
+    0.5
+   ]
+  },
+  {
+   "text": "Then Lina blinked.",
+   "shot": "crash:lina",
+   "actions": [
+    {
+     "who": "lina",
+     "do": "smug"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "lina"
+   ],
+   "at": {
+    "lina": [
+     0,
+     0
+    ]
+   },
+   "sfx": "ding",
+   "hold": 0.4
+  },
+  {
+   "text": "Lina! Your hamster joined a pyramid scheme!",
+   "shot": "wide:omi,lina,gabe",
+   "actions": [
+    {
+     "who": "omi",
+     "do": "run",
+     "to": [
+      -1.7,
+      0
+     ]
+    },
+    {
+     "who": "lina",
+     "do": "nod"
+    },
+    {
+     "who": "gabe",
+     "do": "shocked"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "omi",
+    "lina",
+    "gabe"
+   ],
+   "at": {
+    "omi": [
+     -6,
+     0
+    ],
+    "lina": [
+     0.2,
+     0
+    ],
+    "gabe": [
+     2,
+     0.2
+    ]
+   },
+   "voice": "am_puck",
+   "talker": "omi",
+   "shake": true
+  },
+  {
+   "text": "Follow. Blink twice if you need help.",
+   "shot": "two:gabe,bea",
+   "actions": [
+    {
+     "who": "gabe",
+     "do": "collapse"
+    },
+    {
+     "who": "bea",
+     "do": "think"
+    }
+   ],
+   "set": "beach",
+   "cast": [
+    "gabe",
+    "bea"
+   ],
+   "at": {
+    "gabe": [
+     -1,
+     0
+    ],
+    "bea": [
+     1.1,
+     0
+    ]
+   }
+  }
+ ]
+}
