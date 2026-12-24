@@ -1,0 +1,600 @@
+{
+ "id": "twelve-days-364-gifts",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "speed": 1.16,
+ "setting": "town",
+ "accent": "#ff6b6b",
+ "title": "The 12 Days Of Christmas Is Actually An Invasion 🦆 #shorts",
+ "cover": "184 BIRDS",
+ "description": "Someone actually added up every gift in the Twelve Days of Christmas. It is mostly birds. The math is real, and the cows have questions.\n\nFollow for a new terrible idea every day.\n\n#12daysofchristmas #christmas #whatif #brainrot #animation #shorts",
+ "tags": [
+  "12 days of christmas",
+  "christmas",
+  "christmas math",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Which day would make you move out? 🦆",
+ "characters": {
+  "mel": {
+   "skin": "#f2c6a0",
+   "shirt": "#845ef7",
+   "pants": "#e64980",
+   "hair": "#7a2e12",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "hen": {
+   "kind": "chicken",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "goose": {
+   "kind": "duck",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f8f9fa"
+  },
+  "cow": {
+   "kind": "cow",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "few": {
+   "kind": "duck",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 20,
+   "area": [
+    8,
+    3.5
+   ],
+   "color": "#f8f9fa"
+  },
+  "birds": {
+   "kind": "chicken",
+   "size": 0.65,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 70,
+   "area": [
+    12,
+    7
+   ]
+  },
+  "bigd": {
+   "kind": "chicken",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "maids": {
+   "skin": "#e8b48c",
+   "shirt": "#f783ac",
+   "pants": "#5c3b6e",
+   "hair": "#e8a33d",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 8,
+   "size": 0.9,
+   "area": [
+    7,
+    2
+   ],
+   "hair_style": "long"
+  },
+  "lords": {
+   "skin": "#c98f62",
+   "shirt": "#c92a2a",
+   "pants": "#212529",
+   "hair": "#3a2418",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 12,
+   "size": 0.8,
+   "area": [
+    7,
+    3.5
+   ],
+   "hat": "#ffd43b"
+  }
+ },
+ "scenes": [
+  {
+   "text": "The Twelve Days of Christmas is not romantic. It is an invasion.",
+   "shot": "crash:hen",
+   "set": "town",
+   "cast": [
+    "hen",
+    "birds"
+   ],
+   "at": {
+    "hen": [
+     0,
+     0
+    ],
+    "birds": [
+     0,
+     3.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "hen",
+     "do": "angry"
+    },
+    {
+     "who": "birds",
+     "do": "jump"
+    }
+   ],
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Day one. He sends you one bird. Cute.",
+   "shot": "two:mel,hen",
+   "set": "room",
+   "cast": [
+    "mel",
+    "hen"
+   ],
+   "at": {
+    "mel": [
+     -1,
+     0
+    ],
+    "hen": [
+     1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "happy"
+    },
+    {
+     "who": "hen",
+     "do": "wave"
+    }
+   ],
+   "tag": "Day 1",
+   "counter": {
+    "from": 0,
+    "to": 1,
+    "suffix": " BIRD"
+   },
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    3,
+    1.2
+   ]
+  },
+  {
+   "text": "But every day, he sends all the old gifts again.",
+   "shot": "pull:mel",
+   "set": "room",
+   "cast": [
+    "mel",
+    "few",
+    "hen"
+   ],
+   "at": {
+    "mel": [
+     0,
+     0
+    ],
+    "few": [
+     0,
+     2.4
+    ],
+    "hen": [
+     1.4,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "shocked"
+    },
+    {
+     "who": "few",
+     "do": "drop"
+    },
+    {
+     "who": "hen",
+     "do": "smug"
+    }
+   ],
+   "tag": "Day 4",
+   "counter": {
+    "from": 1,
+    "to": 20,
+    "suffix": " BIRDS"
+   }
+  },
+  {
+   "text": "Day six. Geese. In your shower. Laying eggs.",
+   "shot": "low:goose",
+   "set": "bedroom",
+   "cast": [
+    "goose",
+    "few",
+    "mel"
+   ],
+   "at": {
+    "goose": [
+     0,
+     0
+    ],
+    "few": [
+     0,
+     2.6
+    ],
+    "mel": [
+     -1.9,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "goose",
+     "do": "flex"
+    },
+    {
+     "who": "goose",
+     "do": "smug"
+    },
+    {
+     "who": "few",
+     "do": "jump"
+    },
+    {
+     "who": "mel",
+     "do": "panic"
+    }
+   ],
+   "tag": "Day 6",
+   "counter": {
+    "from": 20,
+    "to": 46,
+    "suffix": " BIRDS"
+   }
+  },
+  {
+   "text": "Day eight. Eight strangers show up to milk cows.",
+   "shot": "wide:cow",
+   "set": "town",
+   "cast": [
+    "cow",
+    "maids",
+    "mel"
+   ],
+   "at": {
+    "cow": [
+     0,
+     -0.3
+    ],
+    "maids": [
+     0,
+     2.8
+    ],
+    "mel": [
+     2,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "cow",
+     "do": "shocked"
+    },
+    {
+     "who": "maids",
+     "do": "jump"
+    },
+    {
+     "who": "mel",
+     "do": "collapse"
+    }
+   ],
+   "tag": "Day 8"
+  },
+  {
+   "text": "The song never says who pays for the cows.",
+   "shot": "close:cow",
+   "set": "town",
+   "cast": [
+    "cow",
+    "maids"
+   ],
+   "at": {
+    "cow": [
+     0,
+     0
+    ],
+    "maids": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "cow",
+     "do": "think"
+    },
+    {
+     "who": "cow",
+     "do": "sad"
+    },
+    {
+     "who": "maids",
+     "do": "still"
+    }
+   ]
+  },
+  {
+   "text": "Day ten. Lords are leaping through your ceiling.",
+   "shot": "high:mel",
+   "set": "kitchen",
+   "cast": [
+    "mel",
+    "lords"
+   ],
+   "at": {
+    "mel": [
+     0,
+     -0.3
+    ],
+    "lords": [
+     0,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "panic"
+    },
+    {
+     "who": "lords",
+     "do": "drop"
+    }
+   ],
+   "tag": "Day 10",
+   "fx": "smoke",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Day twelve. Twelve drummers. At six in the morning.",
+   "shot": "orbit:mel",
+   "set": "city",
+   "cast": [
+    "mel",
+    "lords",
+    "hen"
+   ],
+   "at": {
+    "mel": [
+     0,
+     0
+    ],
+    "lords": [
+     0,
+     3.4
+    ],
+    "hen": [
+     1.6,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "angry"
+    },
+    {
+     "who": "lords",
+     "do": "jump"
+    },
+    {
+     "who": "hen",
+     "do": "dance"
+    }
+   ],
+   "tag": "Day 12",
+   "sfx": "alarm"
+  },
+  {
+   "text": "Final count. One hundred eighty four birds. One hundred forty people. Three hundred sixty four gifts.",
+   "shot": "wide:mel",
+   "set": "desert",
+   "cast": [
+    "mel",
+    "birds",
+    "lords"
+   ],
+   "at": {
+    "mel": [
+     0,
+     -2.2
+    ],
+    "birds": [
+     0,
+     3
+    ],
+    "lords": [
+     -2,
+     6
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "shocked"
+    },
+    {
+     "who": "birds",
+     "do": "jump"
+    },
+    {
+     "who": "lords",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 364,
+    "suffix": " GIFTS"
+   }
+  },
+  {
+   "text": "So she finally wrote him back.",
+   "shot": "follow:mel",
+   "set": "beach",
+   "cast": [
+    "mel",
+    "goose",
+    "hen"
+   ],
+   "at": {
+    "mel": [
+     -2.5,
+     0
+    ],
+    "goose": [
+     -4,
+     0.5
+    ],
+    "hen": [
+     -1,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "to": [
+      1.5,
+      0.0
+     ],
+     "do": "walk"
+    },
+    {
+     "who": "mel",
+     "do": "angry"
+    },
+    {
+     "who": "goose",
+     "to": [
+      0.0,
+      0.5
+     ],
+     "do": "walk"
+    },
+    {
+     "who": "hen",
+     "to": [
+      3.0,
+      0.7
+     ],
+     "do": "walk"
+    }
+   ]
+  },
+  {
+   "text": "I said I wanted socks.",
+   "shot": "crash:mel",
+   "set": "stage",
+   "cast": [
+    "mel",
+    "goose"
+   ],
+   "at": {
+    "mel": [
+     0,
+     0
+    ],
+    "goose": [
+     1.6,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "mel",
+     "do": "sad"
+    },
+    {
+     "who": "goose",
+     "do": "laugh"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "mel",
+   "sfx": "sad",
+   "hold": 0.3
+  },
+  {
+   "text": "He sent thirteen socks. All left. Follow for day fourteen.",
+   "shot": "low:bigd",
+   "set": "city",
+   "cast": [
+    "bigd",
+    "few"
+   ],
+   "at": {
+    "bigd": [
+     0,
+     3
+    ],
+    "few": [
+     0,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "bigd",
+     "do": "laugh"
+    },
+    {
+     "who": "few",
+     "do": "jump"
+    }
+   ],
+   "sfx": "fart"
+  }
+ ]
+}

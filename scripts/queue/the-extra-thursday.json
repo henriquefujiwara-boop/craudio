@@ -1,0 +1,642 @@
+{
+ "id": "the-extra-thursday",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#ffd43b",
+ "title": "They Had 7 Thursdays In A Row And Nobody Stopped Them #shorts",
+ "cover": "WHAT DAY IS IT",
+ "description": "After Christmas, one family forgot what day it was. So they held a vote. Then the neighbors wanted in.\n\nFollow for a new unhinged story every day.\n\n#christmasbreak #holidays #relatable #comedy #animation #shorts",
+ "tags": [
+  "christmas break",
+  "what day is it",
+  "holidays",
+  "relatable",
+  "comedy",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Be honest: what day do you think it is right now? 📅",
+ "characters": {
+  "yara": {
+   "skin": "#8f5a38",
+   "shirt": "#fcc419",
+   "pants": "#ae3ec9",
+   "hair": "#1c1210",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "teo": {
+   "skin": "#8f5a38",
+   "shirt": "#ff6b6b",
+   "pants": "#5c940d",
+   "hair": "#2a1a14",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "dad": {
+   "skin": "#8f5a38",
+   "shirt": "#e9ecef",
+   "pants": "#e03131",
+   "hair": "#6c757d",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "nei": {
+   "skin": "#f3cba5",
+   "shirt": "#f783ac",
+   "pants": "#f783ac",
+   "hair": "#c2410c",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "boss": {
+   "skin": "#dba67c",
+   "shirt": "#343a40",
+   "pants": "#212529",
+   "hair": "#4a2f20",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "crowd": {
+   "skin": "#d9a47a",
+   "shirt": "#b197fc",
+   "pants": "#b197fc",
+   "hair": "#53301e",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 22,
+   "size": 0.9,
+   "area": [
+    10,
+    3.5
+   ]
+  },
+  "dog": {
+   "kind": "dog",
+   "size": 0.75,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "pizza": {
+   "kind": "pizza",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "pizzas": {
+   "kind": "pizza",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 16,
+   "area": [
+    7,
+    3
+   ]
+  },
+  "ph": {
+   "kind": "phone",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e64980"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Nobody in this house has known what day it is since Christmas.",
+   "shot": "wide:yara,teo",
+   "set": "room",
+   "cast": [
+    "yara",
+    "dad",
+    "teo",
+    "dog"
+   ],
+   "at": {
+    "yara": [
+     0,
+     0
+    ],
+    "dad": [
+     -1.7,
+     -0.6
+    ],
+    "teo": [
+     1.5,
+     0.4
+    ],
+    "dog": [
+     -0.2,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "think"
+    },
+    {
+     "who": "dad",
+     "do": "collapse"
+    },
+    {
+     "who": "teo",
+     "do": "sit"
+    },
+    {
+     "who": "dog",
+     "do": "spin"
+    }
+   ]
+  },
+  {
+   "text": "Teo said Tuesday. Dad said Sunday. The dog seemed confident, but said nothing.",
+   "shot": "close:dog",
+   "set": "room",
+   "cast": [
+    "dog",
+    "teo",
+    "dad"
+   ],
+   "at": {
+    "dog": [
+     0,
+     0
+    ],
+    "teo": [
+     -1.4,
+     1
+    ],
+    "dad": [
+     1.4,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dog",
+     "do": "smug"
+    },
+    {
+     "who": "dog",
+     "do": "nod"
+    },
+    {
+     "who": "teo",
+     "do": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "So they held a vote, and elected Thursday.",
+   "shot": "pull:yara",
+   "set": "stage",
+   "cast": [
+    "yara",
+    "dad",
+    "teo",
+    "dog"
+   ],
+   "at": {
+    "yara": [
+     0,
+     0
+    ],
+    "dad": [
+     -1.6,
+     0.5
+    ],
+    "teo": [
+     1.6,
+     0.5
+    ],
+    "dog": [
+     0,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "flex"
+    },
+    {
+     "who": "yara",
+     "do": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "jump"
+    },
+    {
+     "who": "teo",
+     "do": "dance"
+    },
+    {
+     "who": "dog",
+     "do": "jump"
+    }
+   ],
+   "big": "thursday",
+   "fx": "confetti",
+   "sfx": "ding"
+  },
+  {
+   "text": "It was a great Thursday. So they had it again the next day.",
+   "shot": "follow:teo",
+   "set": "town",
+   "cast": [
+    "teo",
+    "dog",
+    "yara"
+   ],
+   "at": {
+    "teo": [
+     -3,
+     0
+    ],
+    "dog": [
+     -4.4,
+     0.5
+    ],
+    "yara": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "teo",
+     "to": [
+      2.0,
+      0.0
+     ],
+     "do": "run"
+    },
+    {
+     "who": "teo",
+     "do": "happy"
+    },
+    {
+     "who": "dog",
+     "to": [
+      0.6,
+      0.5
+     ],
+     "do": "run"
+    },
+    {
+     "who": "yara",
+     "to": [
+      3.4,
+      0.8
+     ],
+     "do": "run"
+    }
+   ],
+   "tag": "Thursday 2"
+  },
+  {
+   "text": "Do we own any other pants?",
+   "shot": "low:dad",
+   "set": "kitchen",
+   "cast": [
+    "dad",
+    "dog",
+    "pizzas"
+   ],
+   "at": {
+    "dad": [
+     0,
+     0
+    ],
+    "dog": [
+     1.6,
+     0.6
+    ],
+    "pizzas": [
+     0,
+     2.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dad",
+     "do": "think"
+    },
+    {
+     "who": "dog",
+     "do": "shake"
+    },
+    {
+     "who": "pizzas",
+     "do": "jump"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "dad",
+   "tag": "Thursday 5"
+  },
+  {
+   "text": "Then Yara opened the front door. The entire street was in pajamas.",
+   "shot": "wide:yara",
+   "set": "town",
+   "cast": [
+    "yara",
+    "crowd",
+    "dog"
+   ],
+   "at": {
+    "yara": [
+     0,
+     -0.6
+    ],
+    "crowd": [
+     0,
+     3.2
+    ],
+    "dog": [
+     1.4,
+     -0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "shocked"
+    },
+    {
+     "who": "crowd",
+     "do": "still"
+    },
+    {
+     "who": "dog",
+     "do": "panic"
+    }
+   ]
+  },
+  {
+   "text": "Excuse me. What day do you have over there?",
+   "shot": "crash:nei",
+   "set": "town",
+   "cast": [
+    "nei",
+    "crowd"
+   ],
+   "at": {
+    "nei": [
+     0,
+     0
+    ],
+    "crowd": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "nei",
+     "do": "wave"
+    },
+    {
+     "who": "nei",
+     "do": "sad"
+    },
+    {
+     "who": "crowd",
+     "do": "still"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "nei"
+  },
+  {
+   "text": "Thursday. We have extra.",
+   "shot": "low:yara",
+   "set": "town",
+   "cast": [
+    "yara",
+    "dad",
+    "teo"
+   ],
+   "at": {
+    "yara": [
+     0,
+     0
+    ],
+    "dad": [
+     -1.5,
+     0.7
+    ],
+    "teo": [
+     1.5,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "nod"
+    },
+    {
+     "who": "teo",
+     "do": "flex"
+    }
+   ],
+   "voice": "af_heart",
+   "talker": "yara"
+  },
+  {
+   "text": "They traded two Thursdays for a Saturday and a pizza.",
+   "shot": "two:yara,nei",
+   "set": "town",
+   "cast": [
+    "yara",
+    "nei",
+    "pizza",
+    "crowd"
+   ],
+   "at": {
+    "yara": [
+     -1.2,
+     0
+    ],
+    "nei": [
+     1.2,
+     0
+    ],
+    "pizza": [
+     0,
+     1.2
+    ],
+    "crowd": [
+     0,
+     4.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "nod"
+    },
+    {
+     "who": "nei",
+     "do": "happy"
+    },
+    {
+     "who": "pizza",
+     "do": "spin"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 7,
+    "to": 5,
+    "suffix": " THURSDAYS"
+   }
+  },
+  {
+   "text": "Life was perfect. Until her boss called.",
+   "shot": "close:yara",
+   "set": "bedroom",
+   "cast": [
+    "yara",
+    "ph"
+   ],
+   "at": {
+    "yara": [
+     0,
+     0
+    ],
+    "ph": [
+     1.5,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "yara",
+     "do": "panic"
+    },
+    {
+     "who": "ph",
+     "do": "angry"
+    },
+    {
+     "who": "ph",
+     "do": "jump"
+    }
+   ],
+   "sfx": "alarm",
+   "shake": true
+  },
+  {
+   "text": "Yara. It is Monday. January eleventh.",
+   "shot": "crash:boss",
+   "set": "city",
+   "cast": [
+    "boss",
+    "ph"
+   ],
+   "at": {
+    "boss": [
+     0,
+     0
+    ],
+    "ph": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "boss",
+     "do": "angry"
+    },
+    {
+     "who": "ph",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "boss",
+   "tag": "January 11"
+  },
+  {
+   "text": "She offered him two Thursdays. He took them. Follow before we run out.",
+   "shot": "orbit:boss",
+   "set": "beach",
+   "cast": [
+    "boss",
+    "yara",
+    "dog"
+   ],
+   "at": {
+    "boss": [
+     0.9,
+     0
+    ],
+    "yara": [
+     -0.9,
+     0
+    ],
+    "dog": [
+     0,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "boss",
+     "do": "dance"
+    },
+    {
+     "who": "yara",
+     "do": "dance"
+    },
+    {
+     "who": "dog",
+     "do": "dance"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "id": "month-twenty-five",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "speed": 1.16,
+ "setting": "room",
+ "accent": "#ff922b",
+ "title": "What If 24/25/26 Was A Real Date? 📅 #shorts",
+ "cover": "24/25/26 IS REAL",
+ "description": "Your uncle sent the 24/25/26 message to every group chat. So we took it seriously and did the math. Earth is not okay.\n\nFollow for a new terrible idea every day.\n\n#242526 #christmaseve #whatif #brainrot #animation #shorts",
+ "tags": [
+  "24/25/26",
+  "christmas eve",
+  "what if",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Who sent you 24/25/26 first? Name and shame 📅",
+ "sources": [
+  "https://trendrundown.com/x/what-does-24-25-26-mean"
+ ],
+ "characters": {
+  "unc": {
+   "skin": "#e3b187",
+   "shirt": "#e8590c",
+   "pants": "#2b8a3e",
+   "hair": "#8d99a6",
+   "pos": [
+    0,
+    0
+   ],
+   "hat": "#e03131",
+   "glasses": true
+  },
+  "lia": {
+   "skin": "#e3b187",
+   "shirt": "#cc5de8",
+   "pants": "#343a40",
+   "hair": "#a61e4d",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "land": {
+   "skin": "#8a5533",
+   "shirt": "#ffd43b",
+   "pants": "#364fc7",
+   "hair": "#111111",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "p": {
+   "kind": "phone",
+   "size": 0.55,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 26,
+   "area": [
+    10,
+    3.5
+   ],
+   "color": "#2f9e44"
+  },
+  "clocks": {
+   "kind": "alarm",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 25,
+   "area": [
+    9,
+    4
+   ]
+  },
+  "bills": {
+   "kind": "money",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 16,
+   "area": [
+    4,
+    1.8
+   ]
+  },
+  "al": {
+   "kind": "alarm",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "brain": {
+   "kind": "brain",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "cat": {
+   "kind": "cat",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#495057"
+  },
+  "fr": {
+   "kind": "fridge",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "cow": {
+   "kind": "cow",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.4,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Your uncle says today is twenty four, twenty five, twenty six.",
+   "shot": "crash:unc",
+   "set": "room",
+   "cast": [
+    "unc",
+    "cat"
+   ],
+   "at": {
+    "unc": [
+     0,
+     0
+    ],
+    "cat": [
+     1.6,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "unc",
+     "do": "smug"
+    },
+    {
+     "who": "unc",
+     "do": "flex"
+    },
+    {
+     "who": "cat",
+     "do": "shake"
+    }
+   ],
+   "big": "24/25/26",
+   "sfx": "ding"
+  },
+  {
+   "text": "It will never happen again!",
+   "shot": "low:unc",
+   "set": "stage",
+   "cast": [
+    "unc",
+    "p"
+   ],
+   "at": {
+    "unc": [
+     0,
+     0
+    ],
+    "p": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "unc",
+     "do": "angry"
+    },
+    {
+     "who": "unc",
+     "do": "jump"
+    },
+    {
+     "who": "p",
+     "do": "jump"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "unc",
+   "fx": "confetti"
+  },
+  {
+   "text": "So we checked. Day twenty four, of month twenty five.",
+   "shot": "orbit:brain",
+   "set": "classroom",
+   "cast": [
+    "brain",
+    "lia"
+   ],
+   "at": {
+    "brain": [
+     0,
+     0
+    ],
+    "lia": [
+     -1.8,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "brain",
+     "do": "think"
+    },
+    {
+     "who": "lia",
+     "do": "think"
+    }
+   ]
+  },
+  {
+   "text": "Years only have twelve months. So we just kept counting.",
+   "shot": "pull:lia",
+   "set": "classroom",
+   "cast": [
+    "lia",
+    "clocks"
+   ],
+   "at": {
+    "lia": [
+     0,
+     0
+    ],
+    "clocks": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "lia",
+     "do": "panic"
+    },
+    {
+     "who": "clocks",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 12,
+    "to": 25,
+    "prefix": "MONTH "
+   }
+  },
+  {
+   "text": "Month twenty five of twenty twenty six is January, twenty twenty eight.",
+   "shot": "high:lia",
+   "set": "city",
+   "cast": [
+    "lia",
+    "clocks"
+   ],
+   "at": {
+    "lia": [
+     0,
+     0
+    ],
+    "clocks": [
+     0,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "lia",
+     "do": "shocked"
+    },
+    {
+     "who": "clocks",
+     "do": "drop"
+    }
+   ],
+   "big": "jan 24 2028",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Which means you just slept through three hundred ninety six alarms.",
+   "shot": "crash:al",
+   "set": "bedroom",
+   "cast": [
+    "al",
+    "clocks"
+   ],
+   "at": {
+    "al": [
+     0,
+     0
+    ],
+    "clocks": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "al",
+     "do": "angry"
+    },
+    {
+     "who": "al",
+     "do": "panic"
+    },
+    {
+     "who": "clocks",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 396,
+    "suffix": " ALARMS"
+   },
+   "sfx": "alarm"
+  },
+  {
+   "text": "Rent was due thirteen times. The landlord is not alone.",
+   "shot": "follow:lia",
+   "set": "town",
+   "cast": [
+    "lia",
+    "land",
+    "bills"
+   ],
+   "at": {
+    "lia": [
+     -3,
+     0
+    ],
+    "land": [
+     -5,
+     0.4
+    ],
+    "bills": [
+     -6.4,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "lia",
+     "to": [
+      3.0,
+      0.0
+     ],
+     "do": "run"
+    },
+    {
+     "who": "lia",
+     "do": "panic"
+    },
+    {
+     "who": "land",
+     "to": [
+      1.2,
+      0.4
+     ],
+     "do": "run"
+    },
+    {
+     "who": "land",
+     "do": "angry"
+    },
+    {
+     "who": "bills",
+     "to": [
+      -0.6,
+      1.0
+     ],
+     "do": "run"
+    }
+   ],
+   "tag": "13 rents"
+  },
+  {
+   "text": "The milk in your fridge has a job now.",
+   "shot": "two:fr,cow",
+   "set": "kitchen",
+   "cast": [
+    "fr",
+    "cow"
+   ],
+   "at": {
+    "fr": [
+     -1.1,
+     0.2
+    ],
+    "cow": [
+     1.2,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "fr",
+     "do": "shocked"
+    },
+    {
+     "who": "cow",
+     "do": "smug"
+    },
+    {
+     "who": "cow",
+     "do": "wave"
+    }
+   ]
+  },
+  {
+   "text": "And Earth had to travel one billion kilometers in one night.",
+   "shot": "wide:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     -2.5,
+     0
+    ],
+    "moon": [
+     -4.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "to": [
+      2.0,
+      0.0
+     ],
+     "do": "fly"
+    },
+    {
+     "who": "earth",
+     "do": "tumble"
+    },
+    {
+     "who": "moon",
+     "to": [
+      -0.4,
+      0.8
+     ],
+     "do": "fly"
+    },
+    {
+     "who": "moon",
+     "do": "panic"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 1019000000,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "I'm going to be sick.",
+   "shot": "close:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0
+    ],
+    "moon": [
+     1.9,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "sad"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "earth",
+   "sfx": "fart"
+  },
+  {
+   "text": "Also, it happens every hundred years. Your uncle is wrong twice.",
+   "shot": "two:unc,lia",
+   "set": "room",
+   "cast": [
+    "unc",
+    "lia",
+    "cat"
+   ],
+   "at": {
+    "unc": [
+     1.1,
+     0
+    ],
+    "lia": [
+     -1.1,
+     0
+    ],
+    "cat": [
+     0,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "unc",
+     "do": "collapse"
+    },
+    {
+     "who": "lia",
+     "do": "laugh"
+    },
+    {
+     "who": "cat",
+     "do": "laugh"
+    }
+   ],
+   "sfx": "sad"
+  },
+  {
+   "text": "He already sent it to nine more groups. Follow, before month twenty six.",
+   "shot": "orbit:unc",
+   "set": "beach",
+   "cast": [
+    "unc",
+    "p"
+   ],
+   "at": {
+    "unc": [
+     0,
+     0
+    ],
+    "p": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "unc",
+     "do": "laugh"
+    },
+    {
+     "who": "p",
+     "do": "drop"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ]
+}

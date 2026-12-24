@@ -1,0 +1,672 @@
+{
+ "id": "grandma-tech-support",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#69db7c",
+ "title": "He Fixed Grandma's Wi-Fi Once. Big Mistake #shorts",
+ "cover": "NEVER FIX THE WI-FI",
+ "description": "Caio turned a router off and on again. By midnight, the entire city had his number. Then his own phone froze.\n\nFollow for a new unhinged story every day.\n\n#techsupport #grandma #christmas #relatable #animation #shorts",
+ "tags": [
+  "tech support",
+  "grandma",
+  "family christmas",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Who is the unpaid tech support in your family? 🔌",
+ "characters": {
+  "caio": {
+   "skin": "#b9794c",
+   "shirt": "#f08c00",
+   "pants": "#3b3054",
+   "hair": "#20140f",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gran": {
+   "skin": "#b9794c",
+   "shirt": "#d6336c",
+   "pants": "#364fc7",
+   "hair": "#f1f3f5",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true,
+   "hair_style": "long",
+   "size": 0.95
+  },
+  "aunt": {
+   "skin": "#c98a5e",
+   "shirt": "#7048e8",
+   "pants": "#5f3d2b",
+   "hair": "#6d2f16",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "unc": {
+   "skin": "#a86a41",
+   "shirt": "#5c940d",
+   "pants": "#343a40",
+   "hair": "#3d3d44",
+   "pos": [
+    0,
+    0
+   ],
+   "hat": "#e8590c"
+  },
+  "cous": {
+   "skin": "#c98a5e",
+   "shirt": "#f06595",
+   "pants": "#1864ab",
+   "hair": "#20140f",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "man": {
+   "skin": "#f0c49c",
+   "shirt": "#e03131",
+   "pants": "#495057",
+   "hair": "#adb5bd",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "queue": {
+   "skin": "#d9a47a",
+   "shirt": "#e67700",
+   "pants": "#3b3054",
+   "hair": "#40261a",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 16,
+   "size": 0.85,
+   "area": [
+    8,
+    3
+   ]
+  },
+  "box": {
+   "kind": "box",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#495057"
+  },
+  "p1": {
+   "kind": "phone",
+   "size": 0.75,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#9c36b5"
+  },
+  "p2": {
+   "kind": "phone",
+   "size": 0.75,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e8590c"
+  },
+  "toast": {
+   "kind": "toaster",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f76707"
+  },
+  "cat": {
+   "kind": "cat",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f8f9fa"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Caio fixed his grandma's Wi-Fi once. It was his last free day.",
+   "shot": "crash:caio",
+   "set": "room",
+   "cast": [
+    "caio",
+    "gran"
+   ],
+   "at": {
+    "caio": [
+     0,
+     0
+    ],
+    "gran": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "panic"
+    },
+    {
+     "who": "gran",
+     "do": "happy"
+    }
+   ]
+  },
+  {
+   "text": "All he did was turn it off, and turn it back on.",
+   "shot": "two:caio,box",
+   "set": "room",
+   "cast": [
+    "caio",
+    "box",
+    "gran"
+   ],
+   "at": {
+    "caio": [
+     -1.2,
+     0
+    ],
+    "box": [
+     1.1,
+     0.1
+    ],
+    "gran": [
+     2.6,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "point:box"
+    },
+    {
+     "who": "caio",
+     "do": "nod"
+    },
+    {
+     "who": "box",
+     "do": "shrink:0.8"
+    },
+    {
+     "who": "box",
+     "do": "jump"
+    },
+    {
+     "who": "gran",
+     "do": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "By noon, four relatives were holding a device and making eye contact.",
+   "shot": "pull:caio",
+   "set": "room",
+   "cast": [
+    "caio",
+    "aunt",
+    "unc",
+    "gran",
+    "cous",
+    "p1",
+    "p2"
+   ],
+   "at": {
+    "caio": [
+     0,
+     0
+    ],
+    "aunt": [
+     -1.7,
+     0.9
+    ],
+    "unc": [
+     1.7,
+     0.9
+    ],
+    "gran": [
+     -3,
+     1.8
+    ],
+    "cous": [
+     3,
+     1.8
+    ],
+    "p1": [
+     -0.9,
+     1.6
+    ],
+    "p2": [
+     0.9,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "shocked"
+    },
+    {
+     "who": "aunt",
+     "to": [
+      -1.2,
+      0.5
+     ],
+     "do": "walk"
+    },
+    {
+     "who": "unc",
+     "to": [
+      1.2,
+      0.5
+     ],
+     "do": "walk"
+    },
+    {
+     "who": "gran",
+     "do": "wave"
+    },
+    {
+     "who": "cous",
+     "do": "wave"
+    },
+    {
+     "who": "p1",
+     "do": "sad"
+    },
+    {
+     "who": "p2",
+     "do": "panic"
+    }
+   ]
+  },
+  {
+   "text": "It says my storage is full. What did you do?",
+   "shot": "crash:aunt",
+   "set": "kitchen",
+   "cast": [
+    "aunt",
+    "p1"
+   ],
+   "at": {
+    "aunt": [
+     0,
+     0
+    ],
+    "p1": [
+     1.4,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "aunt",
+     "do": "angry"
+    },
+    {
+     "who": "p1",
+     "do": "collapse"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "aunt"
+  },
+  {
+   "text": "By evening, the whole street lined up. He told everyone the same thing. Off. Then on.",
+   "shot": "orbit:caio",
+   "set": "town",
+   "cast": [
+    "caio",
+    "p1",
+    "toast",
+    "queue"
+   ],
+   "at": {
+    "caio": [
+     0,
+     0
+    ],
+    "p1": [
+     -1.6,
+     0.7
+    ],
+    "toast": [
+     1.7,
+     0.6
+    ],
+    "queue": [
+     0,
+     3.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "talk"
+    },
+    {
+     "who": "caio",
+     "do": "smug"
+    },
+    {
+     "who": "p1",
+     "do": "dance"
+    },
+    {
+     "who": "toast",
+     "do": "dance"
+    },
+    {
+     "who": "queue",
+     "do": "jump"
+    }
+   ],
+   "big": "off. on."
+  },
+  {
+   "text": "At two in the morning, the power plant called.",
+   "shot": "follow:caio",
+   "set": "city",
+   "cast": [
+    "caio",
+    "p2",
+    "unc"
+   ],
+   "at": {
+    "caio": [
+     -3,
+     0
+    ],
+    "p2": [
+     -1.2,
+     0.5
+    ],
+    "unc": [
+     -4.6,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "to": [
+      2.5,
+      0.0
+     ],
+     "do": "run"
+    },
+    {
+     "who": "p2",
+     "to": [
+      4.3,
+      0.5
+     ],
+     "do": "run"
+    },
+    {
+     "who": "p2",
+     "do": "panic"
+    },
+    {
+     "who": "unc",
+     "to": [
+      0.8,
+      0.5
+     ],
+     "do": "run"
+    }
+   ],
+   "tag": "2:00 AM",
+   "sfx": "alarm"
+  },
+  {
+   "text": "Same answer. The city was dark for three seconds.",
+   "shot": "wide:caio,man",
+   "set": "night",
+   "cast": [
+    "caio",
+    "man",
+    "cat"
+   ],
+   "at": {
+    "caio": [
+     -1.1,
+     0
+    ],
+    "man": [
+     1.2,
+     0.2
+    ],
+    "cat": [
+     2.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "smug"
+    },
+    {
+     "who": "caio",
+     "do": "flex"
+    },
+    {
+     "who": "man",
+     "do": "panic"
+    },
+    {
+     "who": "cat",
+     "do": "shocked"
+    }
+   ],
+   "big": "off",
+   "sfx": "sad"
+  },
+  {
+   "text": "Then Caio's own phone froze. So he called the help line.",
+   "shot": "close:caio",
+   "set": "bedroom",
+   "cast": [
+    "caio",
+    "p1"
+   ],
+   "at": {
+    "caio": [
+     0,
+     0
+    ],
+    "p1": [
+     1.4,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "sad"
+    },
+    {
+     "who": "caio",
+     "do": "shake"
+    },
+    {
+     "who": "p1",
+     "do": "collapse"
+    }
+   ]
+  },
+  {
+   "text": "Have you tried turning it off and on again, sweetheart?",
+   "shot": "pull:gran",
+   "set": "stage",
+   "cast": [
+    "gran",
+    "p1",
+    "p2"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ],
+    "p1": [
+     -1.5,
+     0.7
+    ],
+    "p2": [
+     1.5,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "gran",
+     "do": "talk"
+    },
+    {
+     "who": "gran",
+     "do": "wave"
+    },
+    {
+     "who": "p1",
+     "do": "nod"
+    },
+    {
+     "who": "p2",
+     "do": "nod"
+    }
+   ],
+   "voice": "af_heart",
+   "talker": "gran",
+   "sfx": "ding"
+  },
+  {
+   "text": "Grandma? You knew how to fix it?",
+   "shot": "crash:caio",
+   "set": "bedroom",
+   "cast": [
+    "caio",
+    "p1"
+   ],
+   "at": {
+    "caio": [
+     0,
+     0
+    ],
+    "p1": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "shocked"
+    },
+    {
+     "who": "p1",
+     "do": "laugh"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "caio"
+  },
+  {
+   "text": "Of course I did. But then you wouldn't visit.",
+   "shot": "close:gran",
+   "set": "room",
+   "cast": [
+    "gran"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "gran",
+     "do": "smug"
+    },
+    {
+     "who": "gran",
+     "do": "happy"
+    }
+   ],
+   "voice": "af_heart",
+   "talker": "gran",
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    2.6,
+    1.2
+   ],
+   "hold": 0.4
+  },
+  {
+   "text": "Follow, and go fix your grandma's Wi-Fi.",
+   "shot": "two:caio,gran",
+   "set": "room",
+   "cast": [
+    "caio",
+    "gran",
+    "box"
+   ],
+   "at": {
+    "caio": [
+     -1,
+     0
+    ],
+    "gran": [
+     1,
+     0
+    ],
+    "box": [
+     0,
+     1.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "caio",
+     "do": "dance"
+    },
+    {
+     "who": "gran",
+     "do": "dance"
+    },
+    {
+     "who": "box",
+     "do": "dance"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ]
+}
