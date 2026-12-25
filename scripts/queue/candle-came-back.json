@@ -1,0 +1,672 @@
+{
+ "id": "candle-came-back",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#ff922b",
+ "title": "She Regifted A Candle. Four Years Later It Came Back 🕯️ #shorts",
+ "cover": "IT CAME BACK",
+ "description": "Nia gave away an ugly candle in 2022. This Christmas she unwrapped the exact same one. Nobody in the family had ever checked what was inside.\n\nFollow for a new unhinged story every day.\n\n#regifting #christmasgifts #family #relatable #animation #shorts",
+ "tags": [
+  "regifting",
+  "christmas gifts",
+  "family christmas",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Be honest: what gift did you regift this year? 🎁",
+ "characters": {
+  "nia": {
+   "skin": "#7d4e31",
+   "shirt": "#ffa94d",
+   "pants": "#5f3dc4",
+   "hair": "#17100c",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "cole": {
+   "skin": "#8a5838",
+   "shirt": "#66d9e8",
+   "pants": "#862e9c",
+   "hair": "#17100c",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "boss": {
+   "skin": "#efc3a0",
+   "shirt": "#495057",
+   "pants": "#212529",
+   "hair": "#a8451f",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "dent": {
+   "skin": "#c88d62",
+   "shirt": "#e6fcf5",
+   "pants": "#0b7285",
+   "hair": "#3a2114",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "mom": {
+   "skin": "#7d4e31",
+   "shirt": "#e64980",
+   "pants": "#343a40",
+   "hair": "#2e1c14",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "gran": {
+   "skin": "#7d4e31",
+   "shirt": "#37b24d",
+   "pants": "#6741d9",
+   "hair": "#f1f3f5",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true,
+   "size": 0.92
+  },
+  "box": {
+   "kind": "box",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#fab005"
+  },
+  "mini": {
+   "kind": "box",
+   "size": 0.55,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#fab005"
+  },
+  "cash": {
+   "kind": "money",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fam": {
+   "skin": "#8a5838",
+   "shirt": "#f783ac",
+   "pants": "#364fc7",
+   "hair": "#2a1a12",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 6,
+   "size": 0.85,
+   "area": [
+    5,
+    2
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Nia regifted an ugly candle in twenty twenty two. Today it came back.",
+   "shot": "crash:box",
+   "set": "room",
+   "cast": [
+    "box",
+    "nia"
+   ],
+   "at": {
+    "box": [
+     0,
+     0
+    ],
+    "nia": [
+     -1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "box",
+     "do": "drop"
+    },
+    {
+     "who": "box",
+     "do": "smug"
+    },
+    {
+     "who": "nia",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Same box. Same dent. Same sticky note, in her own handwriting.",
+   "shot": "two:nia,box",
+   "set": "room",
+   "cast": [
+    "nia",
+    "box",
+    "gran"
+   ],
+   "at": {
+    "nia": [
+     -1.1,
+     0
+    ],
+    "box": [
+     1.1,
+     0
+    ],
+    "gran": [
+     2.8,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "nia",
+     "do": "point:box"
+    },
+    {
+     "who": "nia",
+     "do": "panic"
+    },
+    {
+     "who": "box",
+     "do": "wave"
+    },
+    {
+     "who": "gran",
+     "do": "laugh"
+    }
+   ]
+  },
+  {
+   "text": "Where did you get this?",
+   "shot": "close:nia",
+   "set": "room",
+   "cast": [
+    "nia",
+    "mom"
+   ],
+   "at": {
+    "nia": [
+     0,
+     0
+    ],
+    "mom": [
+     1.8,
+     1.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "nia",
+     "do": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "look:nia"
+    },
+    {
+     "who": "mom",
+     "do": "shocked"
+    }
+   ],
+   "voice": "af_heart",
+   "talker": "nia"
+  },
+  {
+   "text": "Her cousin got it from his boss.",
+   "shot": "two:cole,boss",
+   "set": "city",
+   "cast": [
+    "cole",
+    "boss",
+    "mini"
+   ],
+   "at": {
+    "cole": [
+     -1.1,
+     0
+    ],
+    "boss": [
+     1.1,
+     0
+    ],
+    "mini": [
+     0,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "cole",
+     "do": "happy"
+    },
+    {
+     "who": "boss",
+     "do": "point:cole"
+    },
+    {
+     "who": "boss",
+     "do": "smug"
+    },
+    {
+     "who": "mini",
+     "do": "jump"
+    }
+   ],
+   "tag": "2025"
+  },
+  {
+   "text": "The boss got it from his dentist.",
+   "shot": "low:dent",
+   "set": "stage",
+   "cast": [
+    "dent",
+    "boss",
+    "mini"
+   ],
+   "at": {
+    "dent": [
+     0,
+     0
+    ],
+    "boss": [
+     1.9,
+     0.8
+    ],
+    "mini": [
+     -1.5,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dent",
+     "do": "flex"
+    },
+    {
+     "who": "boss",
+     "do": "sad"
+    },
+    {
+     "who": "mini",
+     "do": "spin"
+    }
+   ],
+   "tag": "2024"
+  },
+  {
+   "text": "And the dentist got it from Nia's own mother.",
+   "shot": "orbit:mom",
+   "set": "town",
+   "cast": [
+    "mom",
+    "mini",
+    "dent"
+   ],
+   "at": {
+    "mom": [
+     0,
+     0
+    ],
+    "mini": [
+     1.3,
+     0.2
+    ],
+    "dent": [
+     -1.8,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "mom",
+     "do": "shake"
+    },
+    {
+     "who": "mom",
+     "do": "shocked"
+    },
+    {
+     "who": "mini",
+     "do": "laugh"
+    },
+    {
+     "who": "dent",
+     "do": "wave"
+    }
+   ],
+   "tag": "2023"
+  },
+  {
+   "text": "Six people had owned this candle. Nobody had ever lit it.",
+   "shot": "wide:box",
+   "set": "room",
+   "cast": [
+    "box",
+    "fam"
+   ],
+   "at": {
+    "box": [
+     0,
+     -0.4
+    ],
+    "fam": [
+     0,
+     2.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "box",
+     "do": "sad"
+    },
+    {
+     "who": "fam",
+     "do": "still"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 6,
+    "suffix": " OWNERS"
+   }
+  },
+  {
+   "text": "So that night, out of respect, they did.",
+   "shot": "wide:nia,mom",
+   "set": "bedroom",
+   "cast": [
+    "nia",
+    "mom",
+    "box"
+   ],
+   "at": {
+    "nia": [
+     -1.3,
+     0
+    ],
+    "mom": [
+     1.3,
+     0
+    ],
+    "box": [
+     0,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "nia",
+     "do": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "sad"
+    },
+    {
+     "who": "box",
+     "do": "float"
+    }
+   ],
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    2.8,
+    1.6
+   ]
+  },
+  {
+   "text": "At the bottom was a tiny metal tin. Inside, five hundred dollars.",
+   "shot": "crash:cash",
+   "set": "kitchen",
+   "cast": [
+    "cash",
+    "nia",
+    "mom"
+   ],
+   "at": {
+    "cash": [
+     0,
+     0
+    ],
+    "nia": [
+     -1.7,
+     1
+    ],
+    "mom": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "cash",
+     "do": "pop"
+    },
+    {
+     "who": "cash",
+     "do": "flex"
+    },
+    {
+     "who": "nia",
+     "do": "shocked"
+    },
+    {
+     "who": "mom",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "ding",
+   "big": "$500"
+  },
+  {
+   "text": "Finally. I waited four years for one thank you.",
+   "shot": "close:gran",
+   "set": "room",
+   "cast": [
+    "gran",
+    "nia",
+    "cole"
+   ],
+   "at": {
+    "gran": [
+     0,
+     0
+    ],
+    "nia": [
+     -1.7,
+     1.6
+    ],
+    "cole": [
+     1.7,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "gran",
+     "do": "angry"
+    },
+    {
+     "who": "nia",
+     "do": "sad"
+    },
+    {
+     "who": "cole",
+     "do": "sad"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "gran"
+  },
+  {
+   "text": "Suddenly all six people loved that candle.",
+   "shot": "orbit:cash",
+   "set": "room",
+   "cast": [
+    "cash",
+    "fam",
+    "gran"
+   ],
+   "at": {
+    "cash": [
+     0,
+     -0.5
+    ],
+    "fam": [
+     0,
+     4
+    ],
+    "gran": [
+     -1.6,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "cash",
+     "do": "panic"
+    },
+    {
+     "who": "fam",
+     "do": "run",
+     "to": [
+      0.0,
+      2.0
+     ]
+    },
+    {
+     "who": "gran",
+     "do": "shocked"
+    }
+   ],
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    2.6,
+    1.4
+   ]
+  },
+  {
+   "text": "Grandma kept the money, and handed Nia a new candle.",
+   "shot": "two:gran,nia",
+   "set": "room",
+   "cast": [
+    "gran",
+    "nia",
+    "mini",
+    "cash"
+   ],
+   "at": {
+    "gran": [
+     -1.1,
+     0
+    ],
+    "nia": [
+     1.1,
+     0
+    ],
+    "mini": [
+     0,
+     0.4
+    ],
+    "cash": [
+     -2.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "gran",
+     "do": "smug"
+    },
+    {
+     "who": "gran",
+     "do": "point:nia"
+    },
+    {
+     "who": "nia",
+     "do": "shocked"
+    },
+    {
+     "who": "mini",
+     "do": "jump"
+    },
+    {
+     "who": "cash",
+     "do": "dance"
+    }
+   ]
+  },
+  {
+   "text": "Check your candles. Then follow.",
+   "shot": "crash:mini",
+   "set": "stage",
+   "cast": [
+    "mini",
+    "gran",
+    "nia"
+   ],
+   "at": {
+    "mini": [
+     0,
+     0
+    ],
+    "gran": [
+     -1.5,
+     1
+    ],
+    "nia": [
+     1.5,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "mini",
+     "do": "smug"
+    },
+    {
+     "who": "mini",
+     "do": "wave"
+    },
+    {
+     "who": "gran",
+     "do": "dance"
+    },
+    {
+     "who": "nia",
+     "do": "panic"
+    }
+   ],
+   "fx": "confetti"
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "id": "one-percent-taller",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "speed": 1.16,
+ "setting": "town",
+ "accent": "#69db7c",
+ "title": "What If You Got 1% Taller Every Day? 📏 #shorts",
+ "cover": "1% TALLER DAILY",
+ "description": "He promised to get one percent better every day. His body picked height. The math is real, and the moon would like some space.\n\nFollow for a new terrible idea every day.\n\n#whatif #newyearsresolution #math #brainrot #animation #shorts",
+ "tags": [
+  "what if",
+  "new years resolution",
+  "1 percent better",
+  "math",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What day are you moving to another planet? 📏",
+ "characters": {
+  "bo": {
+   "skin": "#e2ad80",
+   "shirt": "#ffe066",
+   "pants": "#d6336c",
+   "hair": "#3b2015",
+   "pos": [
+    0,
+    0
+   ],
+   "size": 1
+  },
+  "bo2": {
+   "skin": "#e2ad80",
+   "shirt": "#ffe066",
+   "pants": "#d6336c",
+   "hair": "#3b2015",
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2
+  },
+  "bo3": {
+   "skin": "#e2ad80",
+   "shirt": "#ffe066",
+   "pants": "#d6336c",
+   "hair": "#3b2015",
+   "pos": [
+    0,
+    0
+   ],
+   "size": 4
+  },
+  "bo4": {
+   "skin": "#e2ad80",
+   "shirt": "#ffe066",
+   "pants": "#d6336c",
+   "hair": "#3b2015",
+   "pos": [
+    0,
+    0
+   ],
+   "size": 6
+  },
+  "date": {
+   "skin": "#b57a4e",
+   "shirt": "#845ef7",
+   "pants": "#212529",
+   "hair": "#c2410c",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "coach": {
+   "skin": "#6f452c",
+   "shirt": "#ff6b6b",
+   "pants": "#343a40",
+   "hair": "#111111",
+   "pos": [
+    0,
+    0
+   ],
+   "hat": "#4c6ef5"
+  },
+  "ppl": {
+   "skin": "#d7a27a",
+   "shirt": "#f76707",
+   "pants": "#495057",
+   "hair": "#4a2c1a",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 26,
+   "size": 0.7,
+   "area": [
+    10,
+    4
+   ]
+  },
+  "homes": {
+   "kind": "house",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 10,
+   "area": [
+    14,
+    3
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff922b"
+  },
+  "ufo": {
+   "kind": "ufo",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.6,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earths": {
+   "kind": "earth",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 10,
+   "area": [
+    6,
+    2
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#12b886"
+  }
+ },
+ "scenes": [
+  {
+   "text": "He vowed to get one percent better every day. His body heard taller.",
+   "shot": "crash:bo",
+   "set": "bedroom",
+   "cast": [
+    "bo",
+    "phone"
+   ],
+   "at": {
+    "bo": [
+     0,
+     0
+    ],
+    "phone": [
+     1.5,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo",
+     "do": "flex"
+    },
+    {
+     "who": "phone",
+     "do": "nod"
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "text": "Day one. Plus seventeen millimeters. Nobody claps.",
+   "shot": "wide:bo,coach",
+   "set": "town",
+   "cast": [
+    "bo",
+    "coach"
+   ],
+   "at": {
+    "bo": [
+     -1,
+     0
+    ],
+    "coach": [
+     1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo",
+     "do": "happy"
+    },
+    {
+     "who": "coach",
+     "do": "shake"
+    },
+    {
+     "who": "coach",
+     "do": "think"
+    }
+   ],
+   "tag": "Day 1",
+   "counter": {
+    "from": 0,
+    "to": 17,
+    "suffix": " MM"
+   }
+  },
+  {
+   "text": "Day seventy. He is twice as tall. The gym asks for his secret.",
+   "shot": "low:bo2",
+   "set": "stage",
+   "cast": [
+    "bo2",
+    "coach"
+   ],
+   "at": {
+    "bo2": [
+     0,
+     0.6
+    ],
+    "coach": [
+     -2.2,
+     -0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo2",
+     "do": "flex"
+    },
+    {
+     "who": "coach",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Day 70",
+   "counter": {
+    "from": 1.7,
+    "to": 3.4,
+    "suffix": " M"
+   }
+  },
+  {
+   "text": "Day two hundred. Twelve meters. His date goes badly.",
+   "shot": "pull:date",
+   "set": "city",
+   "cast": [
+    "date",
+    "bo3"
+   ],
+   "at": {
+    "date": [
+     0,
+     -1.5
+    ],
+    "bo3": [
+     0,
+     8
+    ]
+   },
+   "actions": [
+    {
+     "who": "date",
+     "do": "panic"
+    },
+    {
+     "who": "bo3",
+     "do": "wave"
+    }
+   ],
+   "tag": "Day 200",
+   "counter": {
+    "from": 3.4,
+    "to": 12.4,
+    "suffix": " M"
+   },
+   "shake": true
+  },
+  {
+   "text": "Your profile said six foot.",
+   "shot": "crash:date",
+   "set": "city",
+   "cast": [
+    "date",
+    "bo3"
+   ],
+   "at": {
+    "date": [
+     0,
+     0
+    ],
+    "bo3": [
+     -3,
+     6
+    ]
+   },
+   "actions": [
+    {
+     "who": "date",
+     "do": "angry"
+    },
+    {
+     "who": "bo3",
+     "do": "sad"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "date"
+  },
+  {
+   "text": "Year one. Sixty four meters. He pays rent in four zip codes.",
+   "shot": "wide:bo4",
+   "set": "town",
+   "cast": [
+    "bo4",
+    "homes",
+    "ppl"
+   ],
+   "at": {
+    "bo4": [
+     0,
+     5
+    ],
+    "homes": [
+     0,
+     1
+    ],
+    "ppl": [
+     0,
+     -3
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo4",
+     "do": "sad"
+    },
+    {
+     "who": "bo4",
+     "do": "shake"
+    },
+    {
+     "who": "homes",
+     "do": "jump"
+    },
+    {
+     "who": "ppl",
+     "do": "jump"
+    }
+   ],
+   "tag": "Year 1",
+   "counter": {
+    "from": 12,
+    "to": 64,
+    "suffix": " M"
+   },
+   "shake": true
+  },
+  {
+   "text": "Year two. Two point four kilometers. Planes start honking.",
+   "shot": "wide:bo2",
+   "set": "beach",
+   "cast": [
+    "bo2",
+    "rocket",
+    "ufo"
+   ],
+   "at": {
+    "bo2": [
+     0,
+     1
+    ],
+    "rocket": [
+     2.3,
+     -0.8,
+     3.4
+    ],
+    "ufo": [
+     -2.3,
+     -0.4,
+     4.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo2",
+     "do": "shocked"
+    },
+    {
+     "who": "rocket",
+     "do": "float"
+    },
+    {
+     "who": "rocket",
+     "do": "angry"
+    },
+    {
+     "who": "ufo",
+     "do": "float"
+    },
+    {
+     "who": "ufo",
+     "do": "panic"
+    }
+   ],
+   "tag": "Year 2",
+   "counter": {
+    "from": 64,
+    "to": 2426,
+    "suffix": " M"
+   },
+   "sfx": "alarm"
+  },
+  {
+   "text": "Year three. Ninety kilometers. He sneezes, and summer is cancelled.",
+   "shot": "orbit:bo2",
+   "set": "desert",
+   "cast": [
+    "bo2",
+    "ppl"
+   ],
+   "at": {
+    "bo2": [
+     0,
+     1
+    ],
+    "ppl": [
+     0,
+     -1.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo2",
+     "do": "panic"
+    },
+    {
+     "who": "ppl",
+     "do": "jump"
+    }
+   ],
+   "tag": "Year 3",
+   "fx": "explosion",
+   "fx_at": [
+    0,
+    -1.5,
+    3
+   ],
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Year four. He is as tall as the moon.",
+   "shot": "two:bo,moon",
+   "set": "space",
+   "cast": [
+    "bo",
+    "moon"
+   ],
+   "at": {
+    "bo": [
+     -1.3,
+     0
+    ],
+    "moon": [
+     1.5,
+     0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo",
+     "do": "float"
+    },
+    {
+     "who": "bo",
+     "do": "wave"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Year 4",
+   "counter": {
+    "from": 0,
+    "to": 3463,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "Bro. Personal space.",
+   "shot": "crash:moon",
+   "set": "space",
+   "cast": [
+    "moon",
+    "bo"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0
+    ],
+    "bo": [
+     -1.9,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "angry"
+    },
+    {
+     "who": "bo",
+     "do": "float"
+    },
+    {
+     "who": "bo",
+     "do": "sad"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "moon"
+  },
+  {
+   "text": "Year five. Ten Earths tall. He finally opens the gym app.",
+   "shot": "low:bo2",
+   "set": "space",
+   "cast": [
+    "bo2",
+    "earths",
+    "phone"
+   ],
+   "at": {
+    "bo2": [
+     0,
+     1
+    ],
+    "earths": [
+     0,
+     -0.6
+    ],
+    "phone": [
+     1.9,
+     -0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "bo2",
+     "do": "float"
+    },
+    {
+     "who": "bo2",
+     "do": "think"
+    },
+    {
+     "who": "earths",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "jump"
+    }
+   ],
+   "tag": "Year 5",
+   "counter": {
+    "from": 0,
+    "to": 10,
+    "suffix": " EARTHS"
+   }
+  },
+  {
+   "text": "You missed one thousand eight hundred and twenty five workouts.",
+   "shot": "close:phone",
+   "set": "space",
+   "cast": [
+    "phone",
+    "bo"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "bo": [
+     1.6,
+     1.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    },
+    {
+     "who": "bo",
+     "do": "float"
+    },
+    {
+     "who": "bo",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "phone",
+   "sfx": "ding"
+  },
+  {
+   "text": "So this year, he wants two percent. Follow before he steps on us.",
+   "shot": "crash:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "bo3"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0
+    ],
+    "bo3": [
+     0,
+     8,
+     -4
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "panic"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "bo3",
+     "do": "float"
+    },
+    {
+     "who": "bo3",
+     "do": "dance"
+    }
+   ],
+   "sfx": "alarm",
+   "shake": true
+  }
+ ]
+}

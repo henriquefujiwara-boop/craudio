@@ -1,0 +1,649 @@
+{
+ "id": "twenty-four-lost-cars",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "desert",
+ "accent": "#ffd43b",
+ "title": "24 Cars Followed Her. She Was Completely Lost 🚗 #shorts",
+ "cover": "SHE WAS LOST",
+ "description": "Mina missed one turn and drove like she meant it. Twenty three strangers decided she knew the way. Nobody wanted to be the first to ask.\n\nFollow for a new unhinged story every day.\n\n#gps #roadtrip #lost #relatable #animation #shorts",
+ "tags": [
+  "gps",
+  "road trip",
+  "lost",
+  "driving",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Would you admit you're lost, or just keep driving? 🚗",
+ "characters": {
+  "mina": {
+   "skin": "#d9a06f",
+   "shirt": "#f03e3e",
+   "pants": "#364fc7",
+   "hair": "#1b1210",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "rui": {
+   "skin": "#8d5a3a",
+   "shirt": "#94d82d",
+   "pants": "#495057",
+   "hair": "#15100d",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "olga": {
+   "skin": "#f3c9a5",
+   "shirt": "#be4bdb",
+   "pants": "#343a40",
+   "hair": "#ced4da",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "long"
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff6b6b"
+  },
+  "car2": {
+   "kind": "car",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7"
+  },
+  "car3": {
+   "kind": "car",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ffd43b"
+  },
+  "cars": {
+   "kind": "car",
+   "size": 0.75,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e8590c",
+   "count": 23,
+   "area": [
+    13,
+    8
+   ]
+  },
+  "crowd": {
+   "skin": "#c98a5e",
+   "shirt": "#20c997",
+   "pants": "#343a40",
+   "hair": "#4a2c1a",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 18,
+   "size": 0.85,
+   "area": [
+    9,
+    4
+   ]
+  },
+  "homes": {
+   "kind": "house",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 9,
+   "area": [
+    14,
+    4
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#5f3dc4"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Twenty three cars followed Mina into the desert. Mina was lost.",
+   "shot": "crash:mina",
+   "set": "desert",
+   "cast": [
+    "mina",
+    "cars"
+   ],
+   "at": {
+    "mina": [
+     0,
+     -0.5
+    ],
+    "cars": [
+     0,
+     6
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "panic"
+    },
+    {
+     "who": "cars",
+     "do": "jump"
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "text": "It started when her map app said, turn left.",
+   "shot": "two:mina,phone",
+   "set": "town",
+   "cast": [
+    "mina",
+    "phone",
+    "car"
+   ],
+   "at": {
+    "mina": [
+     -1.1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0
+    ],
+    "car": [
+     3.2,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "look:phone"
+    },
+    {
+     "who": "mina",
+     "do": "think"
+    },
+    {
+     "who": "phone",
+     "do": "point:mina"
+    },
+    {
+     "who": "phone",
+     "do": "talk"
+    },
+    {
+     "who": "car",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "There was no left. She turned left anyway.",
+   "shot": "follow:car",
+   "set": "desert",
+   "cast": [
+    "car",
+    "phone"
+   ],
+   "at": {
+    "car": [
+     3,
+     0
+    ],
+    "phone": [
+     5.5,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "car",
+     "do": "run",
+     "to": [
+      -1.5,
+      0.0
+     ]
+    },
+    {
+     "who": "car",
+     "do": "angry"
+    },
+    {
+     "who": "phone",
+     "do": "run",
+     "to": [
+      0.6,
+      1.8
+     ]
+    },
+    {
+     "who": "phone",
+     "do": "panic"
+    }
+   ],
+   "shake": true,
+   "fx": "smoke",
+   "fx_at": [
+    2.5,
+    1.5,
+    0
+   ]
+  },
+  {
+   "text": "The driver behind her thought, wow, she looks confident.",
+   "shot": "close:rui",
+   "set": "desert",
+   "cast": [
+    "rui",
+    "car2"
+   ],
+   "at": {
+    "rui": [
+     0,
+     0
+    ],
+    "car2": [
+     1.7,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "rui",
+     "do": "nod"
+    },
+    {
+     "who": "rui",
+     "do": "smug"
+    },
+    {
+     "who": "car2",
+     "do": "happy"
+    }
+   ]
+  },
+  {
+   "text": "The next one thought, two cars can't both be wrong.",
+   "shot": "low:olga",
+   "set": "desert",
+   "cast": [
+    "olga",
+    "car3",
+    "car2"
+   ],
+   "at": {
+    "olga": [
+     0,
+     0
+    ],
+    "car3": [
+     -2,
+     1.6
+    ],
+    "car2": [
+     2.2,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "olga",
+     "do": "think"
+    },
+    {
+     "who": "car3",
+     "do": "nod"
+    },
+    {
+     "who": "car2",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "By sunset, there were twenty four cars, and zero roads.",
+   "shot": "wide:car",
+   "set": "desert",
+   "cast": [
+    "car",
+    "cars"
+   ],
+   "at": {
+    "car": [
+     0,
+     -1.2
+    ],
+    "cars": [
+     0,
+     5
+    ]
+   },
+   "actions": [
+    {
+     "who": "car",
+     "do": "shocked"
+    },
+    {
+     "who": "cars",
+     "do": "run",
+     "to": [
+      0.0,
+      3.8
+     ]
+    },
+    {
+     "who": "cars",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 24,
+    "suffix": " CARS"
+   }
+  },
+  {
+   "text": "So, uh, where are we all going?",
+   "shot": "two:rui,mina",
+   "set": "desert",
+   "cast": [
+    "rui",
+    "mina",
+    "crowd"
+   ],
+   "at": {
+    "rui": [
+     -1.2,
+     0
+    ],
+    "mina": [
+     1.2,
+     0
+    ],
+    "crowd": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "rui",
+     "do": "point:mina"
+    },
+    {
+     "who": "mina",
+     "do": "shocked"
+    },
+    {
+     "who": "crowd",
+     "do": "still"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "rui"
+  },
+  {
+   "text": "You'll see.",
+   "shot": "crash:mina",
+   "set": "desert",
+   "cast": [
+    "mina",
+    "crowd"
+   ],
+   "at": {
+    "mina": [
+     0,
+     0
+    ],
+    "crowd": [
+     0,
+     4.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "smug"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "mina",
+   "hold": 0.5
+  },
+  {
+   "text": "That was her first speech as mayor.",
+   "shot": "low:mina",
+   "set": "stage",
+   "cast": [
+    "mina",
+    "rui",
+    "olga"
+   ],
+   "at": {
+    "mina": [
+     0,
+     0
+    ],
+    "rui": [
+     -1.9,
+     1
+    ],
+    "olga": [
+     1.9,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "wave"
+    },
+    {
+     "who": "rui",
+     "do": "dance"
+    },
+    {
+     "who": "olga",
+     "do": "happy"
+    }
+   ],
+   "fx": "confetti",
+   "big": "MAYOR"
+  },
+  {
+   "text": "They built a cafe. Then a school board. Then, somehow, a parking problem.",
+   "shot": "pull:mina",
+   "set": "desert",
+   "cast": [
+    "mina",
+    "homes",
+    "cars"
+   ],
+   "at": {
+    "mina": [
+     0,
+     -1
+    ],
+    "homes": [
+     0,
+     6.5
+    ],
+    "cars": [
+     0,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "angry"
+    },
+    {
+     "who": "homes",
+     "do": "drop"
+    },
+    {
+     "who": "cars",
+     "do": "jump"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "text": "One year later, her phone finally found signal.",
+   "shot": "orbit:phone",
+   "set": "desert",
+   "cast": [
+    "phone",
+    "mina",
+    "rui"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "mina": [
+     -1.8,
+     1
+    ],
+    "rui": [
+     1.8,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "pop"
+    },
+    {
+     "who": "phone",
+     "do": "jump"
+    },
+    {
+     "who": "mina",
+     "do": "shocked"
+    },
+    {
+     "who": "rui",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Year 1",
+   "sfx": "ding"
+  },
+  {
+   "text": "You have arrived.",
+   "shot": "close:phone",
+   "set": "desert",
+   "cast": [
+    "phone",
+    "crowd"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "crowd": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "wave"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "phone",
+   "fx": "confetti",
+   "hold": 0.3
+  },
+  {
+   "text": "Follow us. Everyone else did.",
+   "shot": "wide:mina,rui",
+   "set": "desert",
+   "cast": [
+    "mina",
+    "rui",
+    "crowd",
+    "homes"
+   ],
+   "at": {
+    "mina": [
+     -1,
+     0
+    ],
+    "rui": [
+     1,
+     0
+    ],
+    "crowd": [
+     0,
+     3
+    ],
+    "homes": [
+     0,
+     8
+    ]
+   },
+   "actions": [
+    {
+     "who": "mina",
+     "do": "wave"
+    },
+    {
+     "who": "rui",
+     "do": "wave"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ]
+  }
+ ]
+}
