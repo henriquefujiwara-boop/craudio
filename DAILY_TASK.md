@@ -7,6 +7,8 @@ and publishes a Release named `shorts3d-<date>`.
 **Audience: 16 to 20 year olds.** The channel is declared "not made for kids", so every story must really be
 for older teens and young adults, never for children.
 
+0. Read `growth/PLAYBOOK.md`: follow its **Current plan**, use **The regulars**, and pick from **Viewer ideas** first. Where it
+   differs from this file on topics, cast or mix, the playbook wins.
 1. Get ideas. Use web search for what 16 to 20 year olds are joking about in the last 1 to 3 days (meme
    roundups, Reddit, Google Trends) and turn one angle into a tiny original story: group chats, exams, first
    job, being broke, dating, roommates, gym, driving test, doomscrolling, screen time, AI, parents texting.
@@ -21,7 +23,15 @@ for older teens and young adults, never for children.
 2. Write **4** scripts, each different from the last 14 days in `scripts/done/` (style "blocks"):
    - **2 stories:** tiny relatable stories about people. Good shapes: a twist ending, a small problem that spirals,
      a funny misunderstanding, an absurd rule everyone obeys. No "series" field.
-   - **2 brainrot videos** with `"series": "brainrot"`: pure absurd chaos, played completely straight. Good shapes:
+     At least one regular leads. Write regulars as `"dax": {"regular": "dax", "pos": [-1.5, 0]}`: their look comes from `cast.json`, never
+     redefine it. Voices: Dax am_puck, Ines af_bella; Gary never speaks. Other people are guests with their own look and voice.
+     Scene 1 must work for someone who has never seen the channel: the problem first, no introductions.
+   - **2 numbered "What If" episodes** with `"series": "brainrot"` and `"whatif": <next number>` (`--check` tells you the next free number;
+     the higher number goes in the later slot, so give that file the later id in the alphabet). The title starts with "What If" and ends
+     with the number: "What If Sleep Debt Charged Interest? (#3) #shorts". The regulars live through it. A "WHAT IF #3" label and, on the
+     punchline, "COMMENT YOUR WHAT IF" are added automatically, so no "tag" on the punchline scene. `pin_comment` and the description
+     ask for a What If idea; never promise that every idea gets made. If an idea came from a comment, say "A viewer asked" in the
+     description, without the person's name. They are pure absurd chaos, played completely straight. Good shapes:
      "What if..." taken far too seriously, a timeline that gets worse every scene, an object with a grudge, a stupid rule
      that ends civilisation. One clear idea, escalation in every scene, a new place or framing almost every scene, a
      punchline. Any number or fact must be right: work it out or look it up. Absurd idea plus real math works best.
@@ -43,7 +53,7 @@ for older teens and young adults, never for children.
      Scene 1 can't use "fx", "drop" or "pop". Both scenes are spoken by the narrator.
    - 2 to 4 people in a story (brainrot can have any cast). Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
      and a start "pos" [x, y]. Characters stand on the sidewalk: x from -8 to 8, y from 0 to 0.6.
-     Keep them at least 2 apart, and within about 5 of each other: the picture is narrow, so a spread-out cast looks tiny. Vary names and colors from earlier stories.
+     Keep them at least 2 apart, and within about 5 of each other: the picture is narrow, so a spread-out cast looks tiny. Vary guests' names and colors from earlier stories, and keep guests clearly different from the regulars.
    - `setting`: the main place. `"set"` in a scene switches place for that scene. Places: town, night, city, room, bedroom,
      kitchen, classroom, desert, beach, space (everyone floats: use the float action), hell, stage.
    - `shot` per scene: "wide", "wide:a,b", "close:a", "two:a,b", "follow:a" (use while a walks/runs),

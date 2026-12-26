@@ -17,6 +17,7 @@ character's line). Animation is computed frame by frame in blocks/scene3d.py.
 """
 import argparse
 import array
+import glob
 import json
 import math
 import os
@@ -60,6 +61,34 @@ SHOTS = set("wide close two follow high low orbit crash pull".split())
 FX = {"explosion", "confetti", "smoke", "hearts"}
 
 
+def load(path):
+    """Read a script. A character with "regular": "dax" gets that regular's fixed look from cast.json."""
+    with open(path, encoding="utf-8") as f:
+        spec = json.load(f)
+    with open(os.path.join(HERE, "cast.json"), encoding="utf-8") as f:
+        regulars = json.load(f)
+    for k, c in spec["characters"].items():
+        name = c.get("regular")
+        if name:
+            if name not in regulars:
+                raise SystemExit(f"{k}: {name!r} is not a regular in cast.json")
+            look = regulars[name]["look"]
+            spec["characters"][k] = {**look, **c, **{f: v for f, v in look.items() if f != "size"}}   # only the size may change
+    return spec
+
+
+def used_numbers(skip):
+    """What If episode numbers already taken by other scripts."""
+    out = {}
+    for d in ("done", "queue", "ready"):
+        for p in glob.glob(os.path.join(HERE, "scripts", d, "*.json")):
+            with open(p, encoding="utf-8") as f:
+                s = json.load(f)
+            if s.get("whatif") and s.get("id") != skip:
+                out[s["whatif"]] = s["id"]
+    return out
+
+
 def check(spec):
     """Catch script mistakes before a long render."""
     src = open(os.path.join(HERE, "blocks", "kinds.py"), encoding="utf-8").read()
@@ -93,6 +122,16 @@ def check(spec):
         for n in names:
             need(n in cast, f"scene {i}: {n!r} is not a character")
             need(n not in cast or not sc.get("cast") or n in sc["cast"], f"scene {i}: {n!r} is not in this scene's cast")
+    regs = [c["regular"] for c in cast.values() if c.get("regular")]
+    need(len(regs) == len(set(regs)), "a regular appears twice in the cast")
+    for sc in spec["scenes"]:
+        need(cast.get(sc.get("talker"), {}).get("regular") != "gary", "gary never speaks")
+    n = spec.get("whatif")
+    if n is not None:
+        used = used_numbers(spec.get("id"))
+        need(isinstance(n, int) and n > 0, "whatif must be the episode number")
+        need(n not in used, f"What If #{n} is already {used.get(n)}; the next free number is {max(used, default=5) + 1}")
+        need(spec.get("title", "").lower().startswith("what if"), "a What If episode's title starts with \"What If\"")
     if spec.get("loop", True):
         one, end = spec["scenes"][0], spec["scenes"][-1]
         need(len(spec["scenes"]) > 2, "a loop needs at least 3 scenes")
@@ -117,13 +156,22 @@ def close_loop(spec):
     return dict(spec, scenes=spec["scenes"][:-1] + [end])
 
 
-def overlays(sc, st, d, accent):
+def whatif_badge(spec, starts, total):
+    """Small "WHAT IF #7" label for the whole video. During the punchline it asks for the next idea, then changes back for the loop."""
+    ask = len(starts) - 2
+    a, b = starts[ask], starts[ask + 1]
+    line = lambda s, e, t: f"Dialogue: 4,{ms.ass_time(s)},{ms.ass_time(e)},Tag,,0,0,0,," + r"{\an7\pos(60,215)}" + f" {t} "
+    name = f"WHAT IF #{spec['whatif']}"
+    return [line(0, a, name), line(a, b, "COMMENT YOUR WHAT IF"), line(b, total, name)]
+
+
+def overlays(sc, st, d, accent, tag_y=215):
     """Small label, huge words and counting numbers at the top of the picture."""
     clean = lambda x: re.sub(r"[{}\\]", "", str(x))
     line = lambda a, b, style, tags, txt: f"Dialogue: 4,{ms.ass_time(a)},{ms.ass_time(b)},{style},,0,0,0,,{{{tags}}}{txt}"
     ev, end = [], st + d
     if sc.get("tag"):
-        ev.append(line(st, end, "Tag", r"\an7\pos(60,215)", " " + clean(sc["tag"]).upper() + " "))
+        ev.append(line(st, end, "Tag", rf"\an7\pos(60,{tag_y})", " " + clean(sc["tag"]).upper() + " "))
     if sc.get("big"):
         ev.append(line(st, end, "Big", r"\pos(540,400)\fscx20\fscy20\t(0,130,\fscx112\fscy112)\t(130,210,\fscx100\fscy100)", clean(sc["big"]).upper()))
     n = sc.get("counter")
@@ -169,7 +217,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             end = starts[-1] + durations[-1]
             ev.append(f"Dialogue: 5,{ms.ass_time(end - 0.4)},{ms.ass_time(end + 1)},Cover,,0,0,0,," + r"{\pos(540,560)\fad(330,0)}" + cover)
     for sc, st, d in zip(spec["scenes"], starts, durations):
-        ev += overlays(sc, st, d, accent)
+        ev += overlays(sc, st, d, accent, 290 if spec.get("whatif") else 215)
+    if spec.get("whatif"):
+        ev += whatif_badge(spec, starts, starts[-1] + durations[-1])
     for words, st, d in zip(scene_words, starts, durations):
         chunks, cur = [], []
         for w in words:
@@ -258,7 +308,7 @@ def prep(spec, work, a):
             "bandpass=f=1800:width_type=o:w=1.2,afade=t=in:d=0.12,afade=t=out:st=0.15:d=0.2,volume=0.25",
             "-ar", "48000", "-ac", "1", os.path.join(work, "whoosh.wav")])
     meta = {"title": spec.get("title"), "description": spec.get("description", ""), "tags": spec.get("tags"),
-            "pin_comment": spec.get("pin_comment"), "series": spec.get("series", "story"), "sources": spec.get("sources"),
+            "pin_comment": spec.get("pin_comment"), "series": spec.get("series", "story"), "whatif": spec.get("whatif"), "sources": spec.get("sources"),
             "duration_sec": round(total, 1)}
     json.dump({"id": spec["id"], "accent": accent, "total": total, "frames": fb[-1], "cuts": cut_starts,
                "meta": meta}, open(os.path.join(work, "job.json"), "w"), indent=1)
@@ -326,13 +376,13 @@ def main():
     ap.add_argument("--samples", type=int, default=int(os.environ.get("BLOCKS_SAMPLES", "8")))
     a = ap.parse_args()
     if a.check:
-        check(json.load(open(a.script, encoding="utf-8")))
+        check(load(a.script))
         print("script ok")
         return
     work = os.path.abspath(a.work or tempfile.mkdtemp(prefix="blocks_"))
     os.makedirs(work, exist_ok=True)
     if a.stage in ("all", "prep"):
-        prep(json.load(open(a.script, encoding="utf-8")), work, a)
+        prep(load(a.script), work, a)
     if a.stage in ("all", "frames"):
         frames(work, a.chunk)
     if a.stage == "all" and "only_frame" in json.load(open(os.path.join(work, "plan.json"))):

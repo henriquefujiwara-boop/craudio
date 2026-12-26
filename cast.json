@@ -1,0 +1,14 @@
+{
+  "dax": {
+    "look": {"skin": "#8d5524", "shirt": "#f59f00", "pants": "#1c3d5a", "hair": "#17110d", "hat": "#d6336c", "shoes": "#f4f4f6"},
+    "voice": "am_puck"
+  },
+  "ines": {
+    "look": {"skin": "#f2c9a1", "shirt": "#1098ad", "pants": "#5c2e46", "hair": "#b5542b", "hair_style": "long", "glasses": true},
+    "voice": "af_bella"
+  },
+  "gary": {
+    "look": {"kind": "duck", "color": "#ffd43b", "size": 1.1},
+    "voice": null
+  }
+}
