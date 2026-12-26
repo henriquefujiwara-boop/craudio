@@ -182,15 +182,38 @@ _stills = set(PLAN.get("stills") or [])
 
 def wanted(f):
     """Only frames this job renders (plus one each side) get keyframes: much faster with parallel jobs."""
+    if LOOP and f == 0:                 # the end of a loop is blended into this frame
+        return True
     if _stills:
         return f in _stills
     return _lo - 1 <= f <= _hi
 
 
+LOOP = bool(PLAN.get("loop"))
+_total = PLAN["scenes"][-1]["end"]
+_first = {}                             # every object's transform in frame 0
+
+
+def loop_mix(f):
+    """How far frame f has turned into frame 0: 0 for most of the video, 1 where it starts over."""
+    return ease(1 - (_total - f) / (0.6 * FPS)) if LOOP and f else 0.0
+
+
+def loop_time(f):
+    """Frame number for repeating motion. In the last scene it counts up to 0, so the motion runs on into the first scene."""
+    return f - _total if LOOP and f >= PLAN["scenes"][-1]["start"] else f
+
+
 def key_all(objs, f):
     if not wanted(f):
         return
+    m = loop_mix(f)
     for o in objs:
+        now = [Vector(o.location), Vector(o.rotation_euler), Vector(o.scale)]
+        if LOOP and f == 0:
+            _first[o.name] = now
+        elif m and o.name in _first:
+            o.location, o.rotation_euler, o.scale = (a.lerp(b, m) for a, b in zip(now, _first[o.name]))
         o.keyframe_insert("location", frame=f)
         o.keyframe_insert("rotation_euler", frame=f)
         o.keyframe_insert("scale", frame=f)
@@ -229,7 +252,7 @@ def animate(chars, scenes, env, total):
         sc = next((s for s in scenes if s["start"] <= f < s["end"]), scenes[-1])
         secs = max(1, sc["end"] - sc["start"]) / FPS
         local = (f - sc["start"]) / max(1, sc["end"] - sc["start"])
-        u, tsec = local * secs, f / FPS                # seconds in this scene / in the video
+        u, tsec = local * secs, loop_time(f) / FPS     # seconds in this scene / in the video
         amp = env[min(f, len(env) - 1)] if env else 0.0
         cast = visible(sc, chars)
         for c in chars.values():
@@ -517,7 +540,8 @@ def setup_camera(chars, scenes, total):
             local = (f - s["start"]) / max(1, s["end"] - s["start"])
             pts = [head(chars[n]) for n in names]
             ctr = sum(pts, Vector()) / len(pts)
-            push = ease(local)                            # slow push-in during every shot
+            last = LOOP and s is scenes[-1]
+            push = 1 - ease(local) if last else ease(local)   # slow push-in during every shot; the loop scene backs out to where the video starts
             if kind == "close":
                 c = chars[names[0]]
                 fwd = Vector((math.sin(c.root.rotation_euler.z), -math.cos(c.root.rotation_euler.z), 0))
@@ -527,7 +551,7 @@ def setup_camera(chars, scenes, total):
                 pos = ctr + d * (3.4 - 0.7 * push) * far + Vector((0, 0, 0.15))
                 tgt = ctr + Vector((0, 0, -0.15))
             elif kind == "crash":                          # fast zoom that lands on the face
-                q = 1 - (1 - min(1, (f - s["start"]) / FPS / 0.4)) ** 3
+                q = push if last else 1 - (1 - min(1, (f - s["start"]) / FPS / 0.4)) ** 3
                 pos = ctr + Vector((0.3, -(11.5 - 7.6 * q - 0.4 * push) * max(1, big), 0.5 - 0.3 * q))
                 tgt = ctr
             elif kind == "low":                            # hero shot from the ground
@@ -561,14 +585,19 @@ def setup_camera(chars, scenes, total):
                 pos = ctr + Vector((-2.0 + 1.4 * push, -(max(6.4 + spread * 1.75, min(19, (spread + 1.0) / 0.38 + 1.3)) - 1.3 * push) * max(1, big * 0.8), 1.4))
                 tgt = ctr + Vector((0, 0, -0.6))
             # tiny handheld drift so it never looks frozen
-            pos += Vector((0.05 * math.sin(f * 0.07), 0, 0.04 * math.sin(f * 0.11)))
+            ft = loop_time(f)
+            pos += Vector((0.05 * math.sin(ft * 0.07), 0, 0.04 * math.sin(ft * 0.11)))
             hit = 0.0
             if s.get("shake"):
                 hit = 0.09
             if s.get("fx") == "explosion":
                 hit = max(hit, 0.5 * math.exp(-(f - s["start"]) / FPS * 3))
-            j = Vector((math.sin(f * 2.9), 0, math.cos(f * 3.7))) * hit
+            j = Vector((math.sin(ft * 2.9), 0, math.cos(ft * 3.7))) * hit
             pos, tgt = pos + j, tgt + j * 0.6
+            if LOOP and f == 0:
+                start = (pos.copy(), tgt.copy())
+            elif loop_mix(f):
+                pos, tgt = pos.lerp(start[0], loop_mix(f)), tgt.lerp(start[1], loop_mix(f))
             cam.location = pos
             target.location = tgt
             cam.keyframe_insert("location", frame=f)

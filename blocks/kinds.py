@@ -376,8 +376,9 @@ def make(S):
                 return
             S.key_all([self.root], f)
             hop, per = (1.2, 0.6) if "jump" in kinds or "panic" in kinds else (0.28, 0.42)
+            t = S.loop_time(f) / FPS
             for o, x, y, r, yaw in self.items:
-                q = (f / FPS / per + r) % 1
+                q = (t / per + r) % 1
                 z = 0 if "still" in kinds else hop * 4 * q * (1 - q)
                 sq = 0 if "still" in kinds else -0.16 * math.exp(-(min(q, 1 - q) / 0.1) ** 2)
                 rx = 0.0
@@ -386,11 +387,11 @@ def make(S):
                     if k < 1:
                         z, sq, rx = 11 * (1 - max(0, k) ** 2), 0, 4 * (1 - max(0, k))
                 if "float" in kinds:
-                    z, sq = 2.2 * math.sin(r * 40) + 0.3 * math.sin(f / FPS * 2 + r * 9), 0
-                    rx = 0.4 * math.sin(f / FPS + r * 6)
+                    z, sq = 2.2 * math.sin(r * 40) + 0.3 * math.sin(t * 2 + r * 9), 0
+                    rx = 0.4 * math.sin(t + r * 6)
                 s = self.size
                 o.location = (x, y, z)
-                o.rotation_euler = (rx, 0, yaw + (f / FPS * 5 if "spin" in kinds else 0.25 * math.sin(f / FPS * 3 + r * 9)))
+                o.rotation_euler = (rx, 0, yaw + (t * 5 if "spin" in kinds else 0.25 * math.sin(t * 3 + r * 9)))
                 o.scale = (s * (1 - sq * 0.5), s * (1 - sq * 0.5), s * (1 + sq))
                 S.key_all([o], f)
 

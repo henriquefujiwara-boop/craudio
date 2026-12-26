@@ -9,7 +9,7 @@ Without --now, videos go up private and YouTube makes them public at the posting
 DIR/youtube-posts.json records what was uploaded, so a second run never posts a video twice.
 --posted holds the records of earlier releases, so posts from different runs never land close together.
 """
-import argparse, datetime as dt, glob, json, os, sys, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, glob, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 TOKEN_URL = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
@@ -19,6 +19,7 @@ SLOTS = {"story": (12, 18), "brainrot": (15, 21)}   # posting hours, São Paulo 
 GAP = dt.timedelta(hours=2)   # least time between two public posts (Henrique: never two in the same hour)
 CATEGORY = "24"           # Entertainment
 RECORD = "youtube-posts.json"
+SUBSCRIBE = "Subscribe so you don't miss tomorrow's videos!"
 
 
 def request(url, data, headers, method="POST"):
@@ -85,6 +86,15 @@ def posted_times(paths):
     return out
 
 
+def with_subscribe(text):
+    """Every description asks people to subscribe (Henrique, 2026-12-25). Added above the hashtags if the script forgot."""
+    text = text.strip()
+    if re.search(r"\bsubscribe\b", text, re.I):
+        return text
+    body, sep, tags = text.rpartition("\n\n")
+    return f"{body}\n\n{SUBSCRIBE}\n\n{tags}" if sep and tags.startswith("#") else f"{text}\n\n{SUBSCRIBE}"
+
+
 def resource(meta, due, privacy, kids):
     title = " ".join(meta["title"].split())
     if not title or len(title) > 100:
@@ -93,7 +103,7 @@ def resource(meta, due, privacy, kids):
     if due:   # YouTube only accepts publishAt on a private video, and makes it public at that time
         status.update(privacyStatus="private",
                       publishAt=due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    return {"snippet": {"title": title, "description": meta["description"].strip(), "tags": meta.get("tags") or [],
+    return {"snippet": {"title": title, "description": with_subscribe(meta["description"]), "tags": meta.get("tags") or [],
                         "categoryId": CATEGORY, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": status}
 

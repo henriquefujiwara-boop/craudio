@@ -32,7 +32,15 @@ for older teens and young adults, never for children.
 3. For each video, write `scripts/queue/<id>.json` (file name MUST equal the "id") in the format below.
    - 8 to 12 scenes, 30 to 50 seconds total (about 80 to 130 spoken words). One sentence per scene.
    - Scene 1 is the hook, no greeting: start in the middle of the problem, in under 12 words. Vary the opening.
-     Something new must happen every scene. Final scene: the punchline plus a very short, varied call to follow.
+     Something new must happen every scene. The scene before the last is the punchline.
+   - **Every video is a perfect loop.** The last scene is a short bridge (3 to 8 words, no . ! ? at the end) that starts a
+     sentence, and scene 1 finishes it, so nobody notices where the video starts over. Write both together and read them
+     aloud as one sentence: "And that is exactly how" -> "Leo typed one letter and the group chat collapsed." Scene 1 must also
+     work alone as the hook. For a "What if" hook, bridge with something like "Which makes you wonder," -> "what if a duck doubled every minute?"
+     Vary the bridge every video. No spoken "follow" or "subscribe": it would break the loop.
+     The last scene automatically gets scene 1's place, cast, positions and shot, and glides into the first frame, so only
+     give it "text" and calm "actions" for scene 1's cast (no walk, run, fly, drop, collapse, fx, sfx, tag, big, counter, shake).
+     Scene 1 can't use "fx", "drop" or "pop". Both scenes are spoken by the narrator.
    - 2 to 4 people in a story (brainrot can have any cast). Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
      and a start "pos" [x, y]. Characters stand on the sidewalk: x from -8 to 8, y from 0 to 0.6.
      Keep them at least 2 apart, and within about 5 of each other: the picture is narrow, so a spread-out cast looks tiny. Vary names and colors from earlier stories.
@@ -60,14 +68,14 @@ for older teens and young adults, never for children.
    - `cover`: 2 to 4 punchy words for the first frame. `pin_comment`: a short question that invites replies.
    - Title: under 70 characters, curiosity-driven, ending with #shorts. Tags: 5 to 8.
    - Description (it goes on YouTube as written): 2 to 3 short sentences that tease the story without
-     giving away the ending, then a line inviting people to follow, then a line with 4 to 6 hashtags.
+     giving away the ending, then a line that asks people to **subscribe** (always, worded differently each time), then a line with 4 to 6 hashtags.
      Use web search to pick hashtags that are active now and truly match the story: 2 or 3 about its topic,
      1 or 2 about the format (such as #animation or #comedy) and #shorts. The 3 most relevant go first.
      No unrelated trending hashtags: YouTube can remove videos for misleading ones.
      Use "\n\n" between the parts.
      No links and no < or > characters.
    - Check every script before pushing: `pip install numpy pillow`, then `python make_short_3d.py scripts/queue/X.json --check`.
-     `scripts/ready/` or `scripts/done/duck-doubles-every-minute.json` is a full brainrot example.
+     `scripts/ready/` or `scripts/done/duck-doubles-every-minute.json` is a full brainrot example (it is older than the loop rule, so its ending is out of date).
 4. Commit only the scripts with the message "Daily scripts YYYY-MM-DD" and push
    to `main` (`git push origin HEAD:main`). The push starts the render workflow.
 
@@ -80,7 +88,7 @@ Never upload to YouTube, change the workflow, or touch secrets.
   "setting": "town",
   "title": "He Typed K And The Group Chat Collapsed #shorts",
   "cover": "HE JUST SAID K",
-  "description": "Leo sent one letter. Mia called an emergency meeting. It got worse from there.\n\nFollow for a new unhinged story every day.\n\n#groupchat #relatable #comedy #animation #shorts",
+  "description": "Leo sent one letter. Mia called an emergency meeting. It got worse from there.\n\nSubscribe for a new unhinged story every day.\n\n#groupchat #relatable #comedy #animation #shorts",
   "tags": ["group chat", "relatable", "comedy", "animation", "3d animation", "shorts"],
   "pin_comment": "Who's the 'k' person in your group chat? 💀",
   "accent": "#ffd60a",
@@ -93,7 +101,8 @@ Never upload to YouTube, change the workflow, or touch secrets.
     {"text": "Leo typed one letter, and the group chat collapsed.", "shot": "wide:mia,leo",
      "actions": [{"who": "mia", "do": "walk", "to": [-1, 0]}, {"who": "leo", "do": "angry"}]},
     {"text": "Did you just say K?", "voice": "af_bella", "talker": "mia", "shot": "close:mia",
-     "actions": [{"who": "mia", "do": "shocked"}, {"who": "leo", "do": "think"}]}
+     "actions": [{"who": "mia", "do": "shocked"}, {"who": "leo", "do": "think"}]},
+    {"text": "And that is exactly how", "actions": [{"who": "mia", "do": "sad"}, {"who": "leo", "do": "smug"}]}
   ]
 }
 ```
