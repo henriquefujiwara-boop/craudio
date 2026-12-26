@@ -94,6 +94,11 @@ class Char:
     def __init__(self, key, spec):
         self.key = key
         self.spec = spec
+        if spec.get("model", "avatar") == "avatar":
+            import avatar
+            avatar.build(globals(), self, key, spec)
+            self.ready()
+            return
         self.root = empty(f"{key}_root", (0, 0, 0))
         self.hips = empty(f"{key}_hips", (0, 0, 0.95), self.root)
         sk, sh, pa = spec.get("skin", "#f1c27d"), spec.get("shirt", "#3a86ff"), spec.get("pants", "#22223b")
@@ -425,13 +430,14 @@ def animate(chars, scenes, env, total):
             c.hips.location = (0, 0, c.hip_z + bob)
             c.legs[0].rotation_euler = (leg if not sit else -1.4, 0, 0)
             c.legs[1].rotation_euler = (-leg if not sit else -1.4, 0, 0)
-            c.shins[0].rotation_euler = (knee_l if not sit else 1.4, 0, 0)
-            c.shins[1].rotation_euler = (knee_r if not sit else 1.4, 0, 0)
+            stiff = getattr(c, "stiff", 1.0)                      # avatars barely bend their limbs
+            c.shins[0].rotation_euler = (knee_l * stiff if not sit else 1.4 * (stiff == 1), 0, 0)
+            c.shins[1].rotation_euler = (knee_r * stiff if not sit else 1.4 * (stiff == 1), 0, 0)
             c.torso.rotation_euler = (P["tp"], P["tr"] + (P["hr"] * 0.8 if c.thing else 0), 0)
             c.arms[0].rotation_euler = (-P["al"], P["als"], 0)                # left arm (-X side)
             c.arms[1].rotation_euler = (-P["ar"], -P["ars"], 0)
-            c.fores[0].rotation_euler = (-P["el"], 0, 0)
-            c.fores[1].rotation_euler = (-P["er"], 0, 0)
+            c.fores[0].rotation_euler = (-P["el"] * stiff, 0, 0)
+            c.fores[1].rotation_euler = (-P["er"] * stiff, 0, 0)
             c.neck.rotation_euler = (P["hp"], P["hr"], P["hy"])
             blink = 1.0
             if c.blink_next <= f < c.blink_next + 3:
@@ -446,6 +452,8 @@ def animate(chars, scenes, env, total):
                 br.location = (side * 0.17, c.face_y, 0.2 + P["brow"] - (0.05 if "smug" in kinds else 0))
                 br.rotation_euler = (0, side * P["tilt"], 0)
             c.mouth.scale = ((1.0 - 0.25 * mouth_open) * (1.5 if kinds & {"laugh", "happy"} else 1), 1, 1 + 3.4 * mouth_open)
+            if hasattr(c, "stiff") and kinds & {"sad", "angry"} and mouth_open < 0.15:
+                c.mouth.scale.z = -0.8                            # the printed smile turns into a frown
             key_all([c.root, c.hips, c.torso, c.neck, c.mouth] + c.legs + c.shins + c.arms + c.fores + c.eyes + c.brows, f)
     # show each cast member only in its own scenes
     for c in chars.values():

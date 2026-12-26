@@ -1,0 +1,41 @@
+{
+ "style": "blocks",
+ "voice": "am_michael",
+ "id": "landlord-is-a-duck",
+ "setting": "room",
+ "accent": "#ffd43b",
+ "title": "They Never Read The Lease. Their Landlord Is A Duck 🦆 #shorts",
+ "cover": "THEIR LANDLORD IS A DUCK",
+ "description": "Dax and Ines finally found a cheap apartment. The landlord does not speak, does not blink, and does inspections.\n\nSubscribe to see if Dax, Ines and Gary survive the lease.\n\n#roommates #firstapartment #relatable #animation #comedy #shorts",
+ "tags": ["roommates", "first apartment", "landlord", "relatable", "funny animation", "3d animation", "shorts"],
+ "pin_comment": "Would you pay rent to Gary? 🦆",
+ "characters": {
+  "dax": {"regular": "dax", "pos": [-1.5, 0]},
+  "ines": {"regular": "ines", "pos": [1.6, 0]},
+  "gary": {"regular": "gary", "pos": [0, 0.3]},
+  "toast": {"kind": "toaster", "size": 0.8, "count": 40, "area": [8, 4], "pos": [0, 3.2]},
+  "flock": {"kind": "duck", "color": "#ffffff", "size": 0.7, "count": 45, "area": [9, 5], "pos": [0, 3.4]}
+ },
+ "scenes": [
+  {"text": "Dax never read the lease, so their landlord is a duck.", "shot": "wide:dax,ines", "cast": ["dax", "ines", "gary"],
+   "actions": [{"who": "dax", "do": "shocked"}, {"who": "ines", "do": "angry"}, {"who": "ines", "do": "look:dax"}, {"who": "gary", "do": "smug"}]},
+  {"text": "His name is Gary. He does not speak. He does inspections.", "shot": "low:gary", "cast": ["gary", "ines"], "at": {"gary": [0, 0], "ines": [1.9, 1.2]},
+   "actions": [{"who": "gary", "do": "nod"}, {"who": "ines", "do": "panic"}]},
+  {"text": "Dax. Page one says, the landlord is a duck.", "voice": "af_bella", "talker": "ines", "shot": "close:ines", "cast": ["dax", "ines"],
+   "actions": [{"who": "ines", "do": "talk"}, {"who": "ines", "do": "angry"}, {"who": "dax", "do": "think"}]},
+  {"text": "I thought Duck was his last name!", "voice": "am_puck", "talker": "dax", "shot": "crash:dax", "cast": ["dax"], "at": {"dax": [0, 0]},
+   "actions": [{"who": "dax", "do": "panic"}]},
+  {"text": "Rent is nine slices of toast. Gary counts them.", "shot": "two:gary,dax", "set": "kitchen", "tag": "Rent day", "cast": ["dax", "gary"], "at": {"dax": [-1.1, 0], "gary": [1.1, 0]},
+   "actions": [{"who": "gary", "do": "look:dax"}, {"who": "gary", "do": "think"}, {"who": "dax", "do": "panic"}]},
+  {"text": "So Dax had a plan. He bought forty toasters.", "shot": "wide:dax,ines", "set": "kitchen", "cast": ["dax", "ines", "toast"], "sfx": "ding",
+   "counter": {"from": 1, "to": 40, "suffix": " TOASTERS"},
+   "actions": [{"who": "toast", "do": "drop"}, {"who": "dax", "do": "flex"}, {"who": "ines", "do": "shocked"}]},
+  {"text": "By Friday, every duck in the city could smell it.", "shot": "wide:gary", "set": "city", "tag": "Friday", "cast": ["gary", "flock"], "at": {"gary": [0, 0]},
+   "actions": [{"who": "flock", "do": "jump"}, {"who": "gary", "do": "shocked"}]},
+  {"text": "We have forty six landlords now, Dax.", "voice": "af_bella", "talker": "ines", "shot": "wide:dax,ines", "cast": ["dax", "ines", "gary", "flock"],
+   "actions": [{"who": "ines", "do": "talk"}, {"who": "ines", "do": "point:dax"}, {"who": "dax", "do": "happy"}, {"who": "flock", "do": "jump"}, {"who": "gary", "do": "still"}]},
+  {"text": "That night, Gary brought a new lease. Dax signed it immediately.", "shot": "two:dax,gary", "set": "bedroom", "cast": ["dax", "gary"], "at": {"dax": [-1.1, 0], "gary": [1.1, 0]},
+   "actions": [{"who": "dax", "do": "smug"}, {"who": "dax", "do": "nod"}, {"who": "gary", "do": "dance"}]},
+  {"text": "Which means that, once again,", "actions": [{"who": "dax", "do": "think"}, {"who": "ines", "do": "sad"}, {"who": "gary", "do": "smug"}]}
+ ]
+}

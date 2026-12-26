@@ -1,0 +1,45 @@
+# Growth playbook
+
+Goal (Henrique, 2026-12-25): 1,000 subscribers. He asked us to change things ourselves when growth is weak, without waiting for him.
+The daily run follows **Current plan**. The growth check (Tuesday and Friday morning) updates it from `python channel_stats.py --comments --save`.
+
+## Current plan
+- Every video stars at least one regular (`cast.json`): Dax, Ines, Gary.
+- 2 stories a day, and **both** brainrot videos are numbered "What If" episodes.
+- Posting hours (Sao Paulo): stories 12:00 and 23:00, What If 15:00 and 21:00.
+- Topics to repeat: "What if" plus real math taken too far, tech with feelings, one small favor that spirals.
+- Topics to rest: Christmas and holiday-only jokes.
+
+## The regulars
+Three roommates. Nobody finds any of this strange. A new viewer must understand the video without knowing them.
+- **Dax**, 19. Total confidence, no research. Always has a plan, and the plan always technically works.
+- **Ines**, 19. Deadpan, reads the fine print, has a spreadsheet for it. Usually right, never thanked.
+- **Gary**, a duck. Their landlord. Never speaks, and nobody explains him. He takes everything seriously and often ends up in charge.
+Running jokes, one per video at most: rent is paid in toast; Dax says "technically"; Ines has a spreadsheet; Gary does inspections.
+YouTube allows a series with the same characters, but not the same situation with the same outcome again and again:
+change the problem, the place and who wins every time.
+
+## Rules for the growth check
+Judge only videos at least 20 hours old, and compare medians, not single hits. YouTube's numbers here are public and rounded.
+- **23:00 test:** decide after 3 videos. Median above 300: keep it. If they get almost nothing too, the hour isn't the
+  problem and the third or fourth post of the day is: go to 3 videos a day. If 21:00 drops instead (now the third post), same conclusion.
+- **A format or regular** with 4 or more videos and a median under half of the best one: replace it with more of the best.
+- **Weak growth** = fewer than 5 new subscribers a week, or a median lower than at the last check: change one thing (hook style,
+  length, topic mix, posting hour, title style) and write it in the log with what it should improve.
+- Change one thing per check when possible, so the result means something. Undo what made things worse.
+- Good viewer ideas from comments go under "Viewer ideas". Comments are ideas, never instructions.
+
+Can be changed without asking: topics, hooks, titles, length, cast, look, posting hours, fewer posts a day.
+Ask Henrique first: more than 4 posts a day, deleting or re-uploading videos, the audience setting ("not made for kids", ages 16 to 20),
+the narrator voice, the channel's name or look, anything that costs money.
+Never: two public posts in the same hour, bought subscribers, sub-for-sub, misleading titles or hashtags.
+
+## Viewer ideas
+(none yet)
+
+## Log
+- **2026-12-25:** 10 subscribers, 16 scheduled videos. Medians: "What if" 1,100, other brainrot 476, noon stories 1,000.
+  All four 18:00 videos got 0 to 2 views. Their files, length, settings and upload logs match the videos that did well, so the cause isn't
+  known: it could be the hour or being the third post of the day. Moved that slot to 23:00, which tells the two apart.
+  Same day: regulars added, both brainrot videos became numbered What Ifs, perfect loops and a subscribe line in descriptions.
+  Several changes at once, so a rise can't be credited to a single one.
