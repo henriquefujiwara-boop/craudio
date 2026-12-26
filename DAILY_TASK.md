@@ -51,7 +51,8 @@ for older teens and young adults, never for children.
      The last scene automatically gets scene 1's place, cast, positions and shot, and glides into the first frame, so only
      give it "text" and calm "actions" for scene 1's cast (no walk, run, fly, drop, collapse, fx, sfx, tag, big, counter, shake).
      Scene 1 can't use "fx", "drop" or "pop". Both scenes are spoken by the narrator.
-   - 2 to 4 people in a story (brainrot can have any cast). Each needs skin, shirt, pants, hair (hex colors), optional "hair_style": "long",
+   - 2 to 4 people in a story (brainrot can have any cast). Each needs skin, shirt, pants, hair (hex colors), "hair_style": short, spiky, curly, long or ponytail,
+     "outfit": hoodie, jacket (with "inner": shirt color), tee (with "stripe": color) or shirt, optional "headphones"/"backpack": color,
      and a start "pos" [x, y]. Characters stand on the sidewalk: x from -8 to 8, y from 0 to 0.6.
      Keep them at least 2 apart, and within about 5 of each other: the picture is narrow, so a spread-out cast looks tiny. Vary guests' names and colors from earlier stories, and keep guests clearly different from the regulars.
    - `setting`: the main place. `"set"` in a scene switches place for that scene. Places: town, night, city, room, bedroom,
@@ -70,6 +71,8 @@ for older teens and young adults, never for children.
    - Extra cast: `{"kind": "duck", "size": 1.2, "pos": [0, 0], "color": "#hex"}` is an animal or object with a face, arms and
      legs that can do every action. Kinds: duck, chicken, cat, dog, bear, cow, frog, shark, toaster, fridge, phone, tv, toilet, burger, pizza, banana, car, rocket, ufo, earth, moon, sun, planet, trophy, money, ghost, alarm, brain, box, block, house. Add `"count": 2 to 80, "area": [width, depth]` for a swarm of them
      (actions: drop, jump, run with "to", float, spin, still). People also take "hat": "#hex" and "glasses": true.
+     People look like chunky online-game avatars (`blocks/avatar.py`), all our own designs: never copy a real Roblox avatar, face, item or logo,
+     and never write "Roblox" in a title, tag or description. Give every guest a different mix of hair, outfit and accessories.
    - Extra scene fields: `"cast": [keys]` (who is in this scene; everyone if left out: always set it when the cast is big),
      `"at": {key: [x, y]}` (new positions for this scene), `"fx"`: explosion, confetti, smoke or hearts (`"fx_at": [x, y, z]`),
      `"sfx"`: boom, pop, fart, ding, alarm or sad, `"shake": true`, `"hold": 0.5` (extra seconds),

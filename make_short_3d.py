@@ -104,6 +104,8 @@ def check(spec):
     need(spec.get("setting", "town") in sets, f"unknown setting {spec.get('setting')}")
     for k, c in cast.items():
         need(not c.get("kind") or c["kind"] in kinds, f"{k}: unknown kind {c.get('kind')}")
+        need(c.get("outfit", "tee") in ("hoodie", "jacket", "tee", "shirt"), f"{k}: unknown outfit {c.get('outfit')}")
+        need(c.get("hair_style", "short") in ("short", "spiky", "curly", "long", "ponytail"), f"{k}: unknown hair_style {c.get('hair_style')}")
     for i, sc in enumerate(spec["scenes"], 1):
         kind, _, who = sc.get("shot", "wide").partition(":")
         names = [w for w in who.split(",") if w] + [a["who"] for a in sc.get("actions", [])] + list(sc.get("cast", [])) + list(sc.get("at", {}))
