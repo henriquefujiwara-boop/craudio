@@ -10,6 +10,7 @@ The script JSON has "style": "blocks", a cast of original blocky characters and 
   "scenes": [{"text": "In this town, nobody ever smiled.", "shot": "wide",
               "actions": [{"who": "mia", "do": "sad"}], "talker": "mia"}]
 }
+Videos loop: the last scene's text runs into scene 1's text and its picture ends on the first frame ("loop": false turns it off).
 Scenes can also carry "tag", "big", "counter", "sfx", "set", "cast", "at", "shake" and "fx": see DAILY_TASK.md.
 Narration is spoken by the narrator voice; a scene with "voice" uses that voice instead (for a
 character's line). Animation is computed frame by frame in blocks/scene3d.py.
@@ -92,8 +93,28 @@ def check(spec):
         for n in names:
             need(n in cast, f"scene {i}: {n!r} is not a character")
             need(n not in cast or not sc.get("cast") or n in sc["cast"], f"scene {i}: {n!r} is not in this scene's cast")
+    if spec.get("loop", True):
+        one, end = spec["scenes"][0], spec["scenes"][-1]
+        need(len(spec["scenes"]) > 2, "a loop needs at least 3 scenes")
+        need(not re.search(r"[.!?;:]\W*$", end.get("text", "")), "last scene: its text must be the unfinished start of a sentence that scene 1's text completes, with no . ! ? at the end")
+        need(one.get("voice") == end.get("voice"), "the last scene and scene 1 need the same voice (one sentence runs across the loop)")
+        for f in ("fx", "sfx", "tag", "big", "counter", "shake"):
+            need(not end.get(f), f"last scene: no \"{f}\", it would jump when the video starts over")
+        need(not one.get("fx"), "scene 1: no \"fx\", it would jump when the video starts over")
+        for n, sc, no in ((1, one, ("pop", "drop")), (len(spec["scenes"]), end, ("walk", "run", "fly", "drop", "collapse"))):
+            for a in sc.get("actions", []):
+                need(a["do"].split(":")[0] not in no, f"scene {n}: \"{a['do']}\" does not work where the video loops")
     if bad:
         raise SystemExit("Script problems:\n  " + "\n  ".join(bad))
+
+
+def close_loop(spec):
+    """The last scene takes over scene 1's place, cast, positions and camera shot. Blender then eases it into the first frame."""
+    one, end = spec["scenes"][0], spec["scenes"][-1]
+    cast = one.get("cast") or list(spec["characters"])
+    at = {k: one.get("at", {}).get(k) or spec["characters"][k].get("pos", [0, 0]) for k in cast}
+    end = dict(end, cast=cast, at=at, shot=one.get("shot", "wide"), set=one.get("set", spec.get("setting", "town")))
+    return dict(spec, scenes=spec["scenes"][:-1] + [end])
 
 
 def overlays(sc, st, d, accent):
@@ -144,6 +165,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     cover = (spec.get("cover") or "").upper().replace("{", "").replace("}", "")
     if cover:
         ev.append(r"Dialogue: 5,0:00:00.00,0:00:01.30,Cover,,0,0,0,,{\pos(540,560)\fad(0,250)}" + cover)
+        if spec.get("loop", True):      # the hook fades in as the video runs back into its first frame
+            end = starts[-1] + durations[-1]
+            ev.append(f"Dialogue: 5,{ms.ass_time(end - 0.4)},{ms.ass_time(end + 1)},Cover,,0,0,0,," + r"{\pos(540,560)\fad(330,0)}" + cover)
     for sc, st, d in zip(spec["scenes"], starts, durations):
         ev += overlays(sc, st, d, accent)
     for words, st, d in zip(scene_words, starts, durations):
@@ -186,6 +210,9 @@ def add_sfx(spec, starts, path):
 def prep(spec, work, a):
     """Voice, timings, captions and the Blender plan, all written into the work dir."""
     check(spec)
+    loop = spec.get("loop", True)
+    if loop:
+        spec = close_loop(spec)
     accent = spec.get("accent", "#ffd60a")
     GAP = 0.15 if spec.get("series") != "brainrot" else 0.08
     durations, scene_words, wavs = [], [], []
@@ -215,7 +242,7 @@ def prep(spec, work, a):
 
     rx, ry = (int(v) for v in a.res.split("x"))
     plan = {"fps": FPS, "res": [rx, ry], "samples": a.samples, "setting": spec.get("setting", "town"),
-            "characters": spec["characters"],
+            "characters": spec["characters"], "loop": loop,
             "stills": spec.get("stills"), "scenes": [dict(sc, start=fb[i], end=fb[i + 1]) for i, sc in enumerate(spec["scenes"])],
             "env": envelope(os.path.join(work, "voice.wav"), fb[-1])}
     add_sfx(spec, starts, os.path.join(work, "voice.wav"))      # after the envelope, so mouths ignore the effects
@@ -259,7 +286,7 @@ def frames(work, chunk="1/1"):
 
 def assemble(work, out_dir):
     job = json.load(open(os.path.join(work, "job.json")))
-    total, accent, cuts = job["total"], job["accent"], job["cuts"]
+    total, cuts = job["total"], job["cuts"]
     have = len([f for f in os.listdir(os.path.join(work, "frames")) if f.startswith("f_")])
     if have < job["frames"]:
         raise SystemExit(f"missing frames: {have} of {job['frames']}")
@@ -275,8 +302,7 @@ def assemble(work, out_dir):
         afil = ";".join(parts) + f";[1:a]{''.join(labs)}amix=inputs={n + 1}:duration=first:normalize=0[vo]"
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.abspath(os.path.join(out_dir, f"{job['id']}.mp4"))
-    vf = (f"[0:v]scale={W}:{H}:flags=lanczos,eq=saturation=1.08,ass=caps.ass,"
-          f"drawbox=x=0:y=ih-10:w=iw*t/{total:.3f}:h=10:color={accent}:t=fill[v]")
+    vf = (f"[0:v]scale={W}:{H}:flags=lanczos,eq=saturation=1.08,ass=caps.ass[v]")      # no progress bar: it would give the loop away
     ms.run(["ffmpeg", "-y", "-framerate", str(FPS), "-i", "frames/f_%04d.jpg", "-i", "voice.wav",
             "-i", "whoosh.wav", "-filter_complex", vf + ";" + afil,
             "-map", "[v]", "-map", "[vo]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
