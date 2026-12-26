@@ -1,0 +1,671 @@
+{
+ "id": "snooze-stops-the-planet",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 6,
+ "setting": "bedroom",
+ "accent": "#ff922b",
+ "title": "What If Snooze Paused The Whole Planet? ⏰ (#6) #shorts",
+ "cover": "SNOOZE STOPS THE PLANET",
+ "description": "Dax wants nine more minutes. Earth stops spinning, but nothing on it does. The speeds are real, the shark is not.\n\nWhat's your What If? Subscribe and leave it in the comments.\n\n#whatif #snooze #physics #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "snooze button",
+  "earth stops spinning",
+  "physics",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How many snoozes before you get up? And what What If should we try next? ⏰",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "alarm": {
+   "kind": "alarm",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.5,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "car": {
+   "kind": "car",
+   "size": 0.9,
+   "color": "#e64980",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fridge": {
+   "kind": "fridge",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "shark": {
+   "kind": "shark",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "cows": {
+   "kind": "cow",
+   "count": 14,
+   "size": 0.6,
+   "area": [
+    9,
+    4
+   ],
+   "pos": [
+    0,
+    2
+   ]
+  },
+  "homes": {
+   "kind": "house",
+   "count": 7,
+   "size": 0.8,
+   "area": [
+    13,
+    3
+   ],
+   "pos": [
+    0,
+    5
+   ]
+  },
+  "sharks": {
+   "kind": "shark",
+   "count": 9,
+   "size": 0.55,
+   "area": [
+    8,
+    2.5
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if the snooze button paused the entire planet?",
+   "shot": "two:dax,alarm",
+   "cast": [
+    "dax",
+    "alarm"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "alarm": [
+     1.1,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:alarm"
+    },
+    {
+     "who": "alarm",
+     "do": "panic"
+    },
+    {
+     "who": "alarm",
+     "do": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Dax taps it once. Earth stops spinning. Nothing on it does.",
+   "shot": "crash:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0
+    ],
+    "moon": [
+     2.1,
+     1.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Around the equator, everyone is flying east, faster than a fighter jet cruises.",
+   "shot": "follow:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "gary",
+    "car",
+    "cows"
+   ],
+   "at": {
+    "ines": [
+     -3.4,
+     0,
+     1.8
+    ],
+    "gary": [
+     -5,
+     0.9,
+     2.5
+    ],
+    "car": [
+     -1.6,
+     1.5,
+     2.6
+    ],
+    "cows": [
+     0,
+     5,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "fly",
+     "to": [
+      3,
+      0,
+      2.4
+     ]
+    },
+    {
+     "who": "gary",
+     "do": "fly",
+     "to": [
+      1.4,
+      0.9,
+      3
+     ]
+    },
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "car",
+     "do": "fly",
+     "to": [
+      5,
+      1.5,
+      3
+     ]
+    },
+    {
+     "who": "car",
+     "do": "tumble"
+    },
+    {
+     "who": "cows",
+     "do": "float"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 1670,
+    "suffix": " KM/H"
+   }
+  },
+  {
+   "text": "Dax. Did you hit snooze?",
+   "shot": "close:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "gary",
+    "cows"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0,
+     3
+    ],
+    "gary": [
+     1.5,
+     0.9,
+     3.3
+    ],
+    "cows": [
+     0,
+     5,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "float"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "gary",
+     "do": "float"
+    },
+    {
+     "who": "gary",
+     "do": "spin"
+    },
+    {
+     "who": "cows",
+     "do": "float"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "The air keeps going too. That is wind faster than sound.",
+   "shot": "wide:fridge",
+   "set": "desert",
+   "cast": [
+    "fridge",
+    "homes",
+    "cows"
+   ],
+   "at": {
+    "fridge": [
+     0,
+     -1,
+     1
+    ],
+    "homes": [
+     0,
+     6
+    ],
+    "cows": [
+     0,
+     3.5,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "fridge",
+     "do": "float"
+    },
+    {
+     "who": "fridge",
+     "do": "panic"
+    },
+    {
+     "who": "homes",
+     "do": "jump"
+    },
+    {
+     "who": "homes",
+     "do": "spin"
+    },
+    {
+     "who": "cows",
+     "do": "float"
+    }
+   ],
+   "shake": true,
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    5,
+    1
+   ],
+   "sfx": "boom"
+  },
+  {
+   "text": "Then the ocean arrives. There is a shark in the kitchen.",
+   "shot": "pull:shark",
+   "set": "kitchen",
+   "cast": [
+    "shark",
+    "fridge",
+    "sharks"
+   ],
+   "at": {
+    "shark": [
+     0,
+     0
+    ],
+    "fridge": [
+     -2,
+     1.2
+    ],
+    "sharks": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "shark",
+     "do": "happy"
+    },
+    {
+     "who": "shark",
+     "do": "wave"
+    },
+    {
+     "who": "fridge",
+     "do": "shocked"
+    },
+    {
+     "who": "sharks",
+     "do": "drop"
+    }
+   ]
+  },
+  {
+   "text": "Gary adds him to the lease.",
+   "shot": "two:gary,shark",
+   "set": "kitchen",
+   "cast": [
+    "gary",
+    "shark"
+   ],
+   "at": {
+    "gary": [
+     -1.1,
+     0
+    ],
+    "shark": [
+     1.2,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "look:shark"
+    },
+    {
+     "who": "shark",
+     "do": "dance"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Nine minutes later, Earth starts again. Now everyone flies back.",
+   "shot": "follow:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "gary",
+    "car"
+   ],
+   "at": {
+    "ines": [
+     4,
+     0,
+     2.2
+    ],
+    "gary": [
+     5.2,
+     0.9,
+     3
+    ],
+    "car": [
+     2.4,
+     1.6,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "fly",
+     "to": [
+      -3,
+      0,
+      2
+     ]
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "gary",
+     "do": "fly",
+     "to": [
+      -1.6,
+      0.9,
+      2.6
+     ]
+    },
+    {
+     "who": "gary",
+     "do": "spin"
+    },
+    {
+     "who": "car",
+     "do": "fly",
+     "to": [
+      -5,
+      1.6,
+      2.8
+     ]
+    },
+    {
+     "who": "car",
+     "do": "panic"
+    }
+   ],
+   "tag": "9 minutes later",
+   "shake": true
+  },
+  {
+   "text": "Technically, I need four more.",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "alarm"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "alarm": [
+     1.6,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "alarm",
+     "do": "panic"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax",
+   "sfx": "alarm"
+  },
+  {
+   "text": "By snooze five, the Moon has filed a noise complaint.",
+   "shot": "orbit:moon",
+   "set": "space",
+   "cast": [
+    "moon",
+    "earth"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0
+    ],
+    "earth": [
+     -2.6,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "angry"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "earth",
+     "do": "spin"
+    },
+    {
+     "who": "earth",
+     "do": "sad"
+    }
+   ],
+   "tag": "Snooze 5"
+  },
+  {
+   "text": "Dax. It is Saturday.",
+   "shot": "close:ines",
+   "set": "beach",
+   "cast": [
+    "ines",
+    "shark",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "shark": [
+     1.7,
+     1
+    ],
+    "gary": [
+     -1.5,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "shark",
+     "do": "sad"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines",
+   "sfx": "sad",
+   "hold": 0.4
+  },
+  {
+   "text": "So Dax goes back to bed and wonders,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "alarm",
+     "do": "sad"
+    }
+   ]
+  }
+ ]
+}

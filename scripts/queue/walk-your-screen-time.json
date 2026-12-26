@@ -1,0 +1,584 @@
+{
+ "id": "walk-your-screen-time",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 7,
+ "setting": "room",
+ "accent": "#4dabf7",
+ "title": "What If Your Screen Time Was Walking Time? 📱 (#7) #shorts",
+ "cover": "WALK YOUR SCREEN TIME",
+ "description": "Every hour of scrolling is now an hour of walking. Dax says he can handle it. Dax has not seen his weekly report.\n\nSubscribe, then send us the What If that keeps you up at night.\n\n#screentime #whatif #doomscrolling #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "screen time",
+  "doomscrolling",
+  "walking",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Drop your screen time. How far would you get? And what's your What If? 📱",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 0.9,
+   "color": "#7048e8",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.5,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bear": {
+   "kind": "bear",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "trophy": {
+   "kind": "trophy",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "run": {
+   "skin": "#b57a4e",
+   "shirt": "#37b24d",
+   "pants": "#495057",
+   "hair": "#2b1d0e",
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "count": 16,
+   "size": 0.75,
+   "area": [
+    9,
+    2.6
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if your screen time was walking time?",
+   "shot": "two:dax,phone",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "phone": [
+     1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax scrolls eight and a half hours a day. That is a marathon. Daily.",
+   "shot": "follow:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "phone",
+    "run"
+   ],
+   "at": {
+    "dax": [
+     3.4,
+     0
+    ],
+    "phone": [
+     4.8,
+     0.8
+    ],
+    "run": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "run",
+     "to": [
+      -3,
+      0
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "phone",
+     "do": "run",
+     "to": [
+      -1.6,
+      0.8
+     ]
+    },
+    {
+     "who": "run",
+     "do": "jump"
+    }
+   ],
+   "tag": "Day 1",
+   "counter": {
+    "from": 0,
+    "to": 42.5,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "So technically, I'm an athlete.",
+   "shot": "low:dax",
+   "set": "stage",
+   "cast": [
+    "dax",
+    "trophy",
+    "run"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "trophy": [
+     -1.7,
+     0.5
+    ],
+    "run": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "trophy",
+     "do": "happy"
+    },
+    {
+     "who": "run",
+     "do": "still"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax",
+   "fx": "confetti"
+  },
+  {
+   "text": "Day one hundred. He crosses a desert without looking up.",
+   "shot": "wide:dax,bear",
+   "set": "desert",
+   "cast": [
+    "dax",
+    "phone",
+    "bear"
+   ],
+   "at": {
+    "dax": [
+     2.4,
+     -0.6
+    ],
+    "phone": [
+     3.7,
+     -0.4
+    ],
+    "bear": [
+     -0.4,
+     1.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "walk",
+     "to": [
+      -1.4,
+      -0.6
+     ]
+    },
+    {
+     "who": "phone",
+     "do": "walk",
+     "to": [
+      0,
+      -0.4
+     ]
+    },
+    {
+     "who": "bear",
+     "do": "shocked"
+    },
+    {
+     "who": "bear",
+     "do": "look:dax"
+    }
+   ],
+   "tag": "Day 100",
+   "counter": {
+    "from": 42,
+    "to": 4250,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "Day nine hundred forty three. He has walked around the whole planet.",
+   "shot": "wide:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     0,
+     1.5
+    ],
+    "moon": [
+     3.4,
+     6,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "earth",
+     "do": "spin"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    }
+   ],
+   "tag": "Day 943",
+   "counter": {
+    "from": 4250,
+    "to": 40075,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "He walks right past his own house.",
+   "shot": "wide:ines,gary",
+   "set": "town",
+   "cast": [
+    "dax",
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     -2.6,
+     -1.4
+    ],
+    "ines": [
+     0.7,
+     0.5
+    ],
+    "gary": [
+     -0.9,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "walk",
+     "to": [
+      2.6,
+      -1.4
+     ]
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "gary",
+     "do": "look:dax"
+    },
+    {
+     "who": "gary",
+     "do": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Dax! You owe nine hundred days of toast!",
+   "shot": "crash:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "ines",
+     "do": "jump"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "He gives her a thumbs up, and likes a soup video.",
+   "shot": "follow:dax",
+   "set": "beach",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     3,
+     0
+    ],
+    "phone": [
+     4.3,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "walk",
+     "to": [
+      -2.6,
+      0
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "phone",
+     "do": "walk",
+     "to": [
+      -1.2,
+      0.7
+     ]
+    },
+    {
+     "who": "phone",
+     "do": "laugh"
+    }
+   ],
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    3,
+    1.2
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Year twenty five. He reaches the Moon.",
+   "shot": "two:dax,moon",
+   "set": "space",
+   "cast": [
+    "dax",
+    "moon"
+   ],
+   "at": {
+    "dax": [
+     -1.3,
+     0
+    ],
+    "moon": [
+     1.5,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "look:moon"
+    },
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Year 25",
+   "counter": {
+    "from": 40075,
+    "to": 384400,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "No signal?!",
+   "shot": "crash:dax",
+   "set": "space",
+   "cast": [
+    "dax",
+    "phone",
+    "moon"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "phone": [
+     1.6,
+     0.8
+    ],
+    "moon": [
+     -2.4,
+     2.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "phone",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "sad"
+    },
+    {
+     "who": "moon",
+     "do": "laugh"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax",
+   "sfx": "sad",
+   "shake": true,
+   "hold": 0.4
+  },
+  {
+   "text": "So on the long walk home, he wonders,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "phone",
+     "do": "sad"
+    }
+   ]
+  }
+ ]
+}

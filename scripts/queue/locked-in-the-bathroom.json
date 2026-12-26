@@ -1,0 +1,480 @@
+{
+ "id": "locked-in-the-bathroom",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "kitchen",
+ "accent": "#63e6be",
+ "title": "He Texted \"I'm Locked In\". Nobody Came To Help 🔒 #shorts",
+ "cover": "BRO IS LOCKED IN",
+ "description": "Dax is stuck in the bathroom. He asked for help in the worst possible words, and now everyone is proud of him.\n\nSubscribe if you have ever been locked in, either way.\n\n#lockedin #roommates #relatable #comedy #animation #shorts",
+ "tags": [
+  "locked in",
+  "roommates",
+  "group chat",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Be honest: are you locked in, or locked in? 🔒",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "toilet": {
+   "kind": "toilet",
+   "size": 1,
+   "pos": [
+    1.5,
+    0.4
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 0.8,
+   "color": "#4263eb",
+   "pos": [
+    1.4,
+    0.4
+   ]
+  },
+  "coach": {
+   "skin": "#d9a066",
+   "shirt": "#e03131",
+   "pants": "#212529",
+   "hair": "#f1f3f5",
+   "hair_style": "spiky",
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "headphones": "#ffd43b",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fans": {
+   "skin": "#c98d5f",
+   "shirt": "#7048e8",
+   "pants": "#343a40",
+   "hair": "#3b2314",
+   "hair_style": "curly",
+   "outfit": "hoodie",
+   "count": 20,
+   "size": 0.8,
+   "area": [
+    9,
+    3
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Dax got stuck in the bathroom and texted, I'm locked in.",
+   "shot": "two:dax,toilet",
+   "cast": [
+    "dax",
+    "toilet"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "toilet": [
+     1.1,
+     0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "look:toilet"
+    },
+    {
+     "who": "toilet",
+     "do": "shocked"
+    }
+   ]
+  },
+  {
+   "text": "Finally. We are so proud of you.",
+   "shot": "close:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "phone"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "phone": [
+     1.4,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "nod"
+    },
+    {
+     "who": "phone",
+     "do": "happy"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines",
+   "sfx": "ding"
+  },
+  {
+   "text": "No! Locked. In!",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "toilet"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "toilet": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "angry"
+    },
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "toilet",
+     "do": "shake"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax",
+   "shake": true
+  },
+  {
+   "text": "Within an hour, his whole gym was chanting his name.",
+   "shot": "low:coach",
+   "set": "stage",
+   "cast": [
+    "coach",
+    "fans"
+   ],
+   "at": {
+    "coach": [
+     0,
+     0
+    ],
+    "fans": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "coach",
+     "do": "flex"
+    },
+    {
+     "who": "coach",
+     "do": "happy"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ],
+   "big": "Locked in"
+  },
+  {
+   "text": "Ines even guarded the door, so nobody would disturb him.",
+   "shot": "wide:ines,coach",
+   "set": "town",
+   "cast": [
+    "ines",
+    "coach",
+    "fans"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     0
+    ],
+    "coach": [
+     1.3,
+     0
+    ],
+    "fans": [
+     0,
+     4.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shake"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "ines",
+     "do": "look:coach"
+    },
+    {
+     "who": "coach",
+     "do": "nod"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Hour nine. He was so bored, he actually worked out.",
+   "shot": "orbit:dax",
+   "cast": [
+    "dax",
+    "toilet"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "toilet": [
+     1.8,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "toilet",
+     "do": "dance"
+    }
+   ],
+   "tag": "Hour 9"
+  },
+  {
+   "text": "Hour twenty. He learned Spanish from a shampoo bottle.",
+   "shot": "two:dax,toilet",
+   "cast": [
+    "dax",
+    "toilet"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "toilet": [
+     1.1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "look:toilet"
+    },
+    {
+     "who": "toilet",
+     "do": "nod"
+    },
+    {
+     "who": "toilet",
+     "do": "smug"
+    }
+   ],
+   "tag": "Hour 20",
+   "sfx": "ding"
+  },
+  {
+   "text": "Day two. The door opened. It was Gary, with the key.",
+   "shot": "low:gary",
+   "set": "room",
+   "cast": [
+    "gary",
+    "ines"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "ines": [
+     1.8,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Day 2",
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    3,
+    0.6
+   ]
+  },
+  {
+   "text": "You had a key the whole time?",
+   "shot": "crash:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "dax",
+     "do": "point:gary"
+    },
+    {
+     "who": "gary",
+     "do": "still"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Gary said nothing, and billed him for a second bedroom.",
+   "shot": "two:dax,gary",
+   "set": "room",
+   "cast": [
+    "dax",
+    "gary",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     -1.2,
+     0
+    ],
+    "gary": [
+     1.1,
+     0
+    ],
+    "ines": [
+     0.1,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "gary",
+     "do": "dance"
+    },
+    {
+     "who": "ines",
+     "do": "laugh"
+    }
+   ],
+   "big": "+9 toast",
+   "sfx": "sad"
+  },
+  {
+   "text": "And it all started two days ago, when",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "toilet",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}
