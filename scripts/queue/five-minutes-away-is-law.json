@@ -1,0 +1,591 @@
+{
+ "id": "five-minutes-away-is-law",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 9,
+ "setting": "bedroom",
+ "accent": "#ffd43b",
+ "title": "What If \"5 Minutes Away\" Had To Be True? 🚀 (#9) #shorts",
+ "cover": "\"5 MINUTES AWAY\"",
+ "description": "Dax is still in bed and says he's five minutes away. This time, the universe holds him to it. We did the math on every trip.\n\nSubscribe before you leave the house, then drop your own What If.\n\n#alwayslate #whatif #space #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "always late",
+  "five minutes away",
+  "speed of light",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Who in your group is always \"5 minutes away\"? And what's your What If? 🚀",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e64980"
+  },
+  "car": {
+   "kind": "car",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#339af0"
+  },
+  "cows": {
+   "kind": "cow",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 12,
+   "area": [
+    9,
+    3
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.7,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.6,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "sun": {
+   "kind": "sun",
+   "size": 2.4,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "burger": {
+   "kind": "burger",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "homes": {
+   "kind": "house",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 7,
+   "area": [
+    13,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if saying five minutes away always had to be true?",
+   "shot": "two:dax,phone",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax is still in bed. He tells Ines, five minutes away.",
+   "shot": "close:dax",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "phone": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "phone",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "The universe checks. Then it throws him across town.",
+   "shot": "follow:dax",
+   "cast": [
+    "dax",
+    "car",
+    "homes"
+   ],
+   "at": {
+    "dax": [
+     3.4,
+     0,
+     1.5
+    ],
+    "car": [
+     4.8,
+     1.6
+    ],
+    "homes": [
+     0,
+     6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "fly",
+     "to": [
+      -3.0,
+      0.0,
+      2.0
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "car",
+     "do": "run",
+     "to": [
+      -1.0,
+      1.6
+     ]
+    },
+    {
+     "who": "car",
+     "do": "shocked"
+    },
+    {
+     "who": "homes",
+     "do": "jump"
+    }
+   ],
+   "set": "town",
+   "counter": {
+    "from": 0,
+    "to": 60,
+    "suffix": " KM/H"
+   },
+   "shake": true
+  },
+  {
+   "text": "You're on time? Who are you?",
+   "shot": "crash:ines",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.5,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "set": "city",
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Next time, he's a hundred kilometers away. Almost the speed of sound.",
+   "shot": "follow:dax",
+   "cast": [
+    "dax",
+    "cows"
+   ],
+   "at": {
+    "dax": [
+     3.6,
+     0,
+     2
+    ],
+    "cows": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "fly",
+     "to": [
+      -3.2,
+      0.0,
+      2.6
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "cows",
+     "do": "spin"
+    }
+   ],
+   "set": "desert",
+   "counter": {
+    "from": 60,
+    "to": 1200,
+    "suffix": " KM/H"
+   },
+   "sfx": "boom"
+  },
+  {
+   "text": "Then he tries it from the Moon.",
+   "shot": "two:dax,moon",
+   "cast": [
+    "dax",
+    "moon"
+   ],
+   "at": {
+    "dax": [
+     -1.4,
+     0
+    ],
+    "moon": [
+     1.5,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "panic"
+    }
+   ],
+   "set": "space",
+   "counter": {
+    "from": 1200,
+    "to": 4612800,
+    "suffix": " KM/H"
+   }
+  },
+  {
+   "text": "He makes it to brunch. Brunch does not make it.",
+   "shot": "wide:dax",
+   "cast": [
+    "dax",
+    "burger",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.4
+    ],
+    "burger": [
+     -1.6,
+     0.5
+    ],
+    "gary": [
+     1.6,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "burger",
+     "do": "tumble"
+    },
+    {
+     "who": "gary",
+     "do": "spin"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "set": "beach",
+   "fx": "explosion",
+   "fx_at": [
+    0,
+    1.6,
+    0.8
+   ],
+   "shake": true
+  },
+  {
+   "text": "Technically, I'm early.",
+   "shot": "low:dax",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    }
+   ],
+   "set": "beach",
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    2.8,
+    0.6
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "So he tries it from the Sun. But even light needs eight minutes.",
+   "shot": "two:dax,sun",
+   "cast": [
+    "dax",
+    "sun"
+   ],
+   "at": {
+    "dax": [
+     -1.6,
+     -0.4
+    ],
+    "sun": [
+     1.5,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "sun",
+     "do": "float"
+    },
+    {
+     "who": "sun",
+     "do": "laugh"
+    }
+   ],
+   "set": "space"
+  },
+  {
+   "text": "The universe reads that text twice, and blocks his number.",
+   "shot": "crash:phone",
+   "cast": [
+    "phone",
+    "earth"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "earth": [
+     -2.2,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "shake"
+    },
+    {
+     "who": "phone",
+     "do": "angry"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "earth",
+     "do": "laugh"
+    }
+   ],
+   "set": "space",
+   "big": "BLOCKED",
+   "sfx": "alarm"
+  },
+  {
+   "text": "Relax, Dax. I'm five minutes away.",
+   "shot": "close:ines",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     1.5,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    }
+   ],
+   "hold": 0.5,
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Which is why nobody should ever ask,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}

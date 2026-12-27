@@ -1,0 +1,563 @@
+{
+ "id": "one-bill-four-debts",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#51cf66",
+ "title": "One $20 Bill Paid Everyone's Debt. Then She Flipped It 💸 #shorts",
+ "cover": "ONE $20 BILL. ZERO DEBT.",
+ "description": "Four broke people owe each other twenty dollars. Ines finds one bill behind the fridge, and the math works perfectly. That should have been a warning.\n\nSubscribe, it's cheaper than paying your friends back.\n\n#broke #money #roommates #animation #comedy #shorts",
+ "tags": [
+  "broke",
+  "money",
+  "debt",
+  "roommates",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Who still owes you money? Don't tag them. Or do. 💸",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "nora": {
+   "skin": "#6b4226",
+   "shirt": "#e599f7",
+   "pants": "#2b2d42",
+   "hair": "#0f0b08",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "curly",
+   "outfit": "tee",
+   "stripe": "#ffffff"
+  },
+  "bill": {
+   "kind": "money",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fridge": {
+   "kind": "fridge",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bank": {
+   "kind": "house",
+   "size": 1.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ced4da"
+  },
+  "folks": {
+   "skin": "#d9a06f",
+   "shirt": "#ff8787",
+   "pants": "#364fc7",
+   "hair": "#4a2c1a",
+   "pos": [
+    0,
+    0
+   ],
+   "outfit": "hoodie",
+   "count": 22,
+   "size": 0.8,
+   "area": [
+    9,
+    4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "One twenty dollar bill just paid off everyone in this apartment.",
+   "shot": "wide:ines,dax",
+   "cast": [
+    "ines",
+    "dax",
+    "bill"
+   ],
+   "at": {
+    "ines": [
+     -1.4,
+     0
+    ],
+    "dax": [
+     1.4,
+     0
+    ],
+    "bill": [
+     0,
+     0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "look:bill"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "bill",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax owed Ines twenty. Ines owed Nora twenty. Nora owed Gary twenty.",
+   "shot": "wide:dax,nora",
+   "cast": [
+    "dax",
+    "ines",
+    "nora"
+   ],
+   "at": {
+    "dax": [
+     -1.9,
+     0
+    ],
+    "ines": [
+     0,
+     0.2
+    ],
+    "nora": [
+     1.9,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    },
+    {
+     "who": "nora",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Everyone is broke"
+  },
+  {
+   "text": "And Gary owed Dax, because of a bet about bread.",
+   "shot": "two:gary,dax",
+   "cast": [
+    "gary",
+    "dax"
+   ],
+   "at": {
+    "gary": [
+     -1.1,
+     0
+    ],
+    "dax": [
+     1.1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "angry"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "point:gary"
+    }
+   ],
+   "set": "kitchen"
+  },
+  {
+   "text": "Then Ines found a twenty behind the fridge.",
+   "shot": "low:ines",
+   "cast": [
+    "ines",
+    "bill",
+    "fridge"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "bill": [
+     -1.5,
+     0.3
+    ],
+    "fridge": [
+     1.9,
+     1.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "bill",
+     "do": "pop"
+    },
+    {
+     "who": "bill",
+     "do": "wave"
+    },
+    {
+     "who": "fridge",
+     "do": "shocked"
+    }
+   ],
+   "set": "kitchen",
+   "sfx": "ding"
+  },
+  {
+   "text": "She paid Nora. Nora paid Gary. Gary paid Dax. Dax paid Ines.",
+   "shot": "orbit:bill",
+   "cast": [
+    "bill",
+    "ines",
+    "nora",
+    "gary",
+    "dax"
+   ],
+   "at": {
+    "bill": [
+     0,
+     -0.4
+    ],
+    "ines": [
+     -1.7,
+     0.8
+    ],
+    "nora": [
+     -0.6,
+     1.8
+    ],
+    "gary": [
+     0.8,
+     1.8
+    ],
+    "dax": [
+     1.8,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "bill",
+     "do": "spin"
+    },
+    {
+     "who": "bill",
+     "do": "happy"
+    },
+    {
+     "who": "ines",
+     "do": "dance"
+    },
+    {
+     "who": "nora",
+     "do": "jump"
+    },
+    {
+     "who": "gary",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "dance"
+    }
+   ],
+   "counter": {
+    "from": 80,
+    "to": 0,
+    "prefix": "$",
+    "suffix": " DEBT"
+   }
+  },
+  {
+   "text": "Eleven seconds. We are all debt free.",
+   "shot": "close:ines",
+   "cast": [
+    "ines",
+    "dax"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "dax",
+     "do": "dance"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Do the neighbors!",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "set": "town",
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "By Friday, that one bill had paid off the entire city.",
+   "shot": "wide:bill",
+   "cast": [
+    "bill",
+    "folks"
+   ],
+   "at": {
+    "bill": [
+     0,
+     -0.6
+    ],
+    "folks": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "bill",
+     "do": "flex"
+    },
+    {
+     "who": "folks",
+     "do": "jump"
+    }
+   ],
+   "set": "city",
+   "tag": "Friday",
+   "fx": "confetti"
+  },
+  {
+   "text": "The bank had to lie down.",
+   "shot": "low:bank",
+   "cast": [
+    "bank",
+    "gary"
+   ],
+   "at": {
+    "bank": [
+     0,
+     2.6
+    ],
+    "gary": [
+     -1.8,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "bank",
+     "do": "sad"
+    },
+    {
+     "who": "bank",
+     "do": "shake"
+    },
+    {
+     "who": "gary",
+     "do": "look:bank"
+    },
+    {
+     "who": "gary",
+     "do": "smug"
+    }
+   ],
+   "set": "town",
+   "sfx": "sad"
+  },
+  {
+   "text": "Then Ines flipped the bill over.",
+   "shot": "two:ines,bill",
+   "cast": [
+    "ines",
+    "bill"
+   ],
+   "at": {
+    "ines": [
+     -1,
+     0
+    ],
+    "bill": [
+     1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "look:bill"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "bill",
+     "do": "panic"
+    }
+   ],
+   "set": "stage"
+  },
+  {
+   "text": "Guys. This is a pizza coupon.",
+   "shot": "crash:ines",
+   "cast": [
+    "ines",
+    "dax",
+    "nora"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.8,
+     1.1
+    ],
+    "nora": [
+     1.8,
+     1.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "nora",
+     "do": "shocked"
+    }
+   ],
+   "set": "stage",
+   "hold": 0.6,
+   "shake": true,
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "So nobody is allowed to mention that",
+   "actions": [
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:bill"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "bill",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}

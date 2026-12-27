@@ -1,0 +1,600 @@
+{
+ "id": "everyone-keeps-resolutions",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 8,
+ "setting": "stage",
+ "accent": "#38d9a9",
+ "title": "What If Everyone Kept Their New Year's Resolution? 🏋️ (#8) #shorts",
+ "cover": "EVERYONE KEEPS THEIR RESOLUTION",
+ "description": "Eight billion people go to the gym on the same morning. The line is real math. The pizza's feelings are also real.\n\nMake subscribing your easiest resolution, then send us your What If.\n\n#newyearsresolution #whatif #gym #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "new years resolution",
+  "gym",
+  "2027",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Which resolution are you breaking first? And what's your What If? 🏋️",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "folks": {
+   "skin": "#c98a5e",
+   "shirt": "#ff6b6b",
+   "pants": "#343a40",
+   "hair": "#2b1d0e",
+   "pos": [
+    0,
+    0
+   ],
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "count": 40,
+   "size": 0.75,
+   "area": [
+    10,
+    6
+   ]
+  },
+  "line": {
+   "skin": "#f1c27d",
+   "shirt": "#ffd43b",
+   "pants": "#495057",
+   "hair": "#5a3825",
+   "pos": [
+    0,
+    0
+   ],
+   "outfit": "tee",
+   "count": 26,
+   "size": 0.55,
+   "area": [
+    9,
+    2
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.6,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "sun": {
+   "kind": "sun",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "neptune": {
+   "kind": "planet",
+   "size": 2,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4263eb"
+  },
+  "pizza": {
+   "kind": "pizza",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "mom": {
+   "kind": "pizza",
+   "size": 1.5,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#7048e8"
+  },
+  "phones": {
+   "kind": "phone",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7",
+   "count": 14,
+   "area": [
+    8,
+    2.5
+   ]
+  },
+  "alarm": {
+   "kind": "alarm",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "toast": {
+   "kind": "toaster",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if everyone actually kept their New Year's resolution?",
+   "shot": "two:dax,ines",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "ines": [
+     1.1,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    }
+   ]
+  },
+  {
+   "text": "January first. All eight billion of us go to the gym.",
+   "shot": "wide:gary",
+   "cast": [
+    "gary",
+    "folks"
+   ],
+   "at": {
+    "gary": [
+     0,
+     -1
+    ],
+    "folks": [
+     0,
+     3.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "flex"
+    },
+    {
+     "who": "folks",
+     "do": "jump"
+    }
+   ],
+   "set": "city",
+   "tag": "January 1",
+   "sfx": "alarm"
+  },
+  {
+   "text": "The line reaches the Moon. And back. Five times.",
+   "shot": "wide:moon",
+   "cast": [
+    "moon",
+    "line"
+   ],
+   "at": {
+    "moon": [
+     0,
+     -0.4
+    ],
+    "line": [
+     0,
+     3.6,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "line",
+     "do": "float"
+    }
+   ],
+   "set": "space",
+   "counter": {
+    "from": 0,
+    "to": 4150000,
+    "suffix": " KM LINE"
+   }
+  },
+  {
+   "text": "Hey, are you using this planet?",
+   "shot": "low:dax",
+   "cast": [
+    "dax",
+    "earth"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "earth": [
+     1.4,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "earth",
+     "do": "panic"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    }
+   ],
+   "set": "space",
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Everyone walks ten thousand steps. Combined, that's Neptune and back, six times.",
+   "shot": "orbit:neptune",
+   "cast": [
+    "neptune",
+    "gary"
+   ],
+   "at": {
+    "neptune": [
+     0,
+     0.6
+    ],
+    "gary": [
+     -2,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "neptune",
+     "do": "shocked"
+    },
+    {
+     "who": "neptune",
+     "do": "float"
+    },
+    {
+     "who": "gary",
+     "do": "float"
+    },
+    {
+     "who": "gary",
+     "do": "wave"
+    }
+   ],
+   "set": "space",
+   "tag": "Same day"
+  },
+  {
+   "text": "Nobody orders pizza. Pizza moves back in with his mom.",
+   "shot": "two:pizza,mom",
+   "cast": [
+    "pizza",
+    "mom"
+   ],
+   "at": {
+    "pizza": [
+     -1.1,
+     0
+    ],
+    "mom": [
+     1.3,
+     0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "pizza",
+     "do": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "nod"
+    },
+    {
+     "who": "mom",
+     "do": "look:pizza"
+    }
+   ],
+   "set": "bedroom",
+   "sfx": "sad"
+  },
+  {
+   "text": "Everyone quits their phone. The phones start a support group.",
+   "shot": "pull:phone",
+   "cast": [
+    "phone",
+    "phones"
+   ],
+   "at": {
+    "phone": [
+     0,
+     -0.3
+    ],
+    "phones": [
+     0,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "sad"
+    },
+    {
+     "who": "phone",
+     "do": "talk"
+    },
+    {
+     "who": "phones",
+     "do": "jump"
+    }
+   ],
+   "set": "classroom"
+  },
+  {
+   "text": "Everyone wakes up at five. Nobody asked the Sun.",
+   "shot": "crash:sun",
+   "cast": [
+    "sun",
+    "alarm"
+   ],
+   "at": {
+    "sun": [
+     0,
+     1.5
+    ],
+    "alarm": [
+     -2,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "sun",
+     "do": "angry"
+    },
+    {
+     "who": "sun",
+     "do": "shake"
+    },
+    {
+     "who": "alarm",
+     "do": "jump"
+    }
+   ],
+   "set": "beach",
+   "tag": "5:00 AM"
+  },
+  {
+   "text": "Then, at hour nineteen, Gary makes toast.",
+   "shot": "close:gary",
+   "cast": [
+    "gary",
+    "toast"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "toast": [
+     1.5,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "look:toast"
+    },
+    {
+     "who": "toast",
+     "do": "jump"
+    },
+    {
+     "who": "toast",
+     "do": "happy"
+    }
+   ],
+   "set": "kitchen",
+   "tag": "Hour 19",
+   "sfx": "ding"
+  },
+  {
+   "text": "Humanity folds immediately.",
+   "shot": "wide:ines",
+   "cast": [
+    "ines",
+    "folks"
+   ],
+   "at": {
+    "ines": [
+     0,
+     -0.8
+    ],
+    "folks": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "jump"
+    },
+    {
+     "who": "folks",
+     "do": "run",
+     "to": [
+      0.0,
+      1.6
+     ]
+    }
+   ],
+   "set": "city",
+   "fx": "explosion",
+   "fx_at": [
+    0,
+    6,
+    1
+   ],
+   "shake": true
+  },
+  {
+   "text": "Okay. Next year, for real.",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "toast",
+    "pizza"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "toast": [
+     -1.6,
+     0.7
+    ],
+    "pizza": [
+     1.7,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "toast",
+     "do": "dance"
+    },
+    {
+     "who": "pizza",
+     "do": "dance"
+    }
+   ],
+   "set": "kitchen",
+   "hold": 0.4,
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "And every December, he asks again,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "shake"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    }
+   ]
+  }
+ ]
+}

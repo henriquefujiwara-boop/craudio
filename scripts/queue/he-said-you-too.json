@@ -1,0 +1,568 @@
+{
+ "id": "he-said-you-too",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#ff922b",
+ "title": "He Said \"You Too\" To The Waiter. So The Waiter Sat Down 🍔 #shorts",
+ "cover": "HE SAID \"YOU TOO\"",
+ "description": "Dax said two words to a waiter. Now the kitchen is empty, the bill is huge, and somebody still has to cook.\n\nSubscribe if you have ever said \"you too\" at the wrong moment.\n\n#awkward #relatable #restaurant #animation #comedy #shorts",
+ "tags": [
+  "you too",
+  "awkward moments",
+  "waiter",
+  "restaurant",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Where did you say \"you too\" when you really shouldn't have? 💀",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "milo": {
+   "skin": "#f0c8a0",
+   "shirt": "#ffffff",
+   "pants": "#212529",
+   "hair": "#3d2b1f",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "spiky",
+   "outfit": "jacket",
+   "inner": "#c92a2a"
+  },
+  "chef": {
+   "skin": "#c58c5c",
+   "shirt": "#f8f9fa",
+   "pants": "#868e96",
+   "hair": "#adb5bd",
+   "pos": [
+    0,
+    0
+   ],
+   "hair_style": "short",
+   "outfit": "shirt",
+   "hat": "#ffffff"
+  },
+  "burger": {
+   "kind": "burger",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "burgers": {
+   "kind": "burger",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 9,
+   "area": [
+    6,
+    2.5
+   ]
+  },
+  "staff": {
+   "skin": "#a66a3f",
+   "shirt": "#2f9e44",
+   "pants": "#343a40",
+   "hair": "#1b1210",
+   "pos": [
+    0,
+    0
+   ],
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "count": 14,
+   "size": 0.8,
+   "area": [
+    8,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "The waiter said, enjoy your meal, and Dax said, you too.",
+   "shot": "two:dax,milo",
+   "cast": [
+    "dax",
+    "milo",
+    "burger"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "milo": [
+     1.2,
+     0
+    ],
+    "burger": [
+     0,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "milo",
+     "do": "look:dax"
+    },
+    {
+     "who": "milo",
+     "do": "happy"
+    },
+    {
+     "who": "burger",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "So the waiter pulled up a chair and sat down.",
+   "shot": "low:milo",
+   "cast": [
+    "milo",
+    "dax"
+   ],
+   "at": {
+    "milo": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.8,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "milo",
+     "do": "sit"
+    },
+    {
+     "who": "milo",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "text": "Wow. Nobody has ever invited me before.",
+   "shot": "close:milo",
+   "cast": [
+    "milo",
+    "burger"
+   ],
+   "at": {
+    "milo": [
+     0,
+     0
+    ],
+    "burger": [
+     1.5,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "milo",
+     "do": "talk"
+    },
+    {
+     "who": "milo",
+     "do": "sad"
+    },
+    {
+     "who": "burger",
+     "do": "nod"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "milo"
+  },
+  {
+   "text": "He ordered nine burgers. On Dax's bill.",
+   "shot": "pull:milo",
+   "cast": [
+    "milo",
+    "dax",
+    "burgers"
+   ],
+   "at": {
+    "milo": [
+     -0.9,
+     0
+    ],
+    "dax": [
+     1.1,
+     0
+    ],
+    "burgers": [
+     0,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "milo",
+     "do": "laugh"
+    },
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "burgers",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 9,
+    "suffix": " BURGERS"
+   }
+  },
+  {
+   "text": "Hey! Your food is getting cold!",
+   "shot": "crash:chef",
+   "cast": [
+    "chef",
+    "burger"
+   ],
+   "at": {
+    "chef": [
+     0,
+     0
+    ],
+    "burger": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "chef",
+     "do": "angry"
+    },
+    {
+     "who": "chef",
+     "do": "talk"
+    },
+    {
+     "who": "burger",
+     "do": "panic"
+    }
+   ],
+   "set": "kitchen",
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    2.6,
+    0.6
+   ],
+   "shake": true,
+   "voice": "am_fenrir",
+   "talker": "chef"
+  },
+  {
+   "text": "You too!",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "milo"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "milo": [
+     1.8,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "milo",
+     "do": "laugh"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "So the chef sat down. Then the dishwashers. Then the health inspector.",
+   "shot": "wide:chef,gary",
+   "cast": [
+    "chef",
+    "gary",
+    "staff"
+   ],
+   "at": {
+    "chef": [
+     -1.2,
+     0
+    ],
+    "gary": [
+     1.1,
+     0
+    ],
+    "staff": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "chef",
+     "do": "sit"
+    },
+    {
+     "who": "chef",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "pop"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "staff",
+     "do": "jump"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "By nine o'clock, everyone was eating, and nobody was working.",
+   "shot": "orbit:gary",
+   "cast": [
+    "gary",
+    "milo",
+    "chef",
+    "staff"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "milo": [
+     -1.6,
+     0.8
+    ],
+    "chef": [
+     1.6,
+     0.8
+    ],
+    "staff": [
+     0,
+     3.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "dance"
+    },
+    {
+     "who": "milo",
+     "do": "laugh"
+    },
+    {
+     "who": "chef",
+     "do": "dance"
+    },
+    {
+     "who": "staff",
+     "do": "jump"
+    }
+   ],
+   "tag": "9 PM",
+   "fx": "confetti"
+  },
+  {
+   "text": "So Dax had to run the entire kitchen by himself.",
+   "shot": "wide:dax",
+   "cast": [
+    "dax",
+    "burgers"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.3
+    ],
+    "burgers": [
+     0,
+     2.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "spin"
+    },
+    {
+     "who": "burgers",
+     "do": "jump"
+    }
+   ],
+   "set": "kitchen",
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    3.4,
+    0.8
+   ],
+   "sfx": "alarm",
+   "shake": true
+  },
+  {
+   "text": "Hi Ines! Enjoy your meal!",
+   "shot": "two:dax,ines",
+   "cast": [
+    "dax",
+    "ines",
+    "burger"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "ines": [
+     1.1,
+     0
+    ],
+    "burger": [
+     0,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "look:ines"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "burger",
+     "do": "happy"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "You too.",
+   "shot": "close:ines",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     1.5,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "hold": 0.6,
+   "sfx": "sad",
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "And all of this happened because",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "milo",
+     "do": "nod"
+    },
+    {
+     "who": "burger",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}
