@@ -1,0 +1,529 @@
+{
+ "id": "auto-reply-got-promoted",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#4dabf7",
+ "title": "His Auto-Reply Got Promoted Before He Did 📧 #shorts",
+ "cover": "PROMOTED: NOT HIM",
+ "description": "Nobody works in the last week of December. So Dax set an auto-reply, his boss set one too, and the two of them really hit it off.\n\nSubscribe and we'll circle back tomorrow with a new story.\n\n#outofoffice #worklife #firstjob #animation #comedy #shorts",
+ "tags": [
+  "out of office",
+  "auto reply",
+  "work humor",
+  "first job",
+  "relatable",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What does your auto-reply say this week? 📧",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7"
+  },
+  "boss": {
+   "kind": "phone",
+   "size": 1.25,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f03e3e"
+  },
+  "mails": {
+   "kind": "phone",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ffd43b",
+   "count": 30,
+   "area": [
+    8,
+    4
+   ]
+  },
+  "staff": {
+   "skin": "#a86b3c",
+   "shirt": "#9775fa",
+   "pants": "#343a40",
+   "hair": "#1b120c",
+   "hair_style": "short",
+   "outfit": "shirt",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 24,
+   "size": 0.75,
+   "area": [
+    8,
+    4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Dax's auto-reply just got promoted, and Dax did not.",
+   "shot": "two:dax,phone",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    },
+    {
+     "who": "phone",
+     "do": "flex"
+    }
+   ]
+  },
+  {
+   "text": "Nobody works in the last week of December, so he switched it on.",
+   "shot": "close:dax",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "look:dax"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Then his boss switched one on too. And they found each other.",
+   "shot": "wide:phone,boss",
+   "cast": [
+    "phone",
+    "boss"
+   ],
+   "at": {
+    "phone": [
+     -1.3,
+     0
+    ],
+    "boss": [
+     1.3,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "wave"
+    },
+    {
+     "who": "boss",
+     "do": "wave"
+    },
+    {
+     "who": "boss",
+     "do": "happy"
+    }
+   ],
+   "set": "stage",
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    2.6,
+    1.2
+   ]
+  },
+  {
+   "text": "Thanks! Great point! Let's circle back!",
+   "shot": "crash:phone",
+   "cast": [
+    "phone",
+    "boss"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "boss": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "talk"
+    },
+    {
+     "who": "phone",
+     "do": "happy"
+    },
+    {
+     "who": "boss",
+     "do": "nod"
+    }
+   ],
+   "set": "stage",
+   "voice": "am_fenrir",
+   "talker": "phone"
+  },
+  {
+   "text": "No, your point was great! Let's circle back!",
+   "shot": "low:boss",
+   "cast": [
+    "boss",
+    "phone"
+   ],
+   "at": {
+    "boss": [
+     0,
+     0
+    ],
+    "phone": [
+     -1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "boss",
+     "do": "talk"
+    },
+    {
+     "who": "boss",
+     "do": "jump"
+    },
+    {
+     "who": "phone",
+     "do": "dance"
+    }
+   ],
+   "set": "stage",
+   "voice": "bf_emma",
+   "talker": "boss"
+  },
+  {
+   "text": "They circled back four thousand times in one night.",
+   "shot": "orbit:phone",
+   "cast": [
+    "phone",
+    "boss",
+    "mails"
+   ],
+   "at": {
+    "phone": [
+     -0.7,
+     0
+    ],
+    "boss": [
+     0.8,
+     0.3
+    ],
+    "mails": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "spin"
+    },
+    {
+     "who": "boss",
+     "do": "spin"
+    },
+    {
+     "who": "mails",
+     "do": "jump"
+    }
+   ],
+   "set": "night",
+   "counter": {
+    "from": 2,
+    "to": 4000,
+    "suffix": " REPLIES"
+   }
+  },
+  {
+   "text": "By Tuesday, they had a project, a budget, and forty new employees.",
+   "shot": "wide:phone",
+   "cast": [
+    "phone",
+    "staff"
+   ],
+   "at": {
+    "phone": [
+     0,
+     -0.6
+    ],
+    "staff": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "flex"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    },
+    {
+     "who": "staff",
+     "do": "jump"
+    }
+   ],
+   "set": "city",
+   "tag": "Tuesday",
+   "fx": "confetti"
+  },
+  {
+   "text": "Dax. Your auto-reply is now my boss.",
+   "shot": "close:ines",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "set": "city",
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "By Friday it had a corner office. Dax got a chair in the hallway.",
+   "shot": "wide:dax,phone",
+   "cast": [
+    "dax",
+    "phone",
+    "boss"
+   ],
+   "at": {
+    "dax": [
+     -1.4,
+     0
+    ],
+    "phone": [
+     1.3,
+     0.6
+    ],
+    "boss": [
+     2.7,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "sit"
+    },
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "phone",
+     "do": "laugh"
+    },
+    {
+     "who": "boss",
+     "do": "laugh"
+    }
+   ],
+   "tag": "Friday",
+   "sfx": "sad"
+  },
+  {
+   "text": "Hi. Can I please have tomorrow off?",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Great point! Let's circle back!",
+   "shot": "low:phone",
+   "cast": [
+    "phone",
+    "boss",
+    "gary"
+   ],
+   "at": {
+    "phone": [
+     0,
+     0
+    ],
+    "boss": [
+     -1.8,
+     1
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "talk"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    },
+    {
+     "who": "boss",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "dance"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "phone",
+   "hold": 0.6
+  },
+  {
+   "text": "And that is the short story of how",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "sad"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "id": "liked-every-photo",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "bedroom",
+ "accent": "#ff6b9d",
+ "title": "She Liked A Photo From 6 Years Ago. At 3 AM 💀 #shorts",
+ "cover": "LIKED BY ACCIDENT",
+ "description": "One thumb, one slip, one photo from six years ago. Dax has a plan to make it look normal. It does not look normal.\n\nSubscribe on purpose, unlike Ines.\n\n#awkward #crush #relatable #animation #comedy #shorts",
+ "tags": [
+  "awkward",
+  "crush",
+  "accidental like",
+  "relatable",
+  "social media",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What's the oldest photo you've ever liked by accident? 💀",
+ "characters": {
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 0.95,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff6b9d"
+  },
+  "theophone": {
+   "kind": "phone",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#20c997"
+  },
+  "theo": {
+   "skin": "#e0ac69",
+   "shirt": "#2f9e44",
+   "pants": "#c2b280",
+   "hair": "#2b1a10",
+   "hair_style": "curly",
+   "outfit": "jacket",
+   "pos": [
+    0,
+    0
+   ],
+   "inner": "#ffffff"
+  },
+  "mom": {
+   "skin": "#e0ac69",
+   "shirt": "#ffa8a8",
+   "pants": "#6741d9",
+   "hair": "#7a4a2b",
+   "hair_style": "ponytail",
+   "outfit": "shirt",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "burger": {
+   "kind": "burger",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "burger2": {
+   "kind": "burger",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "hearts": {
+   "kind": "phone",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff8787",
+   "count": 26,
+   "area": [
+    8,
+    4
+   ]
+  },
+  "burgers": {
+   "kind": "burger",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 50,
+   "area": [
+    9,
+    5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ines accidentally liked a photo from six years ago.",
+   "shot": "two:ines,phone",
+   "cast": [
+    "ines",
+    "phone"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "It was three in the morning. It was her lab partner, Theo.",
+   "shot": "close:theo",
+   "cast": [
+    "theo",
+    "theophone"
+   ],
+   "at": {
+    "theo": [
+     0,
+     0
+    ],
+    "theophone": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "theo",
+     "do": "wave"
+    },
+    {
+     "who": "theo",
+     "do": "happy"
+    },
+    {
+     "who": "theophone",
+     "do": "shocked"
+    }
+   ],
+   "set": "classroom",
+   "tag": "Theo",
+   "sfx": "ding"
+  },
+  {
+   "text": "Technically, if you like all of them, the first one looks normal.",
+   "shot": "low:dax",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "So she liked all of them. Every single one.",
+   "shot": "orbit:ines",
+   "cast": [
+    "ines",
+    "hearts"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "hearts": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "panic"
+    },
+    {
+     "who": "hearts",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 912,
+    "suffix": " LIKES"
+   }
+  },
+  {
+   "text": "Beach trips. Birthdays. A burger. The same burger again.",
+   "shot": "wide:burger,burger2",
+   "cast": [
+    "burger",
+    "burger2"
+   ],
+   "at": {
+    "burger": [
+     -1.2,
+     0
+    ],
+    "burger2": [
+     1.2,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "burger",
+     "do": "wave"
+    },
+    {
+     "who": "burger",
+     "do": "happy"
+    },
+    {
+     "who": "burger2",
+     "do": "wave"
+    },
+    {
+     "who": "burger2",
+     "do": "happy"
+    }
+   ],
+   "set": "beach"
+  },
+  {
+   "text": "By sunrise, his phone had asked for the day off.",
+   "shot": "crash:theophone",
+   "cast": [
+    "theophone",
+    "gary"
+   ],
+   "at": {
+    "theophone": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "theophone",
+     "do": "panic"
+    },
+    {
+     "who": "theophone",
+     "do": "shake"
+    },
+    {
+     "who": "gary",
+     "do": "look:theophone"
+    }
+   ],
+   "set": "city",
+   "tag": "6:00 AM",
+   "sfx": "alarm",
+   "shake": true
+  },
+  {
+   "text": "Then Theo showed up at the door.",
+   "shot": "two:ines,theo",
+   "cast": [
+    "ines",
+    "theo",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     -1.2,
+     0
+    ],
+    "theo": [
+     1.2,
+     0
+    ],
+    "gary": [
+     0,
+     1.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "panic"
+    },
+    {
+     "who": "theo",
+     "do": "look:ines"
+    },
+    {
+     "who": "theo",
+     "do": "think"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "set": "town"
+  },
+  {
+   "text": "Hey. So, that's not my account. It's my mom's.",
+   "shot": "close:theo",
+   "cast": [
+    "theo",
+    "ines"
+   ],
+   "at": {
+    "theo": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "theo",
+     "do": "talk"
+    },
+    {
+     "who": "theo",
+     "do": "nod"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    }
+   ],
+   "set": "town",
+   "voice": "am_fenrir",
+   "talker": "theo"
+  },
+  {
+   "text": "My biggest fan! I made you all of them!",
+   "shot": "crash:mom",
+   "cast": [
+    "mom",
+    "burgers"
+   ],
+   "at": {
+    "mom": [
+     0,
+     0
+    ],
+    "burgers": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "mom",
+     "do": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "jump"
+    },
+    {
+     "who": "mom",
+     "do": "happy"
+    },
+    {
+     "who": "burgers",
+     "do": "jump"
+    }
+   ],
+   "set": "town",
+   "voice": "bf_emma",
+   "talker": "mom",
+   "fx": "confetti"
+  },
+  {
+   "text": "Nine hundred and twelve burgers. At three a day, she's done in October.",
+   "shot": "wide:ines,dax",
+   "cast": [
+    "ines",
+    "dax",
+    "burgers"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     -0.6
+    ],
+    "dax": [
+     1.1,
+     -0.6
+    ],
+    "burgers": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "sit"
+    },
+    {
+     "who": "ines",
+     "do": "sad"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "burgers",
+     "do": "still"
+    }
+   ],
+   "set": "kitchen",
+   "tag": "Day 1 of 304"
+  },
+  {
+   "text": "So. Who wants lunch?",
+   "shot": "close:ines",
+   "cast": [
+    "ines",
+    "gary",
+    "dax"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     1.6,
+     0.8
+    ],
+    "dax": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    },
+    {
+     "who": "dax",
+     "do": "sad"
+    }
+   ],
+   "set": "kitchen",
+   "voice": "af_bella",
+   "talker": "ines",
+   "hold": 0.5
+  },
+  {
+   "text": "And nobody has ever told Theo's mom that",
+   "actions": [
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}

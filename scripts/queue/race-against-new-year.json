@@ -1,0 +1,538 @@
+{
+ "id": "race-against-new-year",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 11,
+ "setting": "stage",
+ "accent": "#ffd43b",
+ "title": "What If You Could Outrun New Year's Eve? 🎆 (#11) #shorts",
+ "cover": "OUTRUN 2027",
+ "description": "Dax still hasn't started his 2026 resolution, so he refuses to let 2026 end. The speeds are real math. The plan has one small hole in it.\n\nSubscribe before midnight catches you, then send us your own What If.\n\n#newyearseve #whatif #2027 #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "new years eve",
+  "2027",
+  "time zones",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What did you NOT finish in 2026? And what's your What If? 🎆",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "clock": {
+   "kind": "alarm",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bigclock": {
+   "kind": "alarm",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 3,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "globe": {
+   "kind": "earth",
+   "size": 1.9,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "party": {
+   "skin": "#f1c27d",
+   "shirt": "#f06595",
+   "pants": "#343a40",
+   "hair": "#3b2314",
+   "hair_style": "short",
+   "outfit": "shirt",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 36,
+   "size": 0.75,
+   "area": [
+    9,
+    5
+   ]
+  },
+  "homes": {
+   "kind": "house",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 7,
+   "area": [
+    13,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if you could outrun New Year's Eve?",
+   "shot": "two:dax,clock",
+   "cast": [
+    "dax",
+    "clock"
+   ],
+   "at": {
+    "dax": [
+     -1.2,
+     0
+    ],
+    "clock": [
+     1.2,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:clock"
+    },
+    {
+     "who": "clock",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax never started his resolution. So the year is not allowed to end.",
+   "shot": "crash:dax",
+   "cast": [
+    "dax",
+    "clock"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "clock": [
+     1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "shake"
+    },
+    {
+     "who": "clock",
+     "do": "laugh"
+    }
+   ],
+   "set": "bedroom",
+   "tag": "December 31"
+  },
+  {
+   "text": "Technically, midnight can't get me if I keep moving.",
+   "shot": "low:dax",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "ines",
+     "do": "look:dax"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    }
+   ],
+   "set": "town",
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "At the equator, midnight moves at sixteen hundred seventy kilometers an hour.",
+   "shot": "follow:dax",
+   "cast": [
+    "dax",
+    "bigclock",
+    "homes"
+   ],
+   "at": {
+    "dax": [
+     3.6,
+     0
+    ],
+    "bigclock": [
+     6,
+     2.2
+    ],
+    "homes": [
+     0,
+     7
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "run",
+     "to": [
+      -3.4,
+      0.0
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "bigclock",
+     "do": "run",
+     "to": [
+      -1.0,
+      2.2
+     ]
+    },
+    {
+     "who": "bigclock",
+     "do": "angry"
+    },
+    {
+     "who": "homes",
+     "do": "jump"
+    }
+   ],
+   "set": "desert",
+   "counter": {
+    "from": 0,
+    "to": 1670,
+    "suffix": " KM/H"
+   },
+   "shake": true
+  },
+  {
+   "text": "He overtakes a rocket. The rocket takes it personally.",
+   "shot": "two:dax,rocket",
+   "cast": [
+    "dax",
+    "rocket"
+   ],
+   "at": {
+    "dax": [
+     -1.3,
+     0,
+     0.8
+    ],
+    "rocket": [
+     1.4,
+     0.3,
+     0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "rocket",
+     "do": "float"
+    },
+    {
+     "who": "rocket",
+     "do": "angry"
+    }
+   ],
+   "set": "space",
+   "sfx": "boom"
+  },
+  {
+   "text": "But near the North Pole, the time zones get tiny.",
+   "shot": "orbit:earth",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     0,
+     1
+    ],
+    "moon": [
+     -2.2,
+     2.6,
+     1.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "look:earth"
+    }
+   ],
+   "set": "space"
+  },
+  {
+   "text": "Nineteen kilometers away from it, you can just walk.",
+   "shot": "wide:dax",
+   "cast": [
+    "dax",
+    "globe"
+   ],
+   "at": {
+    "dax": [
+     0.7,
+     0.9,
+     4.5
+    ],
+    "globe": [
+     0,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "walk",
+     "to": [
+      -0.7,
+      0.9,
+      4.5
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "globe",
+     "do": "smug"
+    }
+   ],
+   "set": "space",
+   "counter": {
+    "from": 1670,
+    "to": 5,
+    "suffix": " KM/H"
+   }
+  },
+  {
+   "text": "So the whole planet is partying, and Dax is doing laps.",
+   "shot": "wide:gary",
+   "cast": [
+    "gary",
+    "party"
+   ],
+   "at": {
+    "gary": [
+     0,
+     -0.8
+    ],
+    "party": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "dance"
+    },
+    {
+     "who": "party",
+     "do": "jump"
+    }
+   ],
+   "set": "city",
+   "fx": "confetti",
+   "tag": "Everyone else: 2027"
+  },
+  {
+   "text": "Then he crosses the date line. That adds an entire day.",
+   "shot": "close:dax",
+   "cast": [
+    "dax",
+    "bigclock"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "bigclock": [
+     1.9,
+     2.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "bigclock",
+     "do": "laugh"
+    }
+   ],
+   "set": "stage",
+   "big": "+1 DAY",
+   "sfx": "alarm"
+  },
+  {
+   "text": "Happy New Year, Dax. You missed it.",
+   "shot": "crash:ines",
+   "cast": [
+    "ines",
+    "gary",
+    "dax"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     1.6,
+     0.8
+    ],
+    "dax": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "dax",
+     "do": "sad"
+    }
+   ],
+   "set": "stage",
+   "voice": "af_bella",
+   "talker": "ines",
+   "hold": 0.6
+  },
+  {
+   "text": "And next December, the real question is",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:clock"
+    },
+    {
+     "who": "clock",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}
