@@ -65,7 +65,7 @@ def gh(*args):
 def posts():
     """{video id: (script id, posting time)}"""
     out = {}
-    for rel in json.loads(gh(f"repos/{REPO}/releases?per_page=60")):
+    for rel in json.loads(gh(f"repos/{REPO}/releases?per_page=100")):
         for a in rel["assets"]:
             if a["name"] == "youtube-posts.json":
                 rec = json.loads(gh("-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{a['id']}"))
@@ -101,7 +101,7 @@ def main():
         sid, at = planned[vid]
         path = os.path.join(HERE, "scripts", "done", sid + ".json")
         spec = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
-        kind = "what if" if spec.get("whatif") or title.lower().startswith("what if") else spec.get("series", "story")
+        kind = "what if" if spec.get("whatif") or title.lower().startswith("what if") else spec.get("series") or ("music" if spec.get("style") == "music" else "story")
         rows.append({"video": vid, "id": sid, "posted": at, "slot": at.hour, "kind": kind, "views": views, "title": title,
                      "regulars": "+".join(sorted(c["regular"] for c in spec.get("characters", {}).values() if c.get("regular"))) or "-"})
     rows.sort(key=lambda r: r["posted"], reverse=True)

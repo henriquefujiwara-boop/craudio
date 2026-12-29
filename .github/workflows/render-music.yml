@@ -1,0 +1,77 @@
+name: Render music shorts
+
+# Play-along music scripts (scripts/queue/*.json with "style": "music"). A few minutes for the day's two videos.
+on:
+  push:
+    paths: ["scripts/queue/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-music
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find music scripts
+        id: find
+        run: |
+          shopt -s nullglob
+          files=""
+          for f in scripts/queue/*.json; do
+            grep -q '"style": *"music"' "$f" && files="$files $f"
+          done
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+          echo "Music scripts:$files"
+
+      - uses: actions/setup-python@v5
+        if: steps.find.outputs.files != ''
+        with:
+          python-version: "3.12"
+
+      - name: Render
+        if: steps.find.outputs.files != ''
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q numpy pillow
+          mkdir -p output
+          for f in ${{ steps.find.outputs.files }}; do
+            timeout 900 python make_short_music.py "$f" --out output || { echo "RENDER FAILED: $f" >> output/failures.txt; id=$(basename "$f" .json); rm -f "output/$id".*; }
+          done
+          ls -la output
+
+      - name: Publish as a GitHub Release
+        if: steps.find.outputs.files != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          vids=(output/*.mp4)
+          if [ ${#vids[@]} -eq 0 ]; then echo "No videos rendered"; exit 1; fi
+          tag="shortsmusic-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
+          {
+            echo "## Music shorts for $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+            for j in output/*.json; do
+              python -c "import json,sys; m=json.load(open(sys.argv[1])); print(f\"\n### {m['title']}\n\n**Description:**\n\n{m['description']}\n\n**Tags:** {', '.join(m.get('tags') or [])}\n\n**Pinned comment:** {m.get('pin_comment') or '-'}\n\n**Music:** {m['music']}\n\n_{m['duration_sec']}s, {m['steps']} steps_\")" "$j"
+            done
+            [ -f output/failures.txt ] && { echo; echo "**Failed:**"; cat output/failures.txt; }
+            true
+          } > notes.md
+          gh release create "$tag" output/*.mp4 output/*.json --title "$tag" --notes-file notes.md
+
+      - name: Move rendered scripts to scripts/done
+        if: steps.find.outputs.files != ''
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          mkdir -p scripts/done
+          for v in output/*.mp4; do git mv "scripts/queue/$(basename "$v" .mp4).json" scripts/done/; done
+          git commit -m "Rendered music shorts [skip ci]"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push && break; sleep 5; done

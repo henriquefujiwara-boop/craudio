@@ -1,4 +1,4 @@
-# Daily task: write today's 2 story and 2 brainrot Shorts
+# Daily task: write today's 2 story, 2 brainrot and 2 music Shorts
 
 This is what the scheduled Claude run does each morning. It only writes scripts.
 GitHub Actions (`.github/workflows/render-3d.yml`) animates them in Blender (about 60 to 90 minutes)
@@ -36,7 +36,7 @@ for older teens and young adults, never for children.
      that ends civilisation. One clear idea, escalation in every scene, a new place or framing almost every scene, a
      punchline. Any number or fact must be right: work it out or look it up. Absurd idea plus real math works best.
      Use objects, animals, swarms, effects and the big texts below. Original ideas only: never copy another video or meme character.
-   If `scripts/ready/` holds approved scripts, `git mv` them to `scripts/queue/` first and count them toward the 4.
+   If `scripts/ready/` holds approved scripts, `git mv` them to `scripts/queue/` first and count them toward the day's videos of the same kind.
    Try to make the animation a little better every day: more happening in each shot, reactions in the background,
    camera moves that fit the joke, and shots or actions that were not used the day before.
 3. For each video, write `scripts/queue/<id>.json` (file name MUST equal the "id") in the format below.
@@ -89,10 +89,54 @@ for older teens and young adults, never for children.
      No links and no < or > characters.
    - Check every script before pushing: `pip install numpy pillow`, then `python make_short_3d.py scripts/queue/X.json --check`.
      `scripts/ready/` or `scripts/done/duck-doubles-every-minute.json` is a full brainrot example (it is older than the loop rule, so its ending is out of date).
-4. Commit only the scripts with the message "Daily scripts YYYY-MM-DD" and push
+4. Write the day's **2 music videos** ("Body Beats") as described under **Music videos** below, and check them. Skip this step if
+   `scripts/queue/` or `scripts/done/` already has two scripts with `"style": "music"` and today's `"date"`.
+5. Commit only the scripts with the message "Daily scripts YYYY-MM-DD" and push
    to `main` (`git push origin HEAD:main`). The push starts the render workflow.
 
 Never upload to YouTube, change the workflow, or touch secrets.
+
+## Music videos
+
+A pixel road rolls to a famous tune and the viewer copies every step with a body part. The engine picks the steps from the notes,
+so they are always in sync, and it closes the loop by itself. You choose the tune, the beat, the places and the body parts:
+
+```json
+{
+  "id": "full-body-mountain-king",
+  "style": "music",
+  "date": "2026-12-29",
+  "song": "mountain-king",
+  "beat": "phonk",
+  "hook": "CAN YOU KEEP UP?",
+  "zones": [
+    {"world": "spooky", "part": "feet", "level": 1},
+    {"world": "jungle", "part": "hands", "level": 2},
+    {"world": "neon", "part": "butt", "level": 4}
+  ],
+  "title": "Feet, Hands, Eyes, Tongue... Then It Gets Weird 😭 #shorts",
+  "description": "...", "tags": ["..."], "pin_comment": "..."
+}
+```
+
+- One video of the day **switches body part** in every zone, from normal to silly. The other keeps **one body part** in all zones.
+  Change the parts every day: feet, hands, eyes, tongue, butt, eyebrows, shoulders, knees, head.
+- `zones`: 3 to 6, each with its own world: neon, candy, ice, space, reef, spooky, desert, jungle, lab, kitchen.
+  `level` 1 to 4 is how many steps there are; start at 1 or 2 and go up.
+- `song`: a name from `music/songs.json`, not used in the last 6 music videos (`--check` tells you). `beat`: chip, house, phonk, dnb or trap.
+  Vary the pair, so a tune comes back with another beat. `date`: today (Sao Paulo).
+- Optional: `bpm` (up to 15% away from the song's own), `seconds` (about 42), `name` (the big title, at most 14 letters),
+  `colors` (two hex colors for left and right), `hook` (the first words on screen, under 18 letters).
+- **Only public domain music.** A new tune may be added as `"song": {"title", "composer", "year", "bpm", "melody", "chords"}` in the same format as
+  `music/songs.json`, if the composition was published by 1925 and you are sure of the notes. Never use a modern, film, game or pop
+  melody, a recording, a sample, or a tune tied to a game (such as Korobeiniki). Never name an artist or a hit in the title or tags.
+- The butt videos are silly cartoon boxer shorts. Keep titles and descriptions goofy, never sexual or about anyone's looks: no peach emoji.
+- Titles, description (with **subscribe**), hashtags and `pin_comment` follow the rules above. Ask people to comment how many moves they got.
+  Never write "made for kids" words such as kids, children, nursery or school.
+- Check: `python make_short_music.py scripts/queue/X.json --check`. Look at it too:
+  `python make_short_music.py scripts/queue/X.json --stills 1,12,30 --out /tmp/stills`.
+- `.github/workflows/render-music.yml` renders them in a few minutes into a release named `shortsmusic-<date>`. They post at 10:00 and 17:00;
+  the id that comes first in the alphabet goes out at 10:00.
 
 ```json
 {

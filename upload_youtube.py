@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 TOKEN_URL = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
 UPLOAD_URL = os.environ.get("YT_UPLOAD_URL", "https://www.googleapis.com/upload/youtube/v3/videos")
 TZ = ZoneInfo("America/Sao_Paulo")
-SLOTS = {"story": (12, 23), "brainrot": (15, 21)}   # posting hours, São Paulo time (18:00 got 0 to 2 views, see growth/PLAYBOOK.md)
+SLOTS = {"story": (12, 23), "brainrot": (15, 21), "music": (10, 17)}   # posting hours, São Paulo time (18:00 got 0 to 2 views, see growth/PLAYBOOK.md)
 GAP = dt.timedelta(hours=2)   # least time between two public posts (Henrique: never two in the same hour)
 CATEGORY = "24"           # Entertainment
 RECORD = "youtube-posts.json"
@@ -62,7 +62,7 @@ def free_time(t, taken):
 
 
 def schedule(videos, now, taken=()):
-    """[(id, "story" or "brainrot"), ...] -> [(id, time), ...] in posting order. Videos over the daily slots are left out.
+    """[(id, "story", "brainrot" or "music"), ...] -> [(id, time), ...] in posting order. Videos over the daily slots are left out.
     A video whose slot has passed or is too close to another post moves later. taken: times of posts already planned."""
     free = {k: list(v) for k, v in SLOTS.items()}
     picked = sorted((free[kind].pop(0), vid) for vid, kind in videos if free[kind])
@@ -145,7 +145,7 @@ def main():
         if a.privacy == "public" and (len(todo) > 1 or free_time(now, taken) != now):
             sys.exit(f"Not posted: public videos must be at least {GAP} apart.")
     else:
-        plan = schedule([(i, "brainrot" if metas[i].get("series") == "brainrot" else "story") for i in todo], now, taken)
+        plan = schedule([(i, metas[i].get("series") if metas[i].get("series") in SLOTS else "story") for i in todo], now, taken)
         for i in set(todo) - {v for v, _ in plan}:
             print(f"::warning::{i} not scheduled: over the daily number of posts")
     token = None if a.dry_run else access_token()
