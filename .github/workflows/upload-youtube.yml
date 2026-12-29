@@ -1,11 +1,11 @@
 name: Upload to YouTube
 
 # Uploads the day's shorts to YouTube (see upload_youtube.py).
-# Runs by itself after every "Render 3D shorts" run and schedules the new videos as public.
+# Runs by itself after every "Render 3D shorts" and "Render music shorts" run and schedules the new videos as public.
 # A manual run posts one video straight away, unlisted by default, as a test.
 on:
   workflow_run:
-    workflows: ["Render 3D shorts"]
+    workflows: ["Render 3D shorts", "Render music shorts"]
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -43,18 +43,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
           SINCE: ${{ github.event.workflow_run.created_at }}
+          PREFIX: ${{ github.event.workflow_run.name == 'Render music shorts' && 'shortsmusic-' || 'shorts3d-' }}
         run: |
           if [ -z "$TAG" ]; then
             # an automatic run only takes a release made by the render that triggered it
-            TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=20" | jq -r --arg since "$SINCE" \
-              '[.[] | select((.tag_name | startswith("shorts3d-")) and .published_at >= $since)] | sort_by(.published_at) | last | .tag_name // ""')
+            TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=20" | jq -r --arg since "$SINCE" --arg prefix "$PREFIX" \
+              '[.[] | select((.tag_name | startswith($prefix)) and .published_at >= $since)] | sort_by(.published_at) | last | .tag_name // ""')
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           if [ -z "$TAG" ]; then echo "No new release to upload."; exit 0; fi
           gh release download "$TAG" --dir videos
           # when earlier videos go public, so that two never land close together
           mkdir -p posted
-          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=30" \
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=40" \
             --jq '.[] | select(any(.assets[]; .name == "youtube-posts.json")) | .tag_name' > tags.txt
           while read -r t; do gh release download "$t" -p youtube-posts.json -O "posted/$t.json" </dev/null; done < tags.txt
 

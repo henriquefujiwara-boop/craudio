@@ -56,8 +56,8 @@ jobs:
           if [ ${#files[@]} -eq 0 ]; then echo "Nothing in scripts/queue"; exit 0; fi
           for f in "${files[@]}"; do
             echo "::group::$f"
-            if grep -q '"style": *"blocks"' "$f"; then
-              echo "3D script: rendered by render-3d.yml"; echo "::endgroup::"; continue
+            if grep -qE '"style": *"(blocks|music)"' "$f"; then
+              echo "Rendered by render-3d.yml or render-music.yml"; echo "::endgroup::"; continue
             fi
             timeout 720 python fetch_media.py "$f" || echo "media fetch failed or too slow for $f, rendering with cards"
             renderer=make_short.py; grep -q "\"style\": *\"pip\"" "$f" && renderer=make_short_pip.py
@@ -73,8 +73,8 @@ jobs:
           shopt -s nullglob
           vids=(output/*.mp4)
           if [ ${#vids[@]} -eq 0 ]; then
-            if grep -L '"style": *"blocks"' scripts/queue/*.json | grep -q .; then echo "No videos rendered"; exit 1; fi
-            echo "Only 3D scripts queued (render-3d.yml handles them)"; exit 0
+            if grep -LE '"style": *"(blocks|music)"' scripts/queue/*.json | grep -q .; then echo "No videos rendered"; exit 1; fi
+            echo "Only 3D and music scripts queued (their own workflows handle them)"; exit 0
           fi
           tag="shorts-$(TZ=America/Sao_Paulo date +%Y-%m-%d-%H%M)"
           {

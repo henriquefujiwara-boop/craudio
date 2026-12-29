@@ -19,14 +19,22 @@ No music is added by default. To add some, pass `--music` with a YouTube Audio L
 
 ## YouTube uploads
 
-`.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which uploads the day's four 3D shorts with
-YouTube's own free API. The two stories go public at 12:00 and 18:00 São Paulo time and the two
+`.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which uploads the day's 3D and music shorts with
+YouTube's own free API. The two stories go public at 12:00 and 23:00 São Paulo time and the two
 "brainrot" videos at 15:00 and 21:00, with each script's title, description and tags.
 It needs three repo secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`), from a Google Cloud
 "Personal mode" app created with the Google account that owns the channel, and a "yes" or "no" for
 `MADE_FOR_KIDS` in the workflow file.
 It runs by itself after each daily render.
 To test one video, run the workflow by hand: it posts as unlisted unless you choose otherwise.
+
+## Music videos ("Body Beats")
+
+`make_short_music.py` makes play-along pixel videos: tiles come down a road in time with a song and the viewer copies
+them with their feet, hands, eyes, tongue, butt cheeks and so on. The tunes in `music/songs.json` are public domain
+compositions, `music/synth.py` plays them with sounds computed from scratch (no samples or recordings), and
+`music/art.py` draws everything. `.github/workflows/render-music.yml` renders them into a `shortsmusic-<date>` release,
+and the uploader posts them at 10:00 and 17:00.
 
 ## Run by hand (any machine with Python 3.10+ and ffmpeg)
 
