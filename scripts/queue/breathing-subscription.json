@@ -1,0 +1,560 @@
+{
+ "id": "breathing-subscription",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 12,
+ "setting": "room",
+ "accent": "#66d9e8",
+ "title": "What If Breathing Was A Subscription? 💨 (#12) #shorts",
+ "cover": "AIR: FREE TRIAL",
+ "description": "Everything else is a subscription, so the air finally joined in. Dax takes the free trial, Ines does the math, and the total gets a little out of hand.\n\nSubscribe to the channel instead, it costs zero breaths. Then leave us your own What If.\n\n#subscription #whatif #math #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "subscription",
+  "free trial",
+  "math",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What will they turn into a subscription next? And what's your What If? 💨",
+ "sources": [
+  "https://www.lung.org/blog/how-your-lungs-work",
+  "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
+ ],
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "air": {
+   "kind": "ghost",
+   "size": 1.15,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#a5d8ff"
+  },
+  "bills": {
+   "kind": "money",
+   "size": 0.55,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 34,
+   "area": [
+    8,
+    4
+   ]
+  },
+  "beds": {
+   "kind": "box",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f783ac",
+   "count": 18,
+   "area": [
+    8,
+    3
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 1.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "crowd": {
+   "skin": "#a86b3c",
+   "shirt": "#e64980",
+   "pants": "#343a40",
+   "hair": "#24160d",
+   "hair_style": "curly",
+   "outfit": "tee",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 30,
+   "size": 0.7,
+   "area": [
+    9,
+    4
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if breathing was a subscription?",
+   "shot": "two:dax,air",
+   "set": "room",
+   "cast": [
+    "dax",
+    "air"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "air": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:air"
+    },
+    {
+     "who": "air",
+     "do": "smug"
+    },
+    {
+     "who": "air",
+     "do": "float"
+    }
+   ]
+  },
+  {
+   "text": "The free trial is ten breaths. Dax spends nine of them complaining.",
+   "shot": "crash:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "angry"
+    },
+    {
+     "who": "gary",
+     "do": "look:dax"
+    }
+   ],
+   "counter": {
+    "from": 10,
+    "to": 1,
+    "suffix": " LEFT"
+   }
+  },
+  {
+   "text": "This breath is brought to you by mattresses.",
+   "shot": "low:air",
+   "set": "stage",
+   "cast": [
+    "air",
+    "beds"
+   ],
+   "at": {
+    "air": [
+     0,
+     0
+    ],
+    "beds": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "air",
+     "do": "talk"
+    },
+    {
+     "who": "air",
+     "do": "happy"
+    },
+    {
+     "who": "beds",
+     "do": "jump"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "air",
+   "sfx": "ding"
+  },
+  {
+   "text": "The basic plan is one cent per breath. Sounds cheap.",
+   "shot": "close:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "air"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "air": [
+     1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "air",
+     "do": "laugh"
+    }
+   ],
+   "tag": "Basic plan",
+   "big": "1 cent"
+  },
+  {
+   "text": "But you breathe twenty thousand times a day. That is two hundred dollars.",
+   "shot": "orbit:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "bills"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.5
+    ],
+    "bills": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "bills",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 200,
+    "prefix": "$",
+    "suffix": " A DAY"
+   }
+  },
+  {
+   "text": "Yawning is premium. And running? Running is bankruptcy.",
+   "shot": "follow:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "air"
+   ],
+   "at": {
+    "dax": [
+     3.4,
+     0
+    ],
+    "air": [
+     5.2,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "to": [
+      -3.0,
+      0
+     ],
+     "do": "run"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "air",
+     "to": [
+      -1.4,
+      0.5
+     ],
+     "do": "run"
+    },
+    {
+     "who": "air",
+     "do": "angry"
+    }
+   ],
+   "sfx": "alarm"
+  },
+  {
+   "text": "We got the family plan. Gary breathes on weekends.",
+   "shot": "close:ines",
+   "set": "kitchen",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.6,
+     0.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Now sign up all of humanity. One and a half trillion dollars, every day.",
+   "shot": "crash:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "moon"
+   ],
+   "at": {
+    "earth": [
+     0,
+     1
+    ],
+    "moon": [
+     2.0,
+     2.2,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "earth",
+     "do": "panic"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "shocked"
+    }
+   ],
+   "big": "$1.5 trillion",
+   "shake": true,
+   "sfx": "boom"
+  },
+  {
+   "text": "That is over four times what the entire world earns.",
+   "shot": "wide:gary",
+   "set": "beach",
+   "cast": [
+    "gary",
+    "crowd"
+   ],
+   "at": {
+    "gary": [
+     0,
+     -0.8
+    ],
+    "crowd": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "shocked"
+    },
+    {
+     "who": "crowd",
+     "do": "spin"
+    }
+   ],
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    5.5,
+    1
+   ]
+  },
+  {
+   "text": "So everybody tries to cancel at once.",
+   "shot": "wide:air",
+   "set": "city",
+   "cast": [
+    "air",
+    "crowd"
+   ],
+   "at": {
+    "air": [
+     0,
+     -0.6
+    ],
+    "crowd": [
+     0,
+     3.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "air",
+     "do": "smug"
+    },
+    {
+     "who": "air",
+     "do": "wave"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "tag": "Day 2"
+  },
+  {
+   "text": "To cancel, please take one deep breath. That will be one cent.",
+   "shot": "low:air",
+   "set": "city",
+   "cast": [
+    "air",
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "air": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.9
+    ],
+    "ines": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "air",
+     "do": "talk"
+    },
+    {
+     "who": "air",
+     "do": "laugh"
+    },
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "air",
+   "hold": 0.5
+  },
+  {
+   "text": "Now on the free plan, Dax can only whisper,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:air"
+    },
+    {
+     "who": "air",
+     "do": "smug"
+    },
+    {
+     "who": "air",
+     "do": "float"
+    }
+   ]
+  }
+ ]
+}

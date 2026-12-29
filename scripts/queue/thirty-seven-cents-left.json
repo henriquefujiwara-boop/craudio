@@ -1,0 +1,567 @@
+{
+ "id": "thirty-seven-cents-left",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "room",
+ "accent": "#ffd43b",
+ "title": "She Had $0.37 Left On A Gift Card. It Cost Her $214 💳 #shorts",
+ "cover": "$0.37 LEFT",
+ "description": "Ines refuses to waste thirty seven cents. The store has a minimum order, a half price deal and an aisle nine. You can guess how the budget is doing.\n\nSubscribe, it's the only thing today with no minimum order.\n\n#giftcard #broke #relatable #animation #comedy #shorts",
+ "tags": [
+  "gift card",
+  "broke",
+  "shopping",
+  "relatable",
+  "saving money",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How much is left on your saddest gift card right now? 💳",
+ "characters": {
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "card": {
+   "kind": "phone",
+   "size": 0.95,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f03e3e"
+  },
+  "t1": {
+   "kind": "toaster",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7"
+  },
+  "t2": {
+   "kind": "toaster",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff8787"
+  },
+  "bread": {
+   "kind": "box",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#d9a066",
+   "count": 40,
+   "area": [
+    8,
+    4
+   ]
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66"
+  },
+  "clerk": {
+   "skin": "#f1c27d",
+   "shirt": "#7048e8",
+   "pants": "#212529",
+   "hair": "#ced4da",
+   "hair_style": "spiky",
+   "outfit": "shirt",
+   "headphones": "#ff6b6b",
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ines has thirty seven cents left on a gift card.",
+   "shot": "two:ines,card",
+   "set": "room",
+   "cast": [
+    "ines",
+    "card"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     0
+    ],
+    "card": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:card"
+    },
+    {
+     "who": "card",
+     "do": "sad"
+    }
+   ]
+  },
+  {
+   "text": "That's free money! You can't just leave it there.",
+   "shot": "crash:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "But the store has a ten dollar minimum. So she grabs a toaster.",
+   "shot": "wide:ines,t1",
+   "set": "kitchen",
+   "cast": [
+    "ines",
+    "t1"
+   ],
+   "at": {
+    "ines": [
+     -1.2,
+     0
+    ],
+    "t1": [
+     1.2,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "nod"
+    },
+    {
+     "who": "t1",
+     "do": "jump"
+    },
+    {
+     "who": "t1",
+     "do": "happy"
+    }
+   ],
+   "tag": "Minimum: $10"
+  },
+  {
+   "text": "The second toaster is half price. She is not made of stone.",
+   "shot": "orbit:t2",
+   "set": "stage",
+   "cast": [
+    "t2",
+    "t1",
+    "ines"
+   ],
+   "at": {
+    "t2": [
+     0.8,
+     0
+    ],
+    "t1": [
+     -0.8,
+     0.1
+    ],
+    "ines": [
+     0,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "t2",
+     "do": "dance"
+    },
+    {
+     "who": "t1",
+     "do": "dance"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    }
+   ],
+   "big": "50% off",
+   "sfx": "ding"
+  },
+  {
+   "text": "Two toasters need bread. The bread comes in packs of forty.",
+   "shot": "wide:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "bread"
+   ],
+   "at": {
+    "ines": [
+     0,
+     -0.7
+    ],
+    "bread": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "bread",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 40,
+    "suffix": " LOAVES"
+   }
+  },
+  {
+   "text": "To get it all home, she buys a used car from aisle nine.",
+   "shot": "follow:car",
+   "set": "town",
+   "cast": [
+    "car",
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "car": [
+     3.6,
+     0
+    ],
+    "dax": [
+     5.4,
+     0.5
+    ],
+    "gary": [
+     6.8,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "car",
+     "to": [
+      -3.0,
+      0
+     ],
+     "do": "run"
+    },
+    {
+     "who": "car",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "to": [
+      -1.2,
+      0.5
+     ],
+     "do": "run"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "to": [
+      0.4,
+      0.6
+     ],
+     "do": "run"
+    }
+   ],
+   "tag": "Aisle 9"
+  },
+  {
+   "text": "According to my spreadsheet, we are saving thirty seven cents.",
+   "shot": "close:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.9
+    ],
+    "gary": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "The total is two hundred and fourteen dollars. Minus the card.",
+   "shot": "low:clerk",
+   "set": "city",
+   "cast": [
+    "clerk",
+    "bread"
+   ],
+   "at": {
+    "clerk": [
+     0,
+     0
+    ],
+    "bread": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "clerk",
+     "do": "smug"
+    },
+    {
+     "who": "bread",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 10,
+    "to": 214,
+    "prefix": "$"
+   },
+   "sfx": "boom"
+  },
+  {
+   "text": "She pays the two hundred and fourteen, and waits for her change.",
+   "shot": "two:ines,clerk",
+   "set": "city",
+   "cast": [
+    "ines",
+    "clerk",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     0
+    ],
+    "clerk": [
+     1.1,
+     0.1
+    ],
+    "gary": [
+     0,
+     1.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "flex"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "clerk",
+     "do": "think"
+    },
+    {
+     "who": "gary",
+     "do": "look:clerk"
+    }
+   ]
+  },
+  {
+   "text": "Here you go. We only give change on a gift card.",
+   "shot": "crash:clerk",
+   "set": "city",
+   "cast": [
+    "clerk",
+    "card"
+   ],
+   "at": {
+    "clerk": [
+     0,
+     0
+    ],
+    "card": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "clerk",
+     "do": "talk"
+    },
+    {
+     "who": "clerk",
+     "do": "wave"
+    },
+    {
+     "who": "card",
+     "do": "jump"
+    },
+    {
+     "who": "card",
+     "do": "happy"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "clerk"
+  },
+  {
+   "text": "Technically, that's free money!",
+   "shot": "low:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.7,
+     0.8
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "ines",
+     "do": "collapse"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax",
+   "sfx": "sad",
+   "hold": 0.5
+  },
+  {
+   "text": "So after an entire day of shopping,",
+   "actions": [
+    {
+     "who": "ines",
+     "do": "sad"
+    },
+    {
+     "who": "ines",
+     "do": "look:card"
+    },
+    {
+     "who": "card",
+     "do": "sad"
+    }
+   ]
+  }
+ ]
+}
