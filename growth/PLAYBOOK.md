@@ -5,9 +5,9 @@ The daily run follows **Current plan**. The growth check (Tuesday and Friday mor
 
 ## Current plan
 - Every video stars at least one regular (`cast.json`): Dax, Ines, Gary.
-- 2 stories a day, and **both** brainrot videos are numbered "What If" episodes.
+- 1 story and 1 numbered "What If" episode a day (was 2 + 2 until 2026-12-28). Better hooks over more videos.
 - 2 music videos a day ("Body Beats", Henrique, 2026-12-29): copy the beat with a body part. They have no regulars.
-- Posting hours (Sao Paulo): music 10:00 and 17:00, stories 12:00 and 23:00, What If 15:00 and 21:00.
+- Posting hours (Sao Paulo): music 10:00 and 17:00, story 12:00, What If 21:00.
 - Topics to repeat: "What if" plus real math taken too far, tech with feelings, one small favor that spirals.
 - Topics to rest: Christmas and holiday-only jokes.
 
@@ -22,8 +22,10 @@ change the problem, the place and who wins every time.
 
 ## Rules for the growth check
 Judge only videos at least 20 hours old, and compare medians, not single hits. YouTube's numbers here are public and rounded.
-- **23:00 test:** decide after 3 videos. Median above 300: keep it. If they get almost nothing too, the hour isn't the
-  problem and the third or fourth post of the day is: go to 3 videos a day. If 21:00 drops instead (now the third post), same conclusion.
+- **Fewer posts test (from 2026-12-29):** with 4 posts a day, one or two got almost nothing, whatever the hour. Now 4 a day in total,
+  music included. Decide on 2027-01-05. No more zeros and higher total views per day: keep it. Still zeros: something else is wrong,
+  so ask Henrique for a YouTube Studio screenshot of one zero video. Music videos getting nothing while the others do well: tell
+  Henrique with the numbers, because music was their own request.
 - **A format or regular** with 4 or more videos and a median under half of the best one: replace it with more of the best.
 - **Weak growth** = fewer than 5 new subscribers a week, or a median lower than at the last check: change one thing (hook style,
   length, topic mix, posting hour, title style) and write it in the log with what it should improve.
@@ -39,6 +41,11 @@ Never: two public posts in the same hour, bought subscribers, sub-for-sub, misle
 (none yet)
 
 ## Log
+- **2026-12-29 (check):** 14 subscribers (+4 since 25 Dec). The zeros moved: 18:00 is gone, but 15:00 got 3 and 1 views on 27 and 28 Dec, after
+  480 to 1,300 before, and 23:00 got 583, 2 and 184 (the last one under 20 h old). So the hour isn't the cause. Every day since
+  22 Dec at most 4 posts, usually 3, got real views. 12:00 and 21:00 never failed (339 to 1,200). A daily limit on how many posts YouTube tries fits this,
+  but it isn't proven. Cut the 3D videos to those two hours; the two new music videos stay. Regulars' median is 608 against 952 before, but
+  their videos are newer and include zeros: in the 12:00 and 21:00 slots alone it is 634 to 909 against 339 to 1,200. Too early to judge them.
 - **2026-12-29:** Henrique asked for 2 music videos a day on top of the 4. They post at 10:00 and 17:00, because 18:00 got 0 to 5 views five times.
   Watch whether two more posts a day lower the views of the other four. `channel_stats.py` lists them as "music".
 - **2026-12-25:** 10 subscribers, 16 scheduled videos. Medians: "What if" 1,100, other brainrot 476, noon stories 1,000.

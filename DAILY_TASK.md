@@ -1,4 +1,4 @@
-# Daily task: write today's 2 story, 2 brainrot and 2 music Shorts
+# Daily task: write today's story, What If and 2 music Shorts
 
 This is what the scheduled Claude run does each morning. It only writes scripts.
 GitHub Actions (`.github/workflows/render-3d.yml`) animates them in Blender (about 60 to 90 minutes)
@@ -20,14 +20,13 @@ for older teens and young adults, never for children.
    The stories are fiction with original characters. Never use real people, brands, game/movie
    characters or anything that looks like Roblox, Minecraft or another game's IP.
    Skip politics, tragedies, crime, gossip and medical advice.
-2. Write **4** scripts, each different from the last 14 days in `scripts/done/` (style "blocks"):
-   - **2 stories:** tiny relatable stories about people. Good shapes: a twist ending, a small problem that spirals,
+2. Write **2** scripts, a story and a What If. Put the effort of four into them: draft three hooks for each and keep the strongest. Each is different from the last 14 days in `scripts/done/` (style "blocks"):
+   - **1 story:** a tiny relatable story about people. Good shapes: a twist ending, a small problem that spirals,
      a funny misunderstanding, an absurd rule everyone obeys. No "series" field.
      At least one regular leads. Write regulars as `"dax": {"regular": "dax", "pos": [-1.5, 0]}`: their look comes from `cast.json`, never
      redefine it. Voices: Dax am_puck, Ines af_bella; Gary never speaks. Other people are guests with their own look and voice.
      Scene 1 must work for someone who has never seen the channel: the problem first, no introductions.
-   - **2 numbered "What If" episodes** with `"series": "brainrot"` and `"whatif": <next number>` (`--check` tells you the next free number;
-     the higher number goes in the later slot, so give that file the later id in the alphabet). The title starts with "What If" and ends
+   - **1 numbered "What If" episode** with `"series": "brainrot"` and `"whatif": <next number>` (`--check` tells you the next free number). The title starts with "What If" and ends
      with the number: "What If Sleep Debt Charged Interest? (#3) #shorts". The regulars live through it. A "WHAT IF #3" label and, on the
      punchline, "COMMENT YOUR WHAT IF" are added automatically, so no "tag" on the punchline scene. `pin_comment` and the description
      ask for a What If idea; never promise that every idea gets made. If an idea came from a comment, say "A viewer asked" in the
