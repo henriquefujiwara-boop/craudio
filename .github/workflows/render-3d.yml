@@ -5,6 +5,7 @@ name: Render 3D shorts
 # that render on parallel runners, then stitched together and published.
 on:
   push:
+    branches: [main]   # a push to another branch must not render and post the same videos twice
     paths: ["scripts/queue/**.json"]
   workflow_dispatch:
 

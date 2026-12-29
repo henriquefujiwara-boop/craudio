@@ -3,6 +3,7 @@ name: Render music shorts
 # Play-along music scripts (scripts/queue/*.json with "style": "music"). A few minutes for the day's two videos.
 on:
   push:
+    branches: [main]   # a push to another branch must not render and post the same videos twice
     paths: ["scripts/queue/**.json"]
   workflow_dispatch:
 

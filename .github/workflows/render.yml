@@ -4,6 +4,7 @@ name: Render shorts
 # or by hand from the Actions tab.
 on:
   push:
+    branches: [main]   # a push to another branch must not render and post the same videos twice
     paths: ["scripts/queue/**.json"]
   workflow_dispatch:
 
