@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 TOKEN_URL = os.environ.get("YT_TOKEN_URL", "https://oauth2.googleapis.com/token")
 UPLOAD_URL = os.environ.get("YT_UPLOAD_URL", "https://www.googleapis.com/upload/youtube/v3/videos")
 TZ = ZoneInfo("America/Sao_Paulo")
-SLOTS = {"story": (12,), "brainrot": (21,), "music": (10, 17)}   # posting hours, São Paulo time (why these: growth/PLAYBOOK.md)
+SLOTS = {"story": (12, 23), "brainrot": (15, 21), "music": (10, 17)}   # posting hours, São Paulo time (why these: growth/PLAYBOOK.md)
 GAP = dt.timedelta(hours=2)   # least time between two public posts (Henrique: never two in the same hour)
 CATEGORY = "24"           # Entertainment
 RECORD = "youtube-posts.json"
