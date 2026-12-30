@@ -20,8 +20,8 @@ No music is added by default. To add some, pass `--music` with a YouTube Audio L
 ## YouTube uploads
 
 `.github/workflows/upload-youtube.yml` runs `upload_youtube.py`, which uploads the day's 3D and music shorts with
-YouTube's own free API. The story goes public at 12:00 São Paulo time and the
-"What If" video at 21:00, with each script's title, description and tags.
+YouTube's own free API. The two stories go public at 12:00 and 23:00 São Paulo time and the
+two "What If" videos at 15:00 and 21:00, with each script's title, description and tags.
 It needs three repo secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`), from a Google Cloud
 "Personal mode" app created with the Google account that owns the channel, and a "yes" or "no" for
 `MADE_FOR_KIDS` in the workflow file.
