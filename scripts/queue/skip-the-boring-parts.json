@@ -1,0 +1,556 @@
+{
+ "id": "skip-the-boring-parts",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 13,
+ "setting": "room",
+ "accent": "#ff6b6b",
+ "title": "What If You Could Skip The Boring Parts? ⏭️ (#13) #shorts",
+ "cover": "SKIP MONDAY?",
+ "description": "Dax gets a skip button for real life. First an ad, then a red light, then every Monday he has left. We did the math on what remains.\n\nSubscribe, this is not one of the boring parts. And tell us your own What If.\n\n#mondays #whatif #math #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "skip button",
+  "mondays",
+  "math",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What would you skip first? And what's your What If? ⏭️",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "btn": {
+   "kind": "tv",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e03131"
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7"
+  },
+  "clocks": {
+   "kind": "alarm",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff8787",
+   "count": 30,
+   "area": [
+    8,
+    4
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.7,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "toast": {
+   "kind": "toaster",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ffa94d"
+  },
+  "boss": {
+   "skin": "#ffdbac",
+   "shirt": "#2f9e44",
+   "pants": "#212529",
+   "hair": "#868e96",
+   "hair_style": "short",
+   "outfit": "shirt",
+   "glasses": true,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "oldie": {
+   "skin": "#8d5524",
+   "shirt": "#f59f00",
+   "pants": "#1c3d5a",
+   "hair": "#f1f3f5",
+   "hair_style": "curly",
+   "outfit": "hoodie",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "nana": {
+   "skin": "#f2c9a1",
+   "shirt": "#1098ad",
+   "pants": "#5c2e46",
+   "hair": "#dee2e6",
+   "hair_style": "long",
+   "glasses": true,
+   "outfit": "jacket",
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if you could skip the boring parts?",
+   "shot": "two:dax,btn",
+   "set": "room",
+   "cast": [
+    "dax",
+    "btn"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "btn": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:btn"
+    },
+    {
+     "who": "btn",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax starts small. He skips an ad. Then a red light.",
+   "shot": "follow:car",
+   "set": "town",
+   "cast": [
+    "car",
+    "dax"
+   ],
+   "at": {
+    "car": [
+     3.6,
+     0
+    ],
+    "dax": [
+     5.4,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "car",
+     "do": "run",
+     "to": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "who": "car",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "do": "run",
+     "to": [
+      -1.2,
+      0.5
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Technically, nobody needs Mondays.",
+   "shot": "crash:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "btn"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "btn": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "btn",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "So he skips every Monday he has left. That is over eight years.",
+   "shot": "wide:dax",
+   "set": "beach",
+   "cast": [
+    "dax",
+    "clocks"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.8
+    ],
+    "clocks": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "clocks",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 8,
+    "suffix": " YEARS"
+   },
+   "sfx": "alarm"
+  },
+  {
+   "text": "Then he skips sleeping on all the other days. Seventeen more.",
+   "shot": "wide:moon,dax",
+   "set": "space",
+   "cast": [
+    "moon",
+    "dax"
+   ],
+   "at": {
+    "moon": [
+     0.6,
+     1.2
+    ],
+    "dax": [
+     -1.7,
+     -1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "laugh"
+    }
+   ],
+   "counter": {
+    "from": 8,
+    "to": 25,
+    "suffix": " YEARS"
+   }
+  },
+  {
+   "text": "Work, waiting in line, small talk about the weather? Skip, skip, skip.",
+   "shot": "follow:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "boss"
+   ],
+   "at": {
+    "dax": [
+     3.4,
+     0
+    ],
+    "boss": [
+     5.2,
+     0.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "run",
+     "to": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "boss",
+     "do": "run",
+     "to": [
+      -1.3,
+      0.5
+     ]
+    },
+    {
+     "who": "boss",
+     "do": "angry"
+    }
+   ]
+  },
+  {
+   "text": "Gary skips nothing. Gary is enjoying his toast.",
+   "shot": "low:gary",
+   "set": "kitchen",
+   "cast": [
+    "gary",
+    "toast"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "toast": [
+     1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "happy"
+    },
+    {
+     "who": "toast",
+     "do": "dance"
+    }
+   ]
+  },
+  {
+   "text": "Eleven minutes later, Dax is eighty.",
+   "shot": "crash:oldie",
+   "set": "room",
+   "cast": [
+    "oldie",
+    "btn"
+   ],
+   "at": {
+    "oldie": [
+     0,
+     0
+    ],
+    "btn": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "oldie",
+     "do": "shocked"
+    },
+    {
+     "who": "btn",
+     "do": "smug"
+    }
+   ],
+   "counter": {
+    "from": 19,
+    "to": 80,
+    "prefix": "AGE "
+   },
+   "shake": true,
+   "sfx": "boom"
+  },
+  {
+   "text": "You skipped my wedding. You were the DJ.",
+   "shot": "close:nana",
+   "set": "stage",
+   "cast": [
+    "nana",
+    "gary"
+   ],
+   "at": {
+    "nana": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "nana",
+     "do": "talk"
+    },
+    {
+     "who": "nana",
+     "do": "angry"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "nana"
+  },
+  {
+   "text": "So he begs the button to rewind. The button has no rewind.",
+   "shot": "two:oldie,btn",
+   "set": "desert",
+   "cast": [
+    "oldie",
+    "btn"
+   ],
+   "at": {
+    "oldie": [
+     -1.1,
+     0
+    ],
+    "btn": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "oldie",
+     "do": "panic"
+    },
+    {
+     "who": "btn",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "Are you still watching?",
+   "shot": "low:btn",
+   "set": "city",
+   "cast": [
+    "btn",
+    "oldie",
+    "gary"
+   ],
+   "at": {
+    "btn": [
+     0,
+     0
+    ],
+    "oldie": [
+     -1.7,
+     0.9
+    ],
+    "gary": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "btn",
+     "do": "talk"
+    },
+    {
+     "who": "btn",
+     "do": "happy"
+    },
+    {
+     "who": "oldie",
+     "do": "collapse"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "btn",
+   "sfx": "sad",
+   "hold": 0.7
+  },
+  {
+   "text": "And in tiny letters, the button asks,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:btn"
+    },
+    {
+     "who": "btn",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "id": "held-the-door-too-long",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "city",
+ "accent": "#ff922b",
+ "title": "He Held The Door For Someone Way Too Far Away 🚪 #shorts",
+ "cover": "TOO FAR AWAY",
+ "description": "Dax was just being polite. She was still a whole parking lot away, and there were a few more people behind her. He has worked there ever since.\n\nSubscribe before the door closes.\n\n#awkward #relatable #firstjob #animation #comedy #shorts",
+ "tags": [
+  "awkward moments",
+  "relatable",
+  "holding the door",
+  "first job",
+  "too polite",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How far away is too far to hold the door? 🚪",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "door": {
+   "kind": "fridge",
+   "size": 1.35,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#b5651d"
+  },
+  "far": {
+   "skin": "#e0ac69",
+   "shirt": "#37b24d",
+   "pants": "#495057",
+   "hair": "#2b1a10",
+   "hair_style": "ponytail",
+   "outfit": "jacket",
+   "inner": "#fff3bf",
+   "backpack": "#e8590c",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "crowd": {
+   "skin": "#c68642",
+   "shirt": "#7950f2",
+   "pants": "#343a40",
+   "hair": "#201510",
+   "hair_style": "spiky",
+   "outfit": "tee",
+   "stripe": "#ffe066",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 36,
+   "size": 0.75,
+   "area": [
+    9,
+    5
+   ]
+  },
+  "cash": {
+   "kind": "money",
+   "size": 0.6,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 26,
+   "area": [
+    7,
+    3
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Dax held the door for someone way too far away.",
+   "shot": "two:dax,door",
+   "set": "city",
+   "cast": [
+    "dax",
+    "door"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "door": [
+     1.1,
+     0.3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "door",
+     "do": "still"
+    }
+   ]
+  },
+  {
+   "text": "So now she has to do the little jog. Everyone hates the little jog.",
+   "shot": "follow:far",
+   "set": "town",
+   "cast": [
+    "far"
+   ],
+   "at": {
+    "far": [
+     3.6,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "far",
+     "do": "run",
+     "to": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "who": "far",
+     "do": "panic"
+    }
+   ],
+   "tag": "80 meters away"
+  },
+  {
+   "text": "Thanks! There's a few more behind me.",
+   "shot": "crash:far",
+   "set": "city",
+   "cast": [
+    "far",
+    "door"
+   ],
+   "at": {
+    "far": [
+     0,
+     0
+    ],
+    "door": [
+     -1.8,
+     1.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "far",
+     "do": "talk"
+    },
+    {
+     "who": "far",
+     "do": "happy"
+    },
+    {
+     "who": "door",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "far"
+  },
+  {
+   "text": "There were four hundred more behind her.",
+   "shot": "wide:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "crowd"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.8
+    ],
+    "crowd": [
+     0,
+     3.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 400,
+    "suffix": " PEOPLE"
+   },
+   "shake": true,
+   "sfx": "boom"
+  },
+  {
+   "text": "Technically, if I let go now, I'm the bad guy.",
+   "shot": "close:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "door"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "door": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "nod"
+    },
+    {
+     "who": "door",
+     "do": "look:dax"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "By lunch, people were calling him sir. By Friday, he was on the payroll.",
+   "shot": "orbit:dax",
+   "set": "stage",
+   "cast": [
+    "dax",
+    "cash"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.4
+    ],
+    "cash": [
+     0,
+     2.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "cash",
+     "do": "drop"
+    }
+   ],
+   "tag": "Friday",
+   "sfx": "ding"
+  },
+  {
+   "text": "I have worked here two years. The door guy has dental.",
+   "shot": "low:ines",
+   "set": "room",
+   "cast": [
+    "ines",
+    "door"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "door": [
+     1.7,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "door",
+     "do": "smug"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Then Gary showed up for a surprise inspection.",
+   "shot": "crash:gary",
+   "set": "town",
+   "cast": [
+    "gary",
+    "dax"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     1.0
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "angry"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "dax",
+     "do": "panic"
+    }
+   ],
+   "sfx": "alarm"
+  },
+  {
+   "text": "Dax panicked, and for the first time in a week, he let go.",
+   "shot": "wide:dax,door",
+   "set": "city",
+   "cast": [
+    "dax",
+    "door",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     -1.3,
+     0
+    ],
+    "door": [
+     1.2,
+     0.3
+    ],
+    "gary": [
+     0,
+     1.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "door",
+     "do": "shake"
+    },
+    {
+     "who": "gary",
+     "do": "look:door"
+    }
+   ]
+  },
+  {
+   "text": "The door stayed open.",
+   "shot": "crash:door",
+   "set": "city",
+   "cast": [
+    "door",
+    "gary"
+   ],
+   "at": {
+    "door": [
+     0,
+     0
+    ],
+    "gary": [
+     1.8,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "door",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "hold": 0.4
+  },
+  {
+   "text": "It is an automatic door. It has always been an automatic door.",
+   "shot": "low:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "dax",
+    "door"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.9
+    ],
+    "door": [
+     1.8,
+     1.0
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "door",
+     "do": "laugh"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines",
+   "sfx": "sad",
+   "hold": 0.5
+  },
+  {
+   "text": "And it all began the morning",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "door",
+     "do": "still"
+    }
+   ]
+  }
+ ]
+}
