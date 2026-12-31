@@ -1,0 +1,553 @@
+{
+ "id": "muted-the-group-chat",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "bedroom",
+ "accent": "#4dabf7",
+ "title": "She Muted The Group Chat For One Nap. Now She's The Mayor 📵 #shorts",
+ "cover": "412 MESSAGES",
+ "description": "Ines mutes the group chat and closes her eyes. In this group, silence counts as a yes. She has agreed to a lot of things.\n\nSubscribe before somebody votes on it for you.\n\n#groupchat #roommates #relatable #animation #comedy #shorts",
+ "tags": [
+  "group chat",
+  "muted",
+  "roommates",
+  "relatable",
+  "nap",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How many unread messages are in your worst group chat? 📵",
+ "characters": {
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1.0,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4263eb"
+  },
+  "phones": {
+   "kind": "phone",
+   "size": 0.55,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff6b6b",
+   "count": 40,
+   "area": [
+    7,
+    4
+   ]
+  },
+  "burgers": {
+   "kind": "burger",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 30,
+   "area": [
+    7,
+    3.5
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff922b"
+  },
+  "cash": {
+   "kind": "money",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66"
+  },
+  "fans": {
+   "skin": "#a86b3c",
+   "shirt": "#f06595",
+   "pants": "#343a40",
+   "hair": "#111111",
+   "hair_style": "ponytail",
+   "outfit": "tee",
+   "stripe": "#ffe066",
+   "count": 16,
+   "area": [
+    7,
+    2.5
+   ],
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ines muted the group chat to take one nap.",
+   "shot": "two:ines,phone",
+   "set": "bedroom",
+   "cast": [
+    "ines",
+    "phone"
+   ],
+   "at": {
+    "ines": [
+     -1.1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "talk"
+    }
+   ]
+  },
+  {
+   "text": "She wakes up to four hundred and twelve messages.",
+   "shot": "wide:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "phones"
+   ],
+   "at": {
+    "ines": [
+     0,
+     -0.8
+    ],
+    "phones": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "phones",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 412,
+    "suffix": " UNREAD"
+   },
+   "sfx": "alarm"
+  },
+  {
+   "text": "You didn't answer. Silence counts as a yes!",
+   "shot": "crash:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "So Ines said yes to making dinner for sixty.",
+   "shot": "wide:ines",
+   "set": "beach",
+   "cast": [
+    "ines",
+    "burgers"
+   ],
+   "at": {
+    "ines": [
+     0,
+     -0.7
+    ],
+    "burgers": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "panic"
+    },
+    {
+     "who": "burgers",
+     "do": "drop"
+    }
+   ],
+   "tag": "2:14 PM"
+  },
+  {
+   "text": "She said yes to karaoke. She is the opening act.",
+   "shot": "pull:ines",
+   "set": "stage",
+   "cast": [
+    "ines",
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.6,
+     1.2
+    ],
+    "gary": [
+     1.6,
+     1.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "shake"
+    },
+    {
+     "who": "dax",
+     "do": "dance"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "dance"
+    }
+   ],
+   "tag": "2:40 PM"
+  },
+  {
+   "text": "She said yes to buying half of a used rocket.",
+   "shot": "wide:ines,rocket",
+   "set": "desert",
+   "cast": [
+    "ines",
+    "rocket"
+   ],
+   "at": {
+    "ines": [
+     -1.3,
+     -0.4
+    ],
+    "rocket": [
+     1.1,
+     2.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "look:rocket"
+    },
+    {
+     "who": "rocket",
+     "do": "jump"
+    },
+    {
+     "who": "rocket",
+     "do": "happy"
+    }
+   ],
+   "tag": "2:55 PM"
+  },
+  {
+   "text": "And since three o'clock, she is the mayor.",
+   "shot": "low:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "fans"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "fans": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "wave"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ],
+   "tag": "3:00 PM",
+   "big": "MAYOR",
+   "sfx": "ding"
+  },
+  {
+   "text": "The bill for all of it is nine thousand dollars.",
+   "shot": "close:gary",
+   "set": "city",
+   "cast": [
+    "gary",
+    "cash",
+    "dax"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "cash": [
+     1.4,
+     0.6
+    ],
+    "dax": [
+     -1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "cash",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 9000,
+    "prefix": "$"
+   }
+  },
+  {
+   "text": "So Ines waits until three in the morning, and opens the chat.",
+   "shot": "two:ines,phone",
+   "set": "bedroom",
+   "cast": [
+    "ines",
+    "phone"
+   ],
+   "at": {
+    "ines": [
+     -1.0,
+     0
+    ],
+    "phone": [
+     1.0,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "ines",
+     "do": "nod"
+    },
+    {
+     "who": "phone",
+     "do": "shocked"
+    }
+   ],
+   "tag": "3:00 AM"
+  },
+  {
+   "text": "Dax pays for everything. Any objections?",
+   "shot": "crash:ines",
+   "set": "bedroom",
+   "cast": [
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "gary": [
+     1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Dax is asleep. Silence counts as a yes.",
+   "shot": "wide:dax,phone",
+   "set": "room",
+   "cast": [
+    "dax",
+    "phone",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     -0.7,
+     0
+    ],
+    "phone": [
+     1.3,
+     0.3
+    ],
+    "gary": [
+     0,
+     1.7
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "phone",
+     "do": "jump"
+    },
+    {
+     "who": "phone",
+     "do": "panic"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "sfx": "sad",
+   "hold": 0.6
+  },
+  {
+   "text": "Nobody in this house has slept since",
+   "actions": [
+    {
+     "who": "ines",
+     "do": "think"
+    },
+    {
+     "who": "ines",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "talk"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "id": "joined-a-line-for-nothing",
+ "style": "blocks",
+ "voice": "am_michael",
+ "setting": "town",
+ "accent": "#69db7c",
+ "title": "He Waited 9 Hours In Line. For What? 🧍 #shorts",
+ "cover": "LINE FOR WHAT?",
+ "description": "Dax sees a very long line and does what anyone would do. He joins it. Ines wants to know what is at the front, so she starts walking.\n\nSubscribe, there is no line for that one.\n\n#waitinginline #fomo #relatable #animation #comedy #shorts",
+ "tags": [
+  "waiting in line",
+  "fomo",
+  "relatable",
+  "roommates",
+  "funny animation",
+  "comedy",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Longest you ever waited in line, and was it worth it? 🧍",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "rafa": {
+   "skin": "#d9a273",
+   "shirt": "#7950f2",
+   "pants": "#495057",
+   "hair": "#e9c46a",
+   "hair_style": "curly",
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "backpack": "#2b8a3e",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "crowd": {
+   "skin": "#e0ac69",
+   "shirt": "#e8590c",
+   "pants": "#343a40",
+   "hair": "#3b2417",
+   "hair_style": "spiky",
+   "outfit": "jacket",
+   "inner": "#fff3bf",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 16,
+   "area": [
+    7,
+    2.5
+   ]
+  },
+  "queue": {
+   "skin": "#e0ac69",
+   "shirt": "#20c997",
+   "pants": "#343a40",
+   "hair": "#6a040f",
+   "hair_style": "short",
+   "outfit": "jacket",
+   "inner": "#fff3bf",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 9,
+   "area": [
+    11,
+    0.4
+   ]
+  },
+  "pizza": {
+   "kind": "pizza",
+   "size": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "count": 20,
+   "area": [
+    7,
+    3
+   ]
+  },
+  "cash": {
+   "kind": "money",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Dax joined a line without asking what it was for.",
+   "shot": "two:dax,rafa",
+   "set": "town",
+   "cast": [
+    "dax",
+    "rafa"
+   ],
+   "at": {
+    "dax": [
+     1.0,
+     0
+    ],
+    "rafa": [
+     -1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "do": "look:rafa"
+    },
+    {
+     "who": "rafa",
+     "do": "think"
+    }
+   ]
+  },
+  {
+   "text": "A line this long has to be good.",
+   "shot": "crash:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "queue"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "queue": [
+     0,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "queue",
+     "do": "still"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Within an hour, forty people are standing behind him.",
+   "shot": "wide:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "crowd"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.8
+    ],
+    "crowd": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "wave"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 40,
+    "suffix": " IN LINE"
+   }
+  },
+  {
+   "text": "Someone says it's for free pizza. Someone else starts crying.",
+   "shot": "wide:rafa",
+   "set": "stage",
+   "cast": [
+    "rafa",
+    "pizza"
+   ],
+   "at": {
+    "rafa": [
+     0,
+     -0.6
+    ],
+    "pizza": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "rafa",
+     "do": "sad"
+    },
+    {
+     "who": "rafa",
+     "do": "panic"
+    },
+    {
+     "who": "pizza",
+     "do": "drop"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "text": "Gary sells spots closer to the front.",
+   "shot": "low:gary",
+   "set": "city",
+   "cast": [
+    "gary",
+    "cash",
+    "rafa"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "cash": [
+     1.5,
+     0.6
+    ],
+    "rafa": [
+     -1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "cash",
+     "do": "jump"
+    },
+    {
+     "who": "rafa",
+     "do": "jump"
+    },
+    {
+     "who": "rafa",
+     "do": "happy"
+    }
+   ],
+   "big": "VIP SPOT",
+   "sfx": "ding"
+  },
+  {
+   "text": "I'm going to the front. Somebody has to know.",
+   "shot": "close:ines",
+   "set": "city",
+   "cast": [
+    "ines",
+    "dax"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "dax",
+     "do": "shake"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "She follows the line out of town and across a desert.",
+   "shot": "follow:ines",
+   "set": "desert",
+   "cast": [
+    "ines",
+    "queue"
+   ],
+   "at": {
+    "ines": [
+     3.6,
+     -0.3
+    ],
+    "queue": [
+     0,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "to": [
+      -3.0,
+      -0.3
+     ],
+     "do": "walk"
+    },
+    {
+     "who": "ines",
+     "do": "look:queue"
+    },
+    {
+     "who": "queue",
+     "do": "still"
+    }
+   ],
+   "tag": "Hour 3"
+  },
+  {
+   "text": "Nine hours later, she finally sees the first person in line.",
+   "shot": "wide:ines,rafa",
+   "set": "beach",
+   "cast": [
+    "ines",
+    "rafa"
+   ],
+   "at": {
+    "ines": [
+     1.3,
+     0
+    ],
+    "rafa": [
+     -1.2,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "ines",
+     "do": "point:rafa"
+    },
+    {
+     "who": "rafa",
+     "do": "wave"
+    },
+    {
+     "who": "rafa",
+     "do": "happy"
+    }
+   ],
+   "tag": "Hour 9"
+  },
+  {
+   "text": "He is standing right behind Dax.",
+   "shot": "orbit:rafa",
+   "set": "town",
+   "cast": [
+    "rafa",
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "rafa": [
+     -0.9,
+     0.2
+    ],
+    "dax": [
+     0.9,
+     0
+    ],
+    "gary": [
+     0,
+     1.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "rafa",
+     "do": "wave"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "big": "A CIRCLE",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "It's a circle. You are all waiting for each other.",
+   "shot": "crash:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "queue"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "queue": [
+     0,
+     2.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "panic"
+    },
+    {
+     "who": "queue",
+     "do": "still"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "So technically, I'm first!",
+   "shot": "low:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "ines",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.7,
+     0.8
+    ],
+    "gary": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "ines",
+     "do": "collapse"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "sad",
+   "fx": "confetti",
+   "hold": 0.5,
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "And the whole thing started when",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "dax",
+     "do": "look:rafa"
+    },
+    {
+     "who": "rafa",
+     "do": "think"
+    }
+   ]
+  }
+ ]
+}

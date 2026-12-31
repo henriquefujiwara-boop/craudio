@@ -1,0 +1,562 @@
+{
+ "id": "every-screenshot-printed",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 14,
+ "setting": "room",
+ "accent": "#ffd43b",
+ "title": "What If Every Screenshot Got Printed? 📸 (#14) #shorts",
+ "cover": "PRINT THEM ALL?",
+ "description": "Dax has two thousand screenshots and will never open one of them. Now put every phone on Earth on the same printer. We did the math, and the moon is involved.\n\nSubscribe instead of taking a screenshot of this. Then tell us your own What If.\n\n#screenshots #whatif #math #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "screenshots",
+  "camera roll",
+  "math",
+  "brainrot",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How many screenshots are on your phone right now? And what's your What If? 📸",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1.0,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff6b6b"
+  },
+  "pile": {
+   "kind": "box",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f8f9fa",
+   "count": 30,
+   "area": [
+    7,
+    3.5
+   ]
+  },
+  "toast": {
+   "kind": "toaster",
+   "size": 1.0,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#4dabf7"
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 2.0,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.8,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "tower": {
+   "kind": "box",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f8f9fa",
+   "count": 40,
+   "area": [
+    8,
+    3
+   ]
+  },
+  "phones": {
+   "kind": "phone",
+   "size": 0.5,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#ff922b",
+   "count": 30,
+   "area": [
+    8,
+    3
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 1.4,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#e9ecef"
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66"
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if every screenshot you took got printed?",
+   "shot": "two:dax,phone",
+   "set": "room",
+   "cast": [
+    "dax",
+    "phone"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "phone": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  },
+  {
+   "text": "Dax has two thousand. That stack is only twenty centimeters tall.",
+   "shot": "wide:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "pile"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.8
+    ],
+    "pile": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "pile",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 2000,
+    "suffix": " PAGES"
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "I need every single one. This one's a recipe.",
+   "shot": "crash:dax",
+   "set": "kitchen",
+   "cast": [
+    "dax",
+    "toast"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "toast": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "happy"
+    },
+    {
+     "who": "toast",
+     "do": "shake"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Dax has never cooked anything.",
+   "shot": "low:toast",
+   "set": "kitchen",
+   "cast": [
+    "toast",
+    "gary"
+   ],
+   "at": {
+    "toast": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "toast",
+     "do": "sad"
+    },
+    {
+     "who": "toast",
+     "do": "shake"
+    },
+    {
+     "who": "gary",
+     "do": "shake"
+    }
+   ],
+   "sfx": "sad"
+  },
+  {
+   "text": "Now say five billion people take just one a day.",
+   "shot": "wide:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "phones"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0.8
+    ],
+    "phones": [
+     0,
+     3.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "phones",
+     "do": "float"
+    }
+   ],
+   "big": "5 billion"
+  },
+  {
+   "text": "Stacked up, that's five hundred kilometers of paper. Every day.",
+   "shot": "orbit:gary",
+   "set": "space",
+   "cast": [
+    "gary",
+    "tower"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "tower": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "float"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    },
+    {
+     "who": "tower",
+     "do": "spin"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 500,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "By the first night, it's taller than the space station.",
+   "shot": "wide:rocket,dax",
+   "set": "space",
+   "cast": [
+    "rocket",
+    "dax"
+   ],
+   "at": {
+    "rocket": [
+     0.9,
+     1
+    ],
+    "dax": [
+     -1.2,
+     -0.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "rocket",
+     "do": "float"
+    },
+    {
+     "who": "rocket",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "float"
+    },
+    {
+     "who": "dax",
+     "do": "wave"
+    }
+   ],
+   "tag": "Day 1"
+  },
+  {
+   "text": "On day seven hundred and sixty nine, it pokes the moon.",
+   "shot": "crash:moon",
+   "set": "space",
+   "cast": [
+    "moon",
+    "tower"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0.6
+    ],
+    "tower": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    },
+    {
+     "who": "tower",
+     "do": "float"
+    }
+   ],
+   "tag": "Day 769",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Why do you have nine photos of the same parking spot?",
+   "shot": "close:moon",
+   "set": "space",
+   "cast": [
+    "moon",
+    "dax"
+   ],
+   "at": {
+    "moon": [
+     0,
+     0.6
+    ],
+    "dax": [
+     -1.9,
+     1.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "talk"
+    },
+    {
+     "who": "moon",
+     "do": "angry"
+    },
+    {
+     "who": "dax",
+     "do": "float"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "moon"
+  },
+  {
+   "text": "So I remember where I parked!",
+   "shot": "two:dax,car",
+   "set": "desert",
+   "cast": [
+    "dax",
+    "car"
+   ],
+   "at": {
+    "dax": [
+     -1.2,
+     -0.3
+    ],
+    "car": [
+     1.2,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "car",
+     "do": "happy"
+    },
+    {
+     "who": "car",
+     "do": "jump"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "Dax. That's not your car.",
+   "shot": "low:ines",
+   "set": "town",
+   "cast": [
+    "ines",
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.9
+    ],
+    "gary": [
+     1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "shake"
+    },
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "gary",
+     "do": "angry"
+    }
+   ],
+   "sfx": "alarm",
+   "hold": 0.6,
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Which leaves everyone with one question,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:phone"
+    },
+    {
+     "who": "phone",
+     "do": "smug"
+    }
+   ]
+  }
+ ]
+}
