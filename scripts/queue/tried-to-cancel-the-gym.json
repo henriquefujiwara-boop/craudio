@@ -1,0 +1,543 @@
+{
+ "id": "tried-to-cancel-the-gym",
+ "style": "blocks",
+ "voice": "am_michael",
+ "test": "regulars",
+ "setting": "town",
+ "accent": "#ffa94d",
+ "title": "He Tried To Cancel His Gym Membership. Now He's Ripped 💪 #shorts",
+ "cover": "CANCEL THE GYM",
+ "description": "Dax wants out of his gym membership. The cancellation desk is twenty floors up, and the form is heavier than it looks. Ines read the contract, which did not help.\n\nSubscribe, leaving is much easier here. Please don't, though.\n\n#gym #newyearsresolution #relatable #animation #comedy #shorts",
+ "tags": [
+  "gym",
+  "new years resolution",
+  "gym membership",
+  "relatable",
+  "roommates",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What subscription was the hardest one to cancel? 💪",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bruno": {
+   "skin": "#e8b48a",
+   "shirt": "#e03131",
+   "pants": "#212529",
+   "hair": "#c9a227",
+   "hair_style": "short",
+   "outfit": "tee",
+   "stripe": "#ffffff",
+   "size": 1.15,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "weight": {
+   "kind": "block",
+   "size": 0.8,
+   "color": "#495057",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "weights": {
+   "kind": "block",
+   "size": 0.6,
+   "color": "#495057",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 14,
+   "area": [
+    8,
+    2
+   ]
+  },
+  "steps": {
+   "kind": "block",
+   "size": 0.7,
+   "color": "#ffd43b",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 18,
+   "area": [
+    8,
+    2.5
+   ]
+  },
+  "trophy": {
+   "kind": "trophy",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "clock": {
+   "kind": "alarm",
+   "size": 1,
+   "color": "#fa5252",
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Dax is going to the gym, but only to cancel it.",
+   "shot": "two:dax,bruno",
+   "set": "town",
+   "cast": [
+    "dax",
+    "bruno"
+   ],
+   "at": {
+    "dax": [
+     -1.1,
+     0
+    ],
+    "bruno": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:bruno"
+    },
+    {
+     "who": "bruno",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "The cancellation desk is on floor twenty. The elevator is decorative.",
+   "shot": "close:bruno",
+   "set": "room",
+   "cast": [
+    "bruno",
+    "weights"
+   ],
+   "at": {
+    "bruno": [
+     0,
+     0
+    ],
+    "weights": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "bruno",
+     "do": "smug"
+    },
+    {
+     "who": "bruno",
+     "do": "talk"
+    },
+    {
+     "who": "weights",
+     "do": "still"
+    }
+   ],
+   "big": "FLOOR 20"
+  },
+  {
+   "text": "Four hundred stairs later, the desk is closed for lunch.",
+   "shot": "wide:dax",
+   "set": "stage",
+   "cast": [
+    "dax",
+    "steps"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.6
+    ],
+    "steps": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "steps",
+     "do": "jump"
+    }
+   ],
+   "tag": "Day 1",
+   "counter": {
+    "from": 0,
+    "to": 400,
+    "suffix": " STAIRS"
+   },
+   "sfx": "sad"
+  },
+  {
+   "text": "The next day he gets the form. It weighs forty kilos.",
+   "shot": "two:dax,weight",
+   "set": "room",
+   "cast": [
+    "dax",
+    "weight",
+    "bruno"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "weight": [
+     1,
+     0.1
+    ],
+    "bruno": [
+     0.2,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "dax",
+     "do": "look:weight"
+    },
+    {
+     "who": "weight",
+     "do": "drop"
+    },
+    {
+     "who": "weight",
+     "do": "smug"
+    },
+    {
+     "who": "bruno",
+     "do": "laugh"
+    }
+   ],
+   "tag": "Day 2",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Technically, this isn't a workout. It's paperwork.",
+   "shot": "crash:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "weight",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "weight": [
+     0,
+     0,
+     2.5
+    ],
+    "gary": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "By day nine he runs there, just to beat the lunch break.",
+   "shot": "follow:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "weights"
+   ],
+   "at": {
+    "dax": [
+     4,
+     -0.3
+    ],
+    "weights": [
+     0,
+     2.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "to": [
+      -3,
+      -0.3
+     ],
+     "do": "run"
+    },
+    {
+     "who": "weights",
+     "do": "jump"
+    }
+   ],
+   "tag": "Day 9"
+  },
+  {
+   "text": "By week three, his hoodie is asking for help.",
+   "shot": "low:dax",
+   "set": "beach",
+   "cast": [
+    "dax",
+    "bruno"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "bruno": [
+     -1.9,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "flex"
+    },
+    {
+     "who": "dax",
+     "do": "grow:1.35"
+    },
+    {
+     "who": "bruno",
+     "do": "shocked"
+    }
+   ],
+   "tag": "Week 3",
+   "sfx": "pop"
+  },
+  {
+   "text": "I read the contract. You can only cancel if you never come.",
+   "shot": "close:ines",
+   "set": "kitchen",
+   "cast": [
+    "ines",
+    "clock"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "clock": [
+     1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "smug"
+    },
+    {
+     "who": "clock",
+     "do": "nod"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Dax has come every single day. To cancel.",
+   "shot": "crash:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.6,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "ines",
+     "do": "shake"
+    }
+   ],
+   "big": "EVERY DAY"
+  },
+  {
+   "text": "Finally, the manager looks at his form. It's Gary.",
+   "shot": "crash:gary",
+   "set": "room",
+   "cast": [
+    "gary",
+    "bruno",
+    "dax"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "bruno": [
+     1.7,
+     1
+    ],
+    "dax": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "nod"
+    },
+    {
+     "who": "bruno",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "Gary stamps it. Member of the month.",
+   "shot": "low:dax",
+   "set": "stage",
+   "cast": [
+    "dax",
+    "gary",
+    "trophy"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     -1.5,
+     0.6
+    ],
+    "trophy": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "gary",
+     "do": "happy"
+    },
+    {
+     "who": "trophy",
+     "do": "dance"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fart",
+   "hold": 0.6
+  },
+  {
+   "text": "So tomorrow morning, one more time,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:bruno"
+    },
+    {
+     "who": "bruno",
+     "do": "nod"
+    }
+   ]
+  }
+ ]
+}

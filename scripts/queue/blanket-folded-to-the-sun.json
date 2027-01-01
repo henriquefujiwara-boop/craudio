@@ -1,0 +1,567 @@
+{
+ "id": "blanket-folded-to-the-sun",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "test": "standalone",
+ "setting": "bedroom",
+ "accent": "#ff8787",
+ "title": "What If You Never Stopped Folding A Blanket? 🌙 #shorts",
+ "cover": "JUST ONE MORE FOLD",
+ "description": "One blanket, one centimeter thick, and a guy who refuses to stop folding it. We did the math on every fold. It leaves the house pretty quickly.\n\nSubscribe before it blocks the Sun.\n\n#laundry #math #whatif #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "math",
+  "laundry",
+  "exponential growth",
+  "space",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "Has anyone you know ever folded a fitted sheet? Be honest 🛏️",
+ "characters": {
+  "kofi": {
+   "skin": "#7a4a2b",
+   "shirt": "#ffe066",
+   "pants": "#364fc7",
+   "hair": "#1a1210",
+   "hair_style": "spiky",
+   "outfit": "tee",
+   "stripe": "#f76707",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "mom": {
+   "skin": "#7a4a2b",
+   "shirt": "#9c36b5",
+   "pants": "#2b2d42",
+   "hair": "#3b2417",
+   "hair_style": "ponytail",
+   "outfit": "shirt",
+   "glasses": true,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "blanket": {
+   "kind": "block",
+   "size": 0.7,
+   "color": "#ff6b6b",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "tower": {
+   "kind": "block",
+   "size": 5,
+   "color": "#ff6b6b",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "people": {
+   "skin": "#e0ac69",
+   "shirt": "#20c997",
+   "pants": "#343a40",
+   "hair": "#6a040f",
+   "hair_style": "short",
+   "outfit": "jacket",
+   "inner": "#fff3bf",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 12,
+   "area": [
+    7,
+    1.5
+   ]
+  },
+  "bear": {
+   "kind": "bear",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.4,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "sun": {
+   "kind": "sun",
+   "size": 2.4,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 0.9,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if you never stopped folding one blanket?",
+   "shot": "two:kofi,blanket",
+   "set": "bedroom",
+   "cast": [
+    "kofi",
+    "blanket"
+   ],
+   "at": {
+    "kofi": [
+     -1,
+     0
+    ],
+    "blanket": [
+     1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "kofi",
+     "do": "think"
+    },
+    {
+     "who": "kofi",
+     "do": "look:blanket"
+    },
+    {
+     "who": "blanket",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "Say it's one centimeter thick. Every fold doubles that.",
+   "shot": "close:blanket",
+   "set": "bedroom",
+   "cast": [
+    "blanket",
+    "kofi"
+   ],
+   "at": {
+    "blanket": [
+     0,
+     0
+    ],
+    "kofi": [
+     -1.6,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "blanket",
+     "do": "happy"
+    },
+    {
+     "who": "kofi",
+     "do": "nod"
+    }
+   ],
+   "big": "X2"
+  },
+  {
+   "text": "Fold seven, and it's already taller than your couch.",
+   "shot": "wide:kofi,blanket",
+   "set": "room",
+   "cast": [
+    "kofi",
+    "blanket"
+   ],
+   "at": {
+    "kofi": [
+     -1.2,
+     0
+    ],
+    "blanket": [
+     1.1,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "kofi",
+     "do": "shocked"
+    },
+    {
+     "who": "kofi",
+     "do": "look:blanket"
+    },
+    {
+     "who": "blanket",
+     "do": "grow:1.9"
+    }
+   ],
+   "tag": "Fold 7",
+   "counter": {
+    "from": 1,
+    "to": 128,
+    "suffix": " CM"
+   }
+  },
+  {
+   "text": "Fold fourteen. It's a skyscraper, and people are paying rent in it.",
+   "shot": "wide:people",
+   "set": "city",
+   "cast": [
+    "tower",
+    "people"
+   ],
+   "at": {
+    "tower": [
+     0,
+     9
+    ],
+    "people": [
+     0,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "tower",
+     "do": "flex"
+    },
+    {
+     "who": "people",
+     "do": "jump"
+    }
+   ],
+   "tag": "Fold 14",
+   "counter": {
+    "from": 1,
+    "to": 164,
+    "suffix": " METERS"
+   }
+  },
+  {
+   "text": "I can't stop now. It's still not flat.",
+   "shot": "crash:kofi",
+   "set": "city",
+   "cast": [
+    "kofi",
+    "tower"
+   ],
+   "at": {
+    "kofi": [
+     0,
+     0
+    ],
+    "tower": [
+     2.5,
+     7
+    ]
+   },
+   "actions": [
+    {
+     "who": "kofi",
+     "do": "talk"
+    },
+    {
+     "who": "kofi",
+     "do": "panic"
+    },
+    {
+     "who": "tower",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "kofi"
+  },
+  {
+   "text": "Fold twenty beats Mount Everest. A bear moves in near the top.",
+   "shot": "low:bear",
+   "set": "desert",
+   "cast": [
+    "bear",
+    "tower"
+   ],
+   "at": {
+    "bear": [
+     0,
+     0
+    ],
+    "tower": [
+     -1.5,
+     7
+    ]
+   },
+   "actions": [
+    {
+     "who": "bear",
+     "do": "wave"
+    },
+    {
+     "who": "bear",
+     "do": "happy"
+    },
+    {
+     "who": "tower",
+     "do": "shake"
+    }
+   ],
+   "tag": "Fold 20",
+   "sfx": "ding"
+  },
+  {
+   "text": "Fold twenty four. The blanket is officially in space.",
+   "shot": "orbit:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "blanket",
+    "rocket"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0.6
+    ],
+    "blanket": [
+     1.7,
+     0.2,
+     2.6
+    ],
+    "rocket": [
+     -1.9,
+     0.6,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "shocked"
+    },
+    {
+     "who": "blanket",
+     "do": "float"
+    },
+    {
+     "who": "blanket",
+     "do": "happy"
+    },
+    {
+     "who": "rocket",
+     "do": "float"
+    },
+    {
+     "who": "rocket",
+     "do": "spin"
+    }
+   ],
+   "tag": "Fold 24"
+  },
+  {
+   "text": "Twelve folds later, it bumps into the Moon and keeps going.",
+   "shot": "two:blanket,moon",
+   "set": "space",
+   "cast": [
+    "blanket",
+    "moon"
+   ],
+   "at": {
+    "blanket": [
+     -1.1,
+     0
+    ],
+    "moon": [
+     1.2,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "blanket",
+     "do": "grow:1.5"
+    },
+    {
+     "who": "blanket",
+     "do": "float"
+    },
+    {
+     "who": "moon",
+     "do": "panic"
+    },
+    {
+     "who": "moon",
+     "do": "float"
+    }
+   ],
+   "tag": "Fold 36",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Fold forty four passes the Sun. The Sun has never been this cozy.",
+   "shot": "wide:sun",
+   "set": "space",
+   "cast": [
+    "sun",
+    "blanket"
+   ],
+   "at": {
+    "sun": [
+     0,
+     0.8
+    ],
+    "blanket": [
+     -1.7,
+     -0.6,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "sun",
+     "do": "happy"
+    },
+    {
+     "who": "sun",
+     "do": "float"
+    },
+    {
+     "who": "blanket",
+     "do": "float"
+    },
+    {
+     "who": "blanket",
+     "do": "flex"
+    }
+   ],
+   "tag": "Fold 44",
+   "counter": {
+    "from": 1,
+    "to": 176,
+    "suffix": "M KM"
+   }
+  },
+  {
+   "text": "Done! Look, Mom. Perfectly folded.",
+   "shot": "low:kofi",
+   "set": "bedroom",
+   "cast": [
+    "kofi",
+    "blanket"
+   ],
+   "at": {
+    "kofi": [
+     0,
+     0
+    ],
+    "blanket": [
+     -1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "kofi",
+     "do": "talk"
+    },
+    {
+     "who": "kofi",
+     "do": "flex"
+    },
+    {
+     "who": "blanket",
+     "do": "smug"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "kofi"
+  },
+  {
+   "text": "Nice. Now do the fitted sheet.",
+   "shot": "two:mom,kofi",
+   "set": "bedroom",
+   "cast": [
+    "mom",
+    "kofi",
+    "blanket"
+   ],
+   "at": {
+    "mom": [
+     -1.1,
+     0
+    ],
+    "kofi": [
+     1.1,
+     0.2
+    ],
+    "blanket": [
+     0,
+     2
+    ]
+   },
+   "actions": [
+    {
+     "who": "mom",
+     "do": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "smug"
+    },
+    {
+     "who": "kofi",
+     "do": "collapse"
+    },
+    {
+     "who": "blanket",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "sad",
+   "hold": 0.6,
+   "voice": "af_heart",
+   "talker": "mom"
+  },
+  {
+   "text": "And since nobody on Earth can fold that one,",
+   "actions": [
+    {
+     "who": "kofi",
+     "do": "think"
+    },
+    {
+     "who": "kofi",
+     "do": "look:blanket"
+    },
+    {
+     "who": "blanket",
+     "do": "nod"
+    }
+   ]
+  }
+ ]
+}

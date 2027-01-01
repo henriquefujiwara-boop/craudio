@@ -1,0 +1,536 @@
+{
+ "id": "blinks-pay-one-cent",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "whatif": 16,
+ "test": "regulars",
+ "setting": "room",
+ "accent": "#69db7c",
+ "title": "What If Every Blink Paid You 1 Cent? 👁️ (#16) #shorts",
+ "cover": "PAID TO BLINK",
+ "description": "One blink, one cent. Dax quits his job before lunch, the whole planet follows, and somebody has to deal with the price of toast. Yes, we did the math.\n\nSubscribe, it costs zero blinks, and leave your own What If in the comments.\n\n#whatif #money #economy #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "money",
+  "inflation",
+  "economy",
+  "roommates",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "You just blinked. What are you buying with that cent? Tell us your What If too 👁️",
+ "characters": {
+  "dax": {
+   "regular": "dax",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "ines": {
+   "regular": "ines",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "gary": {
+   "regular": "gary",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "cash": {
+   "kind": "money",
+   "size": 0.9,
+   "color": "#51cf66",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "bills": {
+   "kind": "money",
+   "size": 0.7,
+   "color": "#51cf66",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 30,
+   "area": [
+    7,
+    3
+   ]
+  },
+  "crowd": {
+   "skin": "#e0ac69",
+   "shirt": "#e8590c",
+   "pants": "#343a40",
+   "hair": "#3b2417",
+   "hair_style": "spiky",
+   "outfit": "jacket",
+   "inner": "#fff3bf",
+   "pos": [
+    0,
+    0
+   ],
+   "count": 16,
+   "area": [
+    7,
+    2.5
+   ]
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "toaster": {
+   "kind": "toaster",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "trophy": {
+   "kind": "trophy",
+   "size": 1,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if every blink paid you one cent?",
+   "shot": "two:dax,cash",
+   "set": "room",
+   "cast": [
+    "dax",
+    "cash"
+   ],
+   "at": {
+    "dax": [
+     -1,
+     0
+    ],
+    "cash": [
+     1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:cash"
+    },
+    {
+     "who": "cash",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "You blink about fifteen times a minute. That's one hundred forty four dollars a day.",
+   "shot": "wide:cash",
+   "set": "stage",
+   "cast": [
+    "cash",
+    "bills"
+   ],
+   "at": {
+    "cash": [
+     0,
+     -0.6
+    ],
+    "bills": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "cash",
+     "do": "happy"
+    },
+    {
+     "who": "bills",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 144,
+    "prefix": "$"
+   },
+   "sfx": "ding"
+  },
+  {
+   "text": "I just quit my job. With my eyes.",
+   "shot": "crash:dax",
+   "set": "room",
+   "cast": [
+    "dax",
+    "gary"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "gary": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "talk"
+    },
+    {
+     "who": "dax",
+     "do": "smug"
+    },
+    {
+     "who": "gary",
+     "do": "shocked"
+    }
+   ],
+   "voice": "am_puck",
+   "talker": "dax"
+  },
+  {
+   "text": "By Tuesday, the whole city blinks for a living.",
+   "shot": "wide:dax",
+   "set": "city",
+   "cast": [
+    "dax",
+    "crowd"
+   ],
+   "at": {
+    "dax": [
+     0,
+     -0.8
+    ],
+    "crowd": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "dance"
+    },
+    {
+     "who": "crowd",
+     "do": "jump"
+    }
+   ],
+   "tag": "Tuesday"
+  },
+  {
+   "text": "That's over a trillion new dollars, every single day.",
+   "shot": "orbit:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "bills"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0.6
+    ],
+    "bills": [
+     0,
+     4
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "panic"
+    },
+    {
+     "who": "earth",
+     "do": "float"
+    },
+    {
+     "who": "bills",
+     "do": "float"
+    }
+   ],
+   "big": "1 TRILLION"
+  },
+  {
+   "text": "So prices explode. One slice of toast now costs nine thousand blinks.",
+   "shot": "wide:toaster",
+   "set": "kitchen",
+   "cast": [
+    "toaster",
+    "dax"
+   ],
+   "at": {
+    "toaster": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "toaster",
+     "do": "smug"
+    },
+    {
+     "who": "toaster",
+     "do": "jump"
+    },
+    {
+     "who": "dax",
+     "do": "shocked"
+    },
+    {
+     "who": "dax",
+     "do": "look:toaster"
+    }
+   ],
+   "tag": "Wednesday",
+   "counter": {
+    "from": 1,
+    "to": 9000,
+    "suffix": " BLINKS"
+   },
+   "fx": "smoke",
+   "fx_at": [
+    0,
+    2.6,
+    1.2
+   ]
+  },
+  {
+   "text": "That's ten hours of blinking, Dax. For toast.",
+   "shot": "close:ines",
+   "set": "kitchen",
+   "cast": [
+    "ines",
+    "toaster"
+   ],
+   "at": {
+    "ines": [
+     0,
+     0
+    ],
+    "toaster": [
+     1.6,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "talk"
+    },
+    {
+     "who": "ines",
+     "do": "angry"
+    },
+    {
+     "who": "toaster",
+     "do": "nod"
+    }
+   ],
+   "voice": "af_bella",
+   "talker": "ines"
+  },
+  {
+   "text": "Dax blinks so fast that life now looks like a slideshow.",
+   "shot": "low:dax",
+   "set": "town",
+   "cast": [
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "dax": [
+     0,
+     0
+    ],
+    "ines": [
+     -1.7,
+     0.9
+    ]
+   },
+   "actions": [
+    {
+     "who": "dax",
+     "do": "panic"
+    },
+    {
+     "who": "dax",
+     "do": "shake"
+    },
+    {
+     "who": "ines",
+     "do": "think"
+    }
+   ],
+   "tag": "Thursday",
+   "shake": true
+  },
+  {
+   "text": "By Friday, every eye on Earth is dry. Nobody can blink at all.",
+   "shot": "wide:ines",
+   "set": "beach",
+   "cast": [
+    "ines",
+    "crowd"
+   ],
+   "at": {
+    "ines": [
+     0,
+     -0.8
+    ],
+    "crowd": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "ines",
+     "do": "shake"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    },
+    {
+     "who": "crowd",
+     "do": "spin"
+    }
+   ],
+   "tag": "Friday",
+   "sfx": "alarm"
+  },
+  {
+   "text": "And only one guy in town is rich.",
+   "shot": "wide:gary",
+   "set": "stage",
+   "cast": [
+    "gary",
+    "bills",
+    "trophy"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "bills": [
+     0,
+     3.4
+    ],
+    "trophy": [
+     1.5,
+     0.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "bills",
+     "do": "jump"
+    },
+    {
+     "who": "trophy",
+     "do": "happy"
+    }
+   ],
+   "big": "GARY"
+  },
+  {
+   "text": "Gary never blinked once. He just sells the eye drops.",
+   "shot": "low:gary",
+   "set": "city",
+   "cast": [
+    "gary",
+    "dax",
+    "ines"
+   ],
+   "at": {
+    "gary": [
+     0,
+     0
+    ],
+    "dax": [
+     -1.7,
+     0.8
+    ],
+    "ines": [
+     1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "gary",
+     "do": "flex"
+    },
+    {
+     "who": "gary",
+     "do": "smug"
+    },
+    {
+     "who": "dax",
+     "do": "collapse"
+    },
+    {
+     "who": "ines",
+     "do": "shocked"
+    }
+   ],
+   "sfx": "sad",
+   "hold": 0.6,
+   "fx": "confetti"
+  },
+  {
+   "text": "Dax rubs his very dry eyes and wonders,",
+   "actions": [
+    {
+     "who": "dax",
+     "do": "think"
+    },
+    {
+     "who": "dax",
+     "do": "look:cash"
+    },
+    {
+     "who": "cash",
+     "do": "nod"
+    }
+   ]
+  }
+ ]
+}
