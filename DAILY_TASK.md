@@ -23,13 +23,13 @@ for older teens and young adults, never for children.
 2. Write **4** scripts, each different from the last 14 days in `scripts/done/` (style "blocks"):
    - **2 stories:** tiny relatable stories about people. Good shapes: a twist ending, a small problem that spirals,
      a funny misunderstanding, an absurd rule everyone obeys. No "series" field.
-     At least one regular leads. Write regulars as `"dax": {"regular": "dax", "pos": [-1.5, 0]}`: their look comes from `cast.json`, never
+     While growth/PLAYBOOK.md runs its regulars-against-standalone test, only one of the two has regulars. In that one a regular leads. Write regulars as `"dax": {"regular": "dax", "pos": [-1.5, 0]}`: their look comes from `cast.json`, never
      redefine it. Voices: Dax am_puck, Ines af_bella; Gary never speaks. Other people are guests with their own look and voice.
      Scene 1 must work for someone who has never seen the channel: the problem first, no introductions.
-   - **2 numbered "What If" episodes** with `"series": "brainrot"` and `"whatif": <next number>` (`--check` tells you the next free number;
-     the higher number goes in the later slot, so give that file the later id in the alphabet). The title starts with "What If" and ends
-     with the number: "What If Sleep Debt Charged Interest? (#3) #shorts". The regulars live through it. A "WHAT IF #3" label and, on the
-     punchline, "COMMENT YOUR WHAT IF" are added automatically, so no "tag" on the punchline scene. `pin_comment` and the description
+   - **2 "What If" videos**, one with the regulars and a number, one standalone without "whatif" and "(#n)" (see the playbook's test).
+     **Both** need `"series": "brainrot"`, or they don't get a posting hour. The numbered one also has `"whatif": <next number>`
+     (`--check` tells you the next free number). Every title starts with "What If"; the numbered one ends with the number: "What If Sleep Debt Charged Interest? (#3) #shorts". A "WHAT IF #3" label and, on the
+     punchline, "COMMENT YOUR WHAT IF" are added automatically to numbered ones, so no "tag" on the punchline scene. `pin_comment` and the description
      ask for a What If idea; never promise that every idea gets made. If an idea came from a comment, say "A viewer asked" in the
      description, without the person's name. They are pure absurd chaos, played completely straight. Good shapes:
      "What if..." taken far too seriously, a timeline that gets worse every scene, an object with a grudge, a stupid rule
@@ -136,7 +136,7 @@ so they are always in sync, and it closes the loop by itself. You choose the tun
 - Check: `python make_short_music.py scripts/queue/X.json --check`. Look at it too:
   `python make_short_music.py scripts/queue/X.json --stills 1,12,30 --out /tmp/stills`.
 - `.github/workflows/render-music.yml` renders them in a few minutes into a release named `shortsmusic-<date>`. They post at 10:00 and 17:00;
-  the id that comes first in the alphabet goes out at 10:00.
+  the id that comes first in the alphabet goes out at 10:00 (the playbook says which one that is).
 
 ```json
 {

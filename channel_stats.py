@@ -90,6 +90,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--comments", action="store_true")
     ap.add_argument("--save", action="store_true")
+    ap.add_argument("--since", default="", help="only compare videos posted from this day on, e.g. 2027-01-01")
     a = ap.parse_args()
     now = dt.datetime.now(TZ)
     subs, videos = channel()
@@ -103,6 +104,7 @@ def main():
         spec = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
         kind = "what if" if spec.get("whatif") or title.lower().startswith("what if") else spec.get("series") or ("music" if spec.get("style") == "music" else "story")
         rows.append({"video": vid, "id": sid, "posted": at, "slot": at.hour, "kind": kind, "views": views, "title": title,
+                     "test": spec.get("test", "-"),
                      "regulars": "+".join(sorted(c["regular"] for c in spec.get("characters", {}).values() if c.get("regular"))) or "-"})
     rows.sort(key=lambda r: r["posted"], reverse=True)
     print(f"{now:%Y-%m-%d %H:%M} Sao Paulo  subscribers: {subs}")
@@ -116,8 +118,8 @@ def main():
     for r in rows:
         diff = f" ({r['views'] - old[r['video']]:+d})" if r["video"] in old else ""
         print(f"{r['posted']:%a %d %b %H:%M}  {r['views']:>6}{diff}  {r['kind']:<8} {r['regulars']:<16} {r['title']}")
-    fair = [r for r in rows if now - r["posted"] > dt.timedelta(hours=FAIR_AGE)]
-    for key in ("slot", "kind", "regulars"):
+    fair = [r for r in rows if now - r["posted"] > dt.timedelta(hours=FAIR_AGE) and f"{r['posted']:%Y-%m-%d}" >= a.since]
+    for key in ("slot", "kind", "regulars", "test"):
         print(f"\nBy {key} (videos at least {FAIR_AGE} h old):")
         for g in sorted({r[key] for r in fair}, key=str):
             v = [r["views"] for r in fair if r[key] == g]
