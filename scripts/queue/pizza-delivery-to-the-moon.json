@@ -1,0 +1,533 @@
+{
+ "id": "pizza-delivery-to-the-moon",
+ "style": "blocks",
+ "voice": "am_michael",
+ "series": "brainrot",
+ "test": "standalone",
+ "setting": "town",
+ "accent": "#ff922b",
+ "title": "What If You Ordered Pizza To The Moon? 🍕 #shorts",
+ "cover": "ARRIVING IN 160 DAYS",
+ "description": "One pizza, one small car and a road that goes straight up. We did the math on the drive, the delivery fee and the customer's mood.\n\nSubscribe, it arrives much faster than this pizza.\n\n#pizza #moon #whatif #animation #comedy #shorts",
+ "tags": [
+  "what if",
+  "pizza",
+  "moon",
+  "space",
+  "math",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "How much would you tip after 160 days? 🍕",
+ "characters": {
+  "lena": {
+   "skin": "#ffd8b5",
+   "shirt": "#3bc9db",
+   "pants": "#862e9c",
+   "hair": "#f2c14e",
+   "hair_style": "ponytail",
+   "outfit": "tee",
+   "pos": [
+    0,
+    0
+   ],
+   "stripe": "#ffffff",
+   "glasses": true
+  },
+  "pizza": {
+   "kind": "pizza",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "car": {
+   "kind": "car",
+   "size": 1.5,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#f03e3e"
+  },
+  "earth": {
+   "kind": "earth",
+   "size": 2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "kind": "moon",
+   "size": 1.9,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "rocket": {
+   "kind": "rocket",
+   "size": 1.3,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "frog": {
+   "kind": "frog",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66"
+  },
+  "bills": {
+   "kind": "money",
+   "size": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#51cf66",
+   "count": 24,
+   "area": [
+    7,
+    3
+   ]
+  },
+  "phone": {
+   "kind": "phone",
+   "size": 1.1,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#228be6"
+  }
+ },
+ "scenes": [
+  {
+   "text": "What if you ordered one pizza to the Moon?",
+   "shot": "two:lena,pizza",
+   "set": "town",
+   "cast": [
+    "lena",
+    "pizza"
+   ],
+   "at": {
+    "lena": [
+     -1.1,
+     0
+    ],
+    "pizza": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "lena",
+     "do": "think"
+    },
+    {
+     "who": "lena",
+     "do": "look:pizza"
+    },
+    {
+     "who": "pizza",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "Say the driver goes straight up, at a hundred kilometers an hour.",
+   "shot": "low:car",
+   "set": "city",
+   "cast": [
+    "car",
+    "lena"
+   ],
+   "at": {
+    "car": [
+     0,
+     0.3
+    ],
+    "lena": [
+     -1.9,
+     0
+    ]
+   },
+   "actions": [
+    {
+     "who": "car",
+     "do": "flex"
+    },
+    {
+     "who": "car",
+     "do": "jump"
+    },
+    {
+     "who": "lena",
+     "do": "wave"
+    }
+   ],
+   "big": "100 KM/H"
+  },
+  {
+   "text": "After one hour, she's already in space. It's really that close.",
+   "shot": "orbit:earth",
+   "set": "space",
+   "cast": [
+    "earth",
+    "car"
+   ],
+   "at": {
+    "earth": [
+     0,
+     0.6
+    ],
+    "car": [
+     1.7,
+     0.2,
+     2.6
+    ]
+   },
+   "actions": [
+    {
+     "who": "earth",
+     "do": "wave"
+    },
+    {
+     "who": "car",
+     "do": "float"
+    }
+   ],
+   "tag": "Hour 1",
+   "counter": {
+    "from": 0,
+    "to": 100,
+    "suffix": " KM"
+   }
+  },
+  {
+   "text": "Hour four. She passes the space station, and it honks.",
+   "shot": "two:lena,rocket",
+   "set": "space",
+   "cast": [
+    "lena",
+    "rocket"
+   ],
+   "at": {
+    "lena": [
+     -1.1,
+     0
+    ],
+    "rocket": [
+     1.1,
+     0.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "lena",
+     "do": "float"
+    },
+    {
+     "who": "lena",
+     "do": "wave"
+    },
+    {
+     "who": "rocket",
+     "do": "float"
+    },
+    {
+     "who": "rocket",
+     "do": "angry"
+    }
+   ],
+   "tag": "Hour 4",
+   "sfx": "alarm"
+  },
+  {
+   "text": "The app says one hundred sixty days. Traffic is light.",
+   "shot": "crash:lena",
+   "set": "space",
+   "cast": [
+    "lena",
+    "phone"
+   ],
+   "at": {
+    "lena": [
+     0,
+     0
+    ],
+    "phone": [
+     1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "lena",
+     "do": "talk"
+    },
+    {
+     "who": "lena",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "float"
+    },
+    {
+     "who": "phone",
+     "do": "nod"
+    }
+   ],
+   "voice": "bf_emma",
+   "talker": "lena",
+   "tag": "Hour 5"
+  },
+  {
+   "text": "By week three, the pizza isn't food anymore. It's a coworker.",
+   "shot": "close:pizza",
+   "set": "space",
+   "cast": [
+    "pizza",
+    "lena"
+   ],
+   "at": {
+    "pizza": [
+     0,
+     0
+    ],
+    "lena": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "pizza",
+     "do": "talk"
+    },
+    {
+     "who": "pizza",
+     "do": "float"
+    },
+    {
+     "who": "pizza",
+     "do": "happy"
+    },
+    {
+     "who": "lena",
+     "do": "float"
+    },
+    {
+     "who": "lena",
+     "do": "laugh"
+    }
+   ],
+   "tag": "Week 3"
+  },
+  {
+   "text": "At fifty cents a kilometer, the delivery fee is one hundred ninety two thousand dollars.",
+   "shot": "wide:phone",
+   "set": "stage",
+   "cast": [
+    "phone",
+    "bills"
+   ],
+   "at": {
+    "phone": [
+     0,
+     -0.6
+    ],
+    "bills": [
+     0,
+     3
+    ]
+   },
+   "actions": [
+    {
+     "who": "phone",
+     "do": "smug"
+    },
+    {
+     "who": "bills",
+     "do": "drop"
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 192200,
+    "prefix": "$"
+   },
+   "sfx": "ding"
+  },
+  {
+   "text": "Day one hundred sixty. She lands, and she rings the bell.",
+   "shot": "wide:lena",
+   "set": "space",
+   "cast": [
+    "moon",
+    "lena"
+   ],
+   "at": {
+    "moon": [
+     0,
+     1
+    ],
+    "lena": [
+     0,
+     1,
+     4.5
+    ]
+   },
+   "actions": [
+    {
+     "who": "moon",
+     "do": "shocked"
+    },
+    {
+     "who": "lena",
+     "do": "happy"
+    }
+   ],
+   "tag": "Day 160",
+   "sfx": "ding"
+  },
+  {
+   "text": "The customer is a frog. He looks at the pizza for a very long time.",
+   "shot": "two:frog,pizza",
+   "set": "space",
+   "cast": [
+    "frog",
+    "pizza"
+   ],
+   "at": {
+    "frog": [
+     -1.1,
+     0
+    ],
+    "pizza": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "frog",
+     "do": "think"
+    },
+    {
+     "who": "pizza",
+     "do": "panic"
+    }
+   ]
+  },
+  {
+   "text": "I asked for extra sauce.",
+   "shot": "crash:frog",
+   "set": "space",
+   "cast": [
+    "frog",
+    "lena"
+   ],
+   "at": {
+    "frog": [
+     0,
+     0
+    ],
+    "lena": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "frog",
+     "do": "talk"
+    },
+    {
+     "who": "frog",
+     "do": "angry"
+    },
+    {
+     "who": "lena",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "frog",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "Sauce is another three hundred twenty days. He gives her one star.",
+   "shot": "low:lena",
+   "set": "space",
+   "cast": [
+    "lena",
+    "frog",
+    "pizza"
+   ],
+   "at": {
+    "lena": [
+     0,
+     0
+    ],
+    "frog": [
+     1.6,
+     0.8
+    ],
+    "pizza": [
+     -1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "lena",
+     "do": "shocked"
+    },
+    {
+     "who": "lena",
+     "do": "shake"
+    },
+    {
+     "who": "frog",
+     "do": "smug"
+    },
+    {
+     "who": "pizza",
+     "do": "sad"
+    }
+   ],
+   "big": "1 STAR",
+   "sfx": "sad",
+   "hold": 0.6
+  },
+  {
+   "text": "Which is why no restaurant has ever asked,",
+   "actions": [
+    {
+     "who": "lena",
+     "do": "think"
+    },
+    {
+     "who": "lena",
+     "do": "look:pizza"
+    },
+    {
+     "who": "pizza",
+     "do": "nod"
+    }
+   ]
+  }
+ ]
+}

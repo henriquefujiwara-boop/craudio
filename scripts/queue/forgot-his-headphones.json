@@ -1,0 +1,587 @@
+{
+ "id": "forgot-his-headphones",
+ "style": "blocks",
+ "voice": "am_michael",
+ "test": "standalone",
+ "setting": "town",
+ "accent": "#ffa8a8",
+ "title": "He Forgot His Headphones And Found Out What He Agreed To 🎧 #shorts",
+ "cover": "HE COULD HEAR THEM",
+ "description": "Remy has spent two years nodding at people he couldn't hear. Today he left his headphones at home, and today is when all of it happens.\n\nSubscribe if you have ever nodded without listening.\n\n#headphones #introvert #relatable #animation #comedy #shorts",
+ "tags": [
+  "headphones",
+  "introvert",
+  "relatable",
+  "awkward",
+  "social anxiety",
+  "funny animation",
+  "3d animation",
+  "shorts"
+ ],
+ "pin_comment": "What's the worst thing you said yes to without hearing it? 🎧",
+ "characters": {
+  "remy": {
+   "skin": "#f0c8a0",
+   "shirt": "#82c91e",
+   "pants": "#3b3a5a",
+   "hair": "#6b3e1f",
+   "hair_style": "spiky",
+   "outfit": "hoodie",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "oda": {
+   "skin": "#d9a066",
+   "shirt": "#f06595",
+   "pants": "#5f3dc4",
+   "hair": "#ced4da",
+   "hair_style": "short",
+   "outfit": "shirt",
+   "pos": [
+    0,
+    0
+   ],
+   "glasses": true
+  },
+  "driver": {
+   "skin": "#6f4428",
+   "shirt": "#1c7ed6",
+   "pants": "#212529",
+   "hair": "#0f0b09",
+   "hair_style": "short",
+   "outfit": "jacket",
+   "pos": [
+    0,
+    0
+   ],
+   "inner": "#ffffff",
+   "hat": "#1c3d5a"
+  },
+  "bus": {
+   "kind": "car",
+   "size": 2.2,
+   "pos": [
+    0,
+    0
+   ],
+   "color": "#fab005"
+  },
+  "runners": {
+   "skin": "#e0ac69",
+   "shirt": "#ff922b",
+   "pants": "#1864ab",
+   "hair": "#3b2417",
+   "hair_style": "short",
+   "outfit": "tee",
+   "pos": [
+    0,
+    0
+   ],
+   "stripe": "#ffffff",
+   "count": 12,
+   "area": [
+    6,
+    1.4
+   ]
+  },
+  "cow": {
+   "kind": "cow",
+   "size": 1.2,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "fans": {
+   "skin": "#c68642",
+   "shirt": "#7048e8",
+   "pants": "#343a40",
+   "hair": "#111111",
+   "hair_style": "spiky",
+   "outfit": "jacket",
+   "pos": [
+    0,
+    0
+   ],
+   "inner": "#ffe066",
+   "count": 12,
+   "area": [
+    7,
+    1.6
+   ]
+  },
+  "bride": {
+   "skin": "#8d5524",
+   "shirt": "#ffffff",
+   "pants": "#f8f9fa",
+   "hair": "#2b1a12",
+   "hair_style": "long",
+   "outfit": "shirt",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "groom": {
+   "skin": "#ffdbac",
+   "shirt": "#212529",
+   "pants": "#212529",
+   "hair": "#a0522d",
+   "hair_style": "short",
+   "outfit": "jacket",
+   "pos": [
+    0,
+    0
+   ],
+   "inner": "#ffffff"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Remy forgot his headphones and could suddenly hear people.",
+   "shot": "two:remy,oda",
+   "set": "town",
+   "cast": [
+    "remy",
+    "oda"
+   ],
+   "at": {
+    "remy": [
+     -1.1,
+     0
+    ],
+    "oda": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "think"
+    },
+    {
+     "who": "remy",
+     "do": "look:oda"
+    },
+    {
+     "who": "oda",
+     "do": "nod"
+    }
+   ]
+  },
+  {
+   "text": "Morning, Remy! See you at the wedding!",
+   "shot": "close:oda",
+   "set": "town",
+   "cast": [
+    "oda",
+    "remy"
+   ],
+   "at": {
+    "oda": [
+     0,
+     0
+    ],
+    "remy": [
+     -1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "oda",
+     "do": "talk"
+    },
+    {
+     "who": "oda",
+     "do": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "shocked"
+    }
+   ],
+   "voice": "af_heart",
+   "talker": "oda"
+  },
+  {
+   "text": "What wedding? For two years, Remy has just nodded at everyone.",
+   "shot": "crash:remy",
+   "set": "town",
+   "cast": [
+    "remy",
+    "oda"
+   ],
+   "at": {
+    "remy": [
+     0,
+     0
+    ],
+    "oda": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "panic"
+    },
+    {
+     "who": "oda",
+     "do": "nod"
+    }
+   ],
+   "big": "2 YEARS"
+  },
+  {
+   "text": "There he is! You said yes to the marathon!",
+   "shot": "low:driver",
+   "set": "city",
+   "cast": [
+    "driver",
+    "bus",
+    "remy"
+   ],
+   "at": {
+    "driver": [
+     0,
+     0
+    ],
+    "bus": [
+     0.6,
+     4
+    ],
+    "remy": [
+     -1.7,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "driver",
+     "do": "talk"
+    },
+    {
+     "who": "driver",
+     "do": "flex"
+    },
+    {
+     "who": "bus",
+     "do": "jump"
+    },
+    {
+     "who": "remy",
+     "do": "shocked"
+    }
+   ],
+   "voice": "bm_george",
+   "talker": "driver",
+   "sfx": "ding"
+  },
+  {
+   "text": "It's today. It started four minutes ago.",
+   "shot": "follow:remy",
+   "set": "city",
+   "cast": [
+    "remy",
+    "runners"
+   ],
+   "at": {
+    "remy": [
+     4,
+     -0.3
+    ],
+    "runners": [
+     -1,
+     2.4
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "run",
+     "to": [
+      -3.0,
+      -0.3
+     ]
+    },
+    {
+     "who": "runners",
+     "do": "jump"
+    }
+   ],
+   "tag": "Kilometer 1",
+   "sfx": "alarm"
+  },
+  {
+   "text": "At kilometer ten, a stranger hands him his cow. He approved it in March.",
+   "shot": "two:remy,cow",
+   "set": "desert",
+   "cast": [
+    "remy",
+    "cow"
+   ],
+   "at": {
+    "remy": [
+     -1.1,
+     0
+    ],
+    "cow": [
+     1.1,
+     0.1
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "shocked"
+    },
+    {
+     "who": "remy",
+     "do": "look:cow"
+    },
+    {
+     "who": "cow",
+     "do": "happy"
+    }
+   ],
+   "tag": "Kilometer 10"
+  },
+  {
+   "text": "At kilometer thirty, he learns he's in a band. They have two albums.",
+   "shot": "wide:remy",
+   "set": "stage",
+   "cast": [
+    "remy",
+    "cow",
+    "fans"
+   ],
+   "at": {
+    "remy": [
+     0,
+     -0.8
+    ],
+    "cow": [
+     -1.6,
+     0.3
+    ],
+    "fans": [
+     0,
+     2.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "dance"
+    },
+    {
+     "who": "cow",
+     "do": "dance"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ],
+   "tag": "Kilometer 30",
+   "fx": "confetti"
+  },
+  {
+   "text": "Did I say yes to anything else?",
+   "shot": "crash:remy",
+   "set": "beach",
+   "cast": [
+    "remy",
+    "cow"
+   ],
+   "at": {
+    "remy": [
+     0,
+     0
+    ],
+    "cow": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "talk"
+    },
+    {
+     "who": "remy",
+     "do": "panic"
+    },
+    {
+     "who": "cow",
+     "do": "nod"
+    }
+   ],
+   "voice": "am_fenrir",
+   "talker": "remy"
+  },
+  {
+   "text": "He crosses the finish line, straight into the wedding.",
+   "shot": "wide:bride,groom",
+   "set": "town",
+   "cast": [
+    "remy",
+    "bride",
+    "groom",
+    "fans"
+   ],
+   "at": {
+    "remy": [
+     0,
+     -0.9
+    ],
+    "bride": [
+     -1.5,
+     0.4
+    ],
+    "groom": [
+     1.5,
+     0.4
+    ],
+    "fans": [
+     0,
+     3.2
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "collapse"
+    },
+    {
+     "who": "bride",
+     "do": "shocked"
+    },
+    {
+     "who": "groom",
+     "do": "shocked"
+    },
+    {
+     "who": "fans",
+     "do": "jump"
+    }
+   ],
+   "tag": "Kilometer 42",
+   "sfx": "boom",
+   "shake": true
+  },
+  {
+   "text": "He isn't a guest. He's the one who has to marry them.",
+   "shot": "low:remy",
+   "set": "town",
+   "cast": [
+    "remy",
+    "bride",
+    "groom"
+   ],
+   "at": {
+    "remy": [
+     0,
+     0
+    ],
+    "bride": [
+     -1.6,
+     0.8
+    ],
+    "groom": [
+     1.6,
+     0.8
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "shocked"
+    },
+    {
+     "who": "bride",
+     "do": "wave"
+    },
+    {
+     "who": "groom",
+     "do": "nod"
+    }
+   ],
+   "big": "SAY SOMETHING"
+  },
+  {
+   "text": "Everyone waits. So Remy does the only thing he knows. He nods.",
+   "shot": "close:remy",
+   "set": "town",
+   "cast": [
+    "remy",
+    "cow",
+    "oda"
+   ],
+   "at": {
+    "remy": [
+     0,
+     0
+    ],
+    "cow": [
+     -1.7,
+     1
+    ],
+    "oda": [
+     1.7,
+     1
+    ]
+   },
+   "actions": [
+    {
+     "who": "remy",
+     "do": "nod"
+    },
+    {
+     "who": "remy",
+     "do": "smug"
+    },
+    {
+     "who": "cow",
+     "do": "happy"
+    },
+    {
+     "who": "oda",
+     "do": "jump"
+    }
+   ],
+   "big": "NOD",
+   "fx": "hearts",
+   "fx_at": [
+    0,
+    2.6,
+    1.2
+   ],
+   "sfx": "ding",
+   "hold": 0.6
+  },
+  {
+   "text": "And life was nice and quiet again, until",
+   "actions": [
+    {
+     "who": "remy",
+     "do": "think"
+    },
+    {
+     "who": "remy",
+     "do": "look:oda"
+    },
+    {
+     "who": "oda",
+     "do": "nod"
+    }
+   ]
+  }
+ ]
+}

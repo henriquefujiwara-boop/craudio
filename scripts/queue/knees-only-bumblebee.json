@@ -1,0 +1,42 @@
+{
+ "id": "knees-only-bumblebee",
+ "style": "music",
+ "date": "2027-01-02",
+ "song": "bumblebee",
+ "beat": "chip",
+ "hook": "KNEES ONLY!",
+ "zones": [
+  {
+   "world": "jungle",
+   "part": "knees",
+   "level": 1
+  },
+  {
+   "world": "candy",
+   "part": "knees",
+   "level": 2
+  },
+  {
+   "world": "lab",
+   "part": "knees",
+   "level": 3
+  },
+  {
+   "world": "space",
+   "part": "knees",
+   "level": 4
+  }
+ ],
+ "title": "You Can Only Use Your Knees 🐝 Level 4 Is A Lot #shorts",
+ "description": "Flight of the Bumblebee, a tiny video game beat, and only your knees. Copy every move and comment how many you got.\n\nSubscribe and give both knees the evening off.\n\n#rhythmgame #bumblebee #challenge #pixelart #shorts",
+ "tags": [
+  "rhythm game",
+  "knee challenge",
+  "follow the beat",
+  "beat challenge",
+  "flight of the bumblebee",
+  "pixel art",
+  "shorts"
+ ],
+ "pin_comment": "How many moves did your knees survive? 🐝"
+}
